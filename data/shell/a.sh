@@ -9,8 +9,8 @@ export -f probe_safety
 
 probe_globals() {
     : "$1"
-    : "$PATH"
-    : "$HOME"
+    : ${PATH}
+    : ${HOME}
 }
 
 probe_test() {

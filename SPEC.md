@@ -111,7 +111,7 @@ the engine source: a secret within 5 lines of a telemetry/debug-print sink is am
 match the lens at all. The formula's length dependence is gitgalaxy#2979 — do not "fix" it
 corpus-side by tuning file lengths.
 
-## Decoys (all recorded; comment/reverse decoys expect 0 extra, the string decoy expects +1)
+## Decoys (all recorded; every decoy expects 0 extra -- a string decoy is inert wherever the engine masks string literals)
 
 Decoys cross the two detection surfaces in both directions:
 
@@ -134,11 +134,16 @@ Decoys cross the two detection surfaces in both directions:
    - Skip only if the language has no code-stream rules at all (markdown: every signal
      rule is `None`, so there is nothing a comment could shield).
 2. **String decoy** — one **danger-only** string literal per language, e.g.
-   `msg = "plain eval decoy text"`. Strings are NOT stripped: keywords inside a literal
-   count like code for every structural signal (gitgalaxy#2535 — there is no
-   literal-shielding mechanism in the engine; only comments are stripped). The decoy
-   therefore asserts a **+1 on `high_risk_execution`** in its file, isolating exactly one
-   question: *does a keyword inside a literal count the same as one in real code?*
+   `msg = "plain eval decoy text"`. Since gitgalaxy#9628 / #9659 the engine masks string
+   literals out of the code stream by default (python, the brace languages, ruby, shell,
+   perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme,
+   matlab). In those languages the decoy is **inert: expected 0 on `high_risk_execution`**,
+   and it asserts exactly one question: *does the masker blank a keyword inside a literal?*
+   (Before the masking, strings counted -- gitgalaxy#2535 -- and the decoy expected +1; a
+   language whose engine profile still does not mask keeps +1 and records it in the
+   decoy's `outcome`. Verify, don't assume: `verify_language.py` is the judge.) Never plant
+   a REAL signal inside a literal -- a masked language reads it as 0 (shell's
+   `: "$PATH"` globals plant did, and was re-planted as `: ${PATH}`).
    Design rules (keyword-rosetta#17 — each learned the hard way):
    - The literal contains **one** danger keyword plus neutral filler words only. Check
      every filler word against the language's whole menu; the `--report` run settles it.
@@ -214,9 +219,11 @@ Verified empirically; every generator must account for them:
    `public`, `export`, a capitalised Go name, `EXPOSE`, ...) on every probe function
    the rule can see; where the language has no such construct the shell can carry,
    record 0 and cite the ledger shape (docs/GATING.md "What `api` asserts").
-3. **String literals count for ALL code-stream signals** — corrected 2026-09-01
-   (gitgalaxy#2535): the engine never strips or masks strings from the code stream,
-   for any signal, in any language. The earlier "selective shielding" reading (this
+3. **String literals are masked in the languages the engine's masker covers** (gitgalaxy#9628,
+   #9659, 2026-11-29): a keyword inside a literal contributes 0 there, and the string decoy is
+   inert. The text below is the PRE-masking history (gitgalaxy#2535, corrected 2026-09-01),
+   still true for any language the masker does not cover yet: the engine never stripped or
+   masked strings from the code stream, for any signal, in any language. The earlier "selective shielding" reading (this
    fact's original text) was the Silencer Region dampener (`high_risk_execution ←
    safety`, 500-char radius) firing on the old decoy sentence's accidental `try`,
    plus rust's danger-vocabulary mismatch — see `string-literal-selective-shielding`.
