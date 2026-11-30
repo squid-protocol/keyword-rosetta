@@ -336,6 +336,10 @@
    "state": "CLOSED",
    "title": "main is red: rosetta-audit"
   },
+  "squid-protocol/gitgalaxy#9659": {
+   "state": "MERGED",
+   "title": "Mask string literals by default for 14 more languages; comment-stream families stop reading string values (#9640)"
+  },
   "squid-protocol/keyword-rosetta#71": {
    "state": "CLOSED",
    "title": "jcl is the only language with an empty decoys list, and it is short exactly the +1 the SPEC decoy asserts"
