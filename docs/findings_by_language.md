@@ -11,59 +11,59 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [abap](#abap) | 0 | 0 | 0 | 7 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 |
 | [acs](#acs) | 3 | 0 | 7 | 4 | #5782 |
 | [ada](#ada) | 0 | 0 | 0 | 5 | #2535 #2546 #2822 |
-| [agc_assembly](#agc_assembly) | 1 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
-| [apex](#apex) | 2 | 1 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
+| [agc_assembly](#agc_assembly) | 1 | 0 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
+| [apex](#apex) | 2 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
 | [assembly](#assembly) | 0 | 0 | 0 | 7 | #2535 #2727 #2764 #2858 #2869 |
 | [bms](#bms) | 5 | 1 | 16 | 7 | #2503 #2505 #3077 |
-| [c](#c) | 0 | 2 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
-| [clist](#clist) | 9 | 1 | 7 | 2 | — |
-| [cobol](#cobol) | 0 | 2 | 0 | 21 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 |
-| [cpp](#cpp) | 0 | 2 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
+| [c](#c) | 0 | 1 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
+| [clist](#clist) | 9 | 2 | 7 | 2 | — |
+| [cobol](#cobol) | 0 | 1 | 0 | 21 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 |
+| [cpp](#cpp) | 0 | 1 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
 | [crystal](#crystal) | 6 | 1 | 0 | 4 | #2817 |
-| [csharp](#csharp) | 0 | 1 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
+| [csharp](#csharp) | 0 | 0 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
 | [css](#css) | 4 | 3 | 5 | 20 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 |
-| [dart](#dart) | 0 | 1 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
+| [dart](#dart) | 0 | 0 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
 | [db2_sql](#db2_sql) | 9 | 1 | 1 | 7 | #2511 #2655 #2730 #2866 |
 | [dockerfile](#dockerfile) | 3 | 4 | 1 | 21 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 |
 | [embedded_python](#embedded_python) | 7 | 0 | 0 | 15 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 |
 | [fortran](#fortran) | 0 | 2 | 0 | 15 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 |
-| [fsharp](#fsharp) | 8 | 1 | 0 | 6 | #2729 #5780 #9659 |
-| [go](#go) | 6 | 3 | 0 | 14 | #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 |
-| [groovy](#groovy) | 0 | 0 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
-| [haskell](#haskell) | 3 | 2 | 0 | 16 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
+| [fsharp](#fsharp) | 8 | 0 | 0 | 6 | #2729 #5780 #9659 |
+| [go](#go) | 6 | 2 | 0 | 14 | #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 |
+| [groovy](#groovy) | 0 | 1 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
+| [haskell](#haskell) | 3 | 1 | 0 | 16 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
 | [hlasm](#hlasm) | 2 | 0 | 1 | 4 | #2503 |
-| [html](#html) | 9 | 4 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
-| [java](#java) | 0 | 1 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
-| [javascript](#javascript) | 0 | 2 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
-| [jcl](#jcl) | 2 | 2 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
-| [kotlin](#kotlin) | 0 | 1 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
+| [html](#html) | 9 | 5 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
+| [java](#java) | 0 | 0 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
+| [javascript](#javascript) | 0 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
+| [jcl](#jcl) | 2 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
+| [kotlin](#kotlin) | 0 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
 | [livecode](#livecode) | 0 | 0 | 0 | 12 | #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 |
-| [lua](#lua) | 0 | 1 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
-| [m4](#m4) | 1 | 0 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
+| [lua](#lua) | 0 | 0 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
+| [m4](#m4) | 1 | 1 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
 | [makefile](#makefile) | 4 | 0 | 2 | 19 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 |
 | [markdown](#markdown) | 8 | 1 | 29 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
-| [matlab](#matlab) | 0 | 1 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
-| [objective-c](#objective-c) | 0 | 1 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
-| [perl](#perl) | 0 | 0 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
-| [php](#php) | 0 | 1 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
-| [pli](#pli) | 0 | 1 | 0 | 2 | — |
+| [matlab](#matlab) | 0 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
+| [objective-c](#objective-c) | 0 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
+| [perl](#perl) | 0 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
+| [php](#php) | 0 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
+| [pli](#pli) | 0 | 0 | 0 | 2 | — |
 | [postgresql](#postgresql) | 4 | 1 | 1 | 6 | #2655 #2730 #2866 |
-| [powershell](#powershell) | 2 | 1 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
-| [python](#python) | 5 | 2 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
-| [rexx](#rexx) | 1 | 0 | 2 | 4 | #2503 #2504 #2730 |
-| [ruby](#ruby) | 5 | 0 | 0 | 11 | #2535 #2546 #2547 #2727 #2731 #2817 #2822 #2878 |
-| [rust](#rust) | 4 | 2 | 0 | 12 | #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
-| [scala](#scala) | 0 | 1 | 0 | 11 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
-| [scheme](#scheme) | 0 | 1 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
-| [shell](#shell) | 0 | 1 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
-| [solidity](#solidity) | 0 | 1 | 1 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
+| [powershell](#powershell) | 2 | 0 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
+| [python](#python) | 5 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
+| [rexx](#rexx) | 1 | 1 | 2 | 4 | #2503 #2504 #2730 |
+| [ruby](#ruby) | 5 | 1 | 0 | 11 | #2535 #2546 #2547 #2727 #2731 #2817 #2822 #2878 |
+| [rust](#rust) | 4 | 1 | 0 | 12 | #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
+| [scala](#scala) | 0 | 0 | 0 | 11 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
+| [scheme](#scheme) | 0 | 0 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
+| [shell](#shell) | 0 | 0 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
+| [solidity](#solidity) | 0 | 0 | 1 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
 | [sqlite](#sqlite) | 9 | 2 | 3 | 17 | #2535 #2547 #2549 #2655 #2730 #2765 #2792 #2822 #2841 #2866 |
-| [swift](#swift) | 5 | 1 | 0 | 14 | #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
+| [swift](#swift) | 5 | 0 | 0 | 14 | #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
 | [tcl](#tcl) | 0 | 0 | 0 | 10 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 |
-| [typescript](#typescript) | 0 | 1 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
+| [typescript](#typescript) | 0 | 0 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
 | [yacc](#yacc) | 5 | 0 | 2 | 10 | #2644 #2689 #2729 #2770 |
-| [yaml](#yaml) | 2 | 1 | 1 | 16 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 |
-| [zig](#zig) | 0 | 1 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
+| [yaml](#yaml) | 5 | 3 | 1 | 16 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 |
+| [zig](#zig) | 0 | 0 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
 | [zscript](#zscript) | 1 | 0 | 5 | 4 | — |
 
 ## abap
@@ -95,7 +95,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.0825 vs median 0.0205 (+302%)
 - 🔴 `risk_cognitive_load`: 3.92738 vs median 1.29535 (+203%)
-- 🔴 `risk_safety_score`: 12.857 vs median 29.8563 (-57%)
+- 🔴 `risk_safety_score`: 12.857 vs median 29.1969 (-56%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`, `doc`, `high_risk_execution`, `safety_bypasses`, `telemetry`, `test`
 
@@ -140,7 +140,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`
 
@@ -172,7 +171,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.055 vs median 0.0205 (+168%)
 - 🔴 `risk_cognitive_load`: 2.14335 vs median 1.29535 (+65%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -256,7 +254,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 - 🟡 `risk_state_flux`: 5.78688 vs median 7.75065 (-25%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -298,6 +295,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_state_flux`: 11.9502 vs median 7.75065 (+54%)
 - 🔴 `risk_tech_debt`: 82.9728 vs median 29.8779 (+178%)
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `state_mutation`: 3 vs median 2 (+50%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`, `dependency_links`, `import`, `risk_api_exposure`, `risk_concurrency`, `test`
@@ -320,7 +318,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
-- 🟡 `risk_safety_score`: 41.6278 vs median 29.8563 (+39%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -360,7 +357,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 - 🟡 `risk_state_flux`: 5.78688 vs median 7.75065 (-25%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -394,7 +390,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `cog_raw`: 0.06175 vs median 0.0205 (+201%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_cognitive_load`: 2.36315 vs median 1.29535 (+82%)
-- 🔴 `risk_safety_score`: 55.7212 vs median 29.8563 (+87%)
+- 🔴 `risk_safety_score`: 54.3421 vs median 29.1969 (+86%)
 - 🔴 `risk_state_flux`: 36.9502 vs median 7.75065 (+377%)
 - 🔴 `state_mutation`: 9 vs median 2 (+350%)
 - 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
@@ -417,9 +413,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## csharp
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -493,9 +487,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## dart
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -607,7 +599,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `dependency_links`: 7 vs median 3 (+133%)
 - 🔴 `import`: 7 vs median 3 (+133%)
 - 🔴 `risk_cognitive_load`: 10.9472 vs median 1.29535 (+745%)
-- 🔴 `risk_safety_score`: 57.67 vs median 29.8563 (+93%)
+- 🔴 `risk_safety_score`: 56.2909 vs median 29.1969 (+93%)
 - 🔴 `risk_state_flux`: 58.9405 vs median 7.75065 (+660%)
 - 🔴 `state_mutation`: 15 vs median 2 (+650%)
 
@@ -642,7 +634,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
-- 🟡 `risk_safety_score`: 42.5475 vs median 29.8563 (+43%)
+- 🟡 `risk_safety_score`: 41.1615 vs median 29.1969 (+41%)
 - 🟡 `safety_bypasses`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -684,7 +676,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
 - 🔴 `risk_tech_debt`: 82.9728 vs median 29.8779 (+178%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -714,7 +705,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `doc`: 13 vs median 1 (+1200%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 - 🟡 `risk_cognitive_load`: 0.809575 vs median 1.29535 (-38%)
 - 🟡 `risk_documentation`: 63.0953 vs median 93.75 (-33%)
 
@@ -746,7 +736,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## groovy
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -774,8 +766,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
 - 🔴 `risk_api_exposure`: 7.9681 vs median 31.8725 (-75%)
 - 🔴 `safety_bypasses`: 4 vs median 2 (+100%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
-- 🟡 `risk_safety_score`: 41.6968 vs median 29.8563 (+40%)
+- 🟡 `risk_safety_score`: 41.6968 vs median 29.1969 (+43%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -846,6 +837,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🟡 `cog_raw`: 0.015 vs median 0.0205 (-27%)
 - 🟡 `encapsulation_ratio`: 1 vs median 0.75 (+33%)
 - 🟡 `func_start`: 9 vs median 13 (-31%)
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `risk_api_exposure`: 16.4519 vs median 31.8725 (-48%)
 
 **Not expressible as measured (n/a):** `globals`, `raw_state_unreferenced`, `risk_documentation`, `state_mutation`
@@ -882,9 +874,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## java
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -913,7 +903,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -952,6 +941,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `raw_arch_api`: 0.25 vs median 3 (-92%)
 - 🔴 `risk_api_exposure`: 0.88145 vs median 31.8725 (-97%)
 - 🟡 `dependency_links`: 4 vs median 3 (+33%)
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
 **Not expressible as measured (n/a):** `doc`, `raw_state_unreferenced`, `test`
@@ -990,9 +980,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## kotlin
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 **Not expressible as measured (n/a):** `classes_found`
 
@@ -1052,9 +1040,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## lua
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1089,6 +1075,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `args`: 20 vs median 13 (+54%)
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`, `risk_concurrency`
 
@@ -1195,9 +1182,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## matlab
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1218,9 +1203,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## objective-c
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1243,7 +1226,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## perl
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1272,9 +1257,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## php
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1302,9 +1285,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## pli
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `risk_safety_score`: 42.0539 vs median 29.8563 (+41%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1356,7 +1337,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.055 vs median 0.0205 (+168%)
 - 🔴 `risk_cognitive_load`: 2.14335 vs median 1.29535 (+65%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1387,11 +1367,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.2545 vs median 0.0205 (+1141%)
 - 🔴 `risk_cognitive_load`: 14.8919 vs median 1.29535 (+1050%)
-- 🔴 `risk_safety_score`: 57.2367 vs median 29.8563 (+92%)
+- 🔴 `risk_safety_score`: 57.2367 vs median 29.1969 (+96%)
 - 🔴 `risk_state_flux`: 67.249 vs median 7.75065 (+768%)
 - 🔴 `state_mutation`: 21 vs median 2 (+950%)
 - 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1427,6 +1406,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 **Not expressible as measured (n/a):** `risk_concurrency`, `test`
 
@@ -1452,9 +1432,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.06175 vs median 0.0205 (+201%)
 - 🔴 `risk_cognitive_load`: 2.36315 vs median 1.29535 (+82%)
-- 🔴 `risk_safety_score`: 56.0557 vs median 29.8563 (+88%)
+- 🔴 `risk_safety_score`: 56.0557 vs median 29.1969 (+92%)
 - 🔴 `risk_state_flux`: 43.2869 vs median 7.75065 (+458%)
 - 🔴 `state_mutation`: 11 vs median 2 (+450%)
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1487,7 +1468,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `closeness_score`: 0.0625 vs median 0.239583 (-74%)
 - 🔴 `dependency_density`: 0.005 vs median 0.015 (-67%)
 - 🔴 `popularity`: 0.25 vs median 0.75 (-67%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 - 🟡 `producer_ratio`: 0.25 vs median 0.5 (-50%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -1516,9 +1496,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## scala
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1544,9 +1522,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## scheme
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1573,9 +1549,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## shell
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`
 
@@ -1607,9 +1581,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## solidity
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 **Not expressible as measured (n/a):** `io`
 
@@ -1693,7 +1665,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1748,9 +1719,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## typescript
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1817,8 +1786,13 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `avg_func_args`: 0 vs median 1 (-100%)
+- 🔴 `cleanup`: 0 vs median 2 (-100%)
+- 🔴 `globals`: 0 vs median 2 (-100%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
+- 🔴 `telemetry`: 0 vs median 2 (-100%)
+- 🟡 `encapsulation_ratio`: 1 vs median 0.75 (+33%)
 - 🟡 `risk_api_exposure`: 15.9363 vs median 31.8725 (-50%)
+- 🟡 `safety_bypasses`: 1 vs median 2 (-50%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
 
@@ -1851,9 +1825,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## zig
 
-**Out-of-band metrics** (vs the cross-language median):
-
-- 🟡 `high_risk_execution`: 2 vs median 3 (-33%)
+**In band on every metric.**
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1881,7 +1853,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
-- 🔴 `risk_safety_score`: 13.9224 vs median 29.8563 (-53%)
+- 🔴 `risk_safety_score`: 13.9224 vs median 29.1969 (-52%)
 
 **Not expressible as measured (n/a):** `doc`, `high_risk_execution`, `risk_concurrency`, `telemetry`, `test`
 

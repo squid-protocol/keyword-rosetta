@@ -307,7 +307,6 @@
   "reflection_metaprogramming": {
     "core": false,
     "keywords": [
-      "javaClass",
       "@JvmOverloads",
       "@JvmStatic",
       "@JvmField",
@@ -446,10 +445,7 @@
   },
   "test_skip": {
     "core": false,
-    "keywords": [
-      "mockk",
-      "spyK"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "thread_sleeps": {
@@ -473,7 +469,6 @@
     "core": false,
     "keywords": [
       "@Composable",
-      "Modifier",
       "Column",
       "Row",
       "Box",

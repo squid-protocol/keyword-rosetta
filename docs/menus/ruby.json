@@ -254,9 +254,7 @@
   },
   "listeners": {
     "core": false,
-    "keywords": [
-      "addEventListener"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "macros": {

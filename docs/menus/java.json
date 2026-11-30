@@ -493,9 +493,7 @@
   },
   "test_skip": {
     "core": false,
-    "keywords": [
-      "verifyZeroInteractions"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "thread_sleeps": {

@@ -344,7 +344,6 @@
     "core": true,
     "keywords": [
       "try",
-      "finally",
       "assert",
       "machine.WDT",
       "isinstance",

@@ -127,11 +127,11 @@
       "receiver",
       "post_save",
       "pre_save",
-      "asyncio.Event",
-      "EventDispatcher",
-      "emit",
+      "blinker",
       "send",
-      "blinker"
+      "emit",
+      "asyncio.Event",
+      "EventDispatcher"
     ],
     "pattern_defined": true
   },
@@ -389,7 +389,6 @@
     "core": true,
     "keywords": [
       "try",
-      "finally",
       "assert",
       "isinstance",
       "issubclass",

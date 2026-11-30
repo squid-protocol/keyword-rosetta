@@ -72,7 +72,8 @@
     "core": true,
     "keywords": [
       "FREEMAIN",
-      "FREEPOOL"
+      "FREEPOOL",
+      "EXEC SQL CLOSE"
     ],
     "pattern_defined": true
   },
@@ -115,7 +116,9 @@
   },
   "events": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "EXEC CICS SIGNAL EVENT"
+    ],
     "pattern_defined": true
   },
   "explicit_casts": {
@@ -147,7 +150,8 @@
     "core": true,
     "keywords": [
       "ABEND",
-      "MODESET"
+      "MODESET",
+      "EXEC CICS ABEND"
     ],
     "pattern_defined": true
   },
@@ -163,7 +167,10 @@
   },
   "io": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "EXEC SQL",
+      "EXEC DLI"
+    ],
     "pattern_defined": true
   },
   "ipc_rpc_bridges": {
@@ -217,7 +224,8 @@
   "panics_and_aborts": {
     "core": false,
     "keywords": [
-      "ABEND"
+      "ABEND",
+      "EXEC CICS ABEND"
     ],
     "pattern_defined": true
   },
@@ -248,7 +256,9 @@
   },
   "safety_bypasses": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "EXEC CICS IGNORE CONDITION"
+    ],
     "pattern_defined": true
   },
   "scientific": {
@@ -261,7 +271,9 @@
   },
   "serialization_parsing": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "EXEC CICS TRANSFORM"
+    ],
     "pattern_defined": true
   },
   "spec_exposure": {
@@ -391,7 +403,8 @@
       "TS",
       "ENQ",
       "DEQ",
-      "RESERVE"
+      "RESERVE",
+      "EXEC CICS ENQ"
     ],
     "pattern_defined": true
   },

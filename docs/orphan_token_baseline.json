@@ -5,7 +5,6 @@
   "batch4-dual-keyword-overlaps/safety_bypasses",
   "batch5-tier2-morphology-shapes/branch",
   "batch5-tier2-morphology-shapes/doc",
-  "batch5-tier2-morphology-shapes/high_risk_execution",
   "bms-declarative-screen-morphology/encapsulation",
   "bms-maps-have-no-invocation-by-name/risk_documentation",
   "clist-stated-absences/encapsulation",
@@ -21,7 +20,9 @@
   "markdown-prose-nonplanted-inputs/encapsulation",
   "no-visibility-construct-encapsulation/encapsulation",
   "path-and-extension-modifiers/risk_concurrency",
+  "risk-safety-score-decoy-file-shortcircuit/risk_safety_score",
   "secrets-lens-inert-formats/risk_secrets_risk",
+  "string-decoy-unplantable-no-literal-surface/high_risk_execution",
   "visibility-morphology-encapsulation/encapsulation"
  ]
 }

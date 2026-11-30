@@ -467,9 +467,7 @@
   },
   "test_skip": {
     "core": false,
-    "keywords": [
-      "Substitute.For"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "thread_sleeps": {
