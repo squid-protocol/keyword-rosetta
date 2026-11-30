@@ -15,7 +15,7 @@
       "api": 0,
       "api_orphan_credit": 0,
       "class_start": 0,
-      "closures": 1,
+      "closures": 0,
       "state_mutation": 0,
       "globals": 0,
       "test": 0,
@@ -77,7 +77,7 @@
       "safety_bypasses": 2,
       "telemetry": 2,
       "state_mutation": 2,
-      "high_risk_execution": 1,
+      "high_risk_execution": 0,
       "api": 0,
       "api_orphan_credit": 0,
       "class_start": 0,
@@ -133,7 +133,7 @@
       "signals": [
         "high_risk_execution"
       ],
-      "outcome": "danger-only decoy: \"exit\" COUNTS from inside the literal (+1) -- strings are not stripped (gitgalaxy#2535). probeState carries no safety keyword, so nothing dampens it."
+      "outcome": "INERT as designed since gitgalaxy#9628/#9659 (2026-11-29): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy: \"exit\" COUNTS from inside the literal (+1) -- strings are not stripped (gitgalaxy#2535). probeState carries no safety keyword, so nothing dampens it."
     },
     {
       "file": "c.fs",
@@ -154,5 +154,5 @@
       "outcome": "Graph Block-Comment Decoy over a NESTED (* (* *) *) block. The phantom call adds nothing to calls_out_to (it sits outside every function span), but the block is NOT stripped from the code stream: the word 'function' in its prose fires closures +1 in main.fs (ledger: fsharp-nested-block-comment-not-stripped, docs/language_status/fsharp.md limitation)."
     }
   ],
-  "notes": "Free functions only: no module/namespace header (class_start would count it), so the shell relies on implicit top-level modules and api is 0 (ledger fsharp-api-needs-module-header; api_orphan_credit is 0 in a/b/c because `open A/B/C` does NOT resolve to the files in the engine (ledger fsharp-open-module-not-resolved-to-file)). Every probe body sits on its own line: a one-line `let f x = e` is counted by func_start but never becomes a function unit (no calls_out_to, no units). Calls are F# juxtaposition; the engine sees only `name (`: entry calls probeRisk and probeIo but not probeBranch (ledger fsharp-juxtaposed-call-invisible). units_public is not asserted: F# module lets are public by default yet is_public reads 0 (reported as a sibling gap). .fs content-proof detection holds: every file opens with `open X` / `let name args =`. 2026-11-13: fsharp-open-module-not-resolved-to-file signal union expanded to include betweenness_score|closeness_score|popularity|producer_ratio|risk_tech_debt."
+  "notes": "Free functions only: no module/namespace header (class_start would count it), so the shell relies on implicit top-level modules and api is 0 (ledger fsharp-api-needs-module-header; api_orphan_credit is 0 in a/b/c because `open A/B/C` does NOT resolve to the files in the engine (ledger fsharp-open-module-not-resolved-to-file)). Every probe body sits on its own line: a one-line `let f x = e` is counted by func_start but never becomes a function unit (no calls_out_to, no units). Calls are F# juxtaposition; the engine sees only `name (`: entry calls probeRisk and probeIo but not probeBranch (ledger fsharp-juxtaposed-call-invisible). units_public is not asserted: F# module lets are public by default yet is_public reads 0 (reported as a sibling gap). .fs content-proof detection holds: every file opens with `open X` / `let name args =`. 2026-11-13: fsharp-open-module-not-resolved-to-file signal union expanded to include betweenness_score|closeness_score|popularity|producer_ratio|risk_tech_debt. 2026-11-29 (gitgalaxy#9659): the nested (* *) block comment is now stripped, so main.fs closures reads 0 (was 1); the decoy is inert as SPEC intends; ledger fsharp-nested-block-comment-not-stripped flipped to still_reproduces false. 2026-11-29 (keyword-rosetta string re-plant, gitgalaxy#9628/#9659): the engine masks string literals, so b.fs's string decoy now reads high_risk_execution 0 (was 1) -- the decoy is inert as SPEC intends; manifest expectation 1 -> 0, nothing else moves."
 }

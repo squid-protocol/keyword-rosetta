@@ -2487,11 +2487,11 @@
       ],
       "disposition": "upstream-bug",
       "status": "validated",
-      "verdict": "The lexical family for fsharp is recursive_block but no family handles the `(* *)` pair, so a `(* ... *)` block stays in the code stream (docs/language_status/fsharp.md limitations). main.fs's nested Graph Block-Comment Decoy has the word 'function' in its prose, which fsharp's closures rule matches: closures 1 in main.fs where a stripped comment would read 0. Micro-repro: the same prose behind `//` reads 0. The phantom call inside the block adds nothing to calls_out_to (it sits outside every function span). Baked as the current behaviour; flip still_reproduces when `(* *)` is stripped.",
+      "verdict": "The lexical family for fsharp is recursive_block but no family handles the `(* *)` pair, so a `(* ... *)` block stays in the code stream (docs/language_status/fsharp.md limitations). main.fs's nested Graph Block-Comment Decoy has the word 'function' in its prose, which fsharp's closures rule matches: closures 1 in main.fs where a stripped comment would read 0. Micro-repro: the same prose behind `//` reads 0. The phantom call inside the block adds nothing to calls_out_to (it sits outside every function span). Baked as the current behaviour; flip still_reproduces when `(* *)` is stripped. RESOLVED 2026-11-29 by gitgalaxy#9659 (fsharp masking now strips the nested block): main.fs closures 1 -> 0, ledger string-literals-masked-decoy-inert-2026-11.",
       "upstream_issue": "squid-protocol/gitgalaxy#5780 (sibling gap; the orchestrator files the issue)",
       "investigated_by": "claude-sonnet-5-5",
       "validated_at": "2026-10-25",
-      "still_reproduces": true
+      "still_reproduces": false
     },
     {
       "id": "fsharp-juxtaposed-call-invisible",
@@ -2636,6 +2636,44 @@
       "investigated_by": "claude-sonnet-5.5 (gitgalaxy#9345): raw regex count on c.go is 3, engine records 5, which is how the comment-stream dedent was found",
       "validated_at": "2026-11-26",
       "still_reproduces": true
+    },
+    {
+      "id": "string-literals-masked-decoy-inert-2026-11",
+      "signal": "high_risk_execution",
+      "languages_seen": [
+        "apex",
+        "c",
+        "cpp",
+        "csharp",
+        "dart",
+        "fsharp",
+        "go",
+        "haskell",
+        "java",
+        "javascript",
+        "kotlin",
+        "lua",
+        "matlab",
+        "objective-c",
+        "php",
+        "powershell",
+        "python",
+        "rust",
+        "scala",
+        "scheme",
+        "shell",
+        "solidity",
+        "swift",
+        "typescript",
+        "zig"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string literals out of the code stream by default, ending STREAM_CONTRACT's 'a keyword inside a string counts' (#2535). The SPEC's string decoy (one danger-only literal, expected +1 on high_risk_execution) therefore reads 0 in these 25 languages -- measured by tools/verify_language.py against the engine at #9659 head e4e7bbe7; 7 of them (fsharp, haskell, lua, matlab, powershell, scheme, shell) are introduced by #9659 and 18 by #9628 (all were red on engine main before this PR). The decoy's job is to be inert, so the expectation is re-planted 1 -> 0 (b.* in every language except python a.py and javascript a.js, whose decoys live in probe_globals). Two collateral cells: shell a.sh's REAL globals plant lived in strings (`: \"$PATH\"`, `: \"$HOME\"`) and read 0, so it was re-planted as unquoted `: ${PATH}` / `: ${HOME}` (globals stays 2; bare `: $PATH` reads safety_bypasses 2 and was rejected); fsharp main.fs closures 1 -> 0 because #9659 now strips the nested (* *) block of the Graph Block-Comment Decoy. Not changed: every language whose string decoy still reads its recorded 1 against that engine (e.g. ruby, perl, tcl, yaml, dockerfile, makefile) or has a non-string surface -- those pass verify_language.py untouched.",
+      "upstream_issue": "squid-protocol/gitgalaxy#9659",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta string re-plant)",
+      "validated_at": "2026-11-29",
+      "still_reproduces": false
     }
   ]
 }
