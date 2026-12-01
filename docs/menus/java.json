@@ -26,12 +26,9 @@
       "else",
       "switch",
       "case",
-      "default",
       "for",
       "while",
-      "do",
-      "yield",
-      "when"
+      "do"
     ],
     "pattern_defined": true
   },
@@ -63,13 +60,6 @@
   "concurrency": {
     "core": false,
     "keywords": [
-      "synchronized",
-      "Thread",
-      "Runnable",
-      "Future",
-      "CompletableFuture",
-      "ExecutorService",
-      "Semaphore",
       "VirtualThread",
       "StructuredTaskScope",
       "ScopedValue",
@@ -139,11 +129,6 @@
   "events": {
     "core": false,
     "keywords": [
-      "ApplicationEvent",
-      "ApplicationEventPublisher",
-      "ApplicationListener",
-      "EventObject",
-      "publishEvent",
       "@EventListener",
       "@KafkaListener",
       "@RabbitListener",
@@ -263,7 +248,9 @@
       "addEventListener",
       "subscribe",
       "@KafkaListener",
-      "@RabbitListener"
+      "@RabbitListener",
+      "@EventListener",
+      "@JmsListener"
     ],
     "pattern_defined": true
   },
@@ -289,9 +276,7 @@
     "core": false,
     "keywords": [
       "throw",
-      "abort",
-      "System.exit",
-      "halt"
+      "System.exit"
     ],
     "pattern_defined": true
   },
@@ -342,10 +327,7 @@
     "keywords": [
       "native",
       "Class.forName",
-      "Method.invoke",
-      "Field.setAccessible",
       "Proxy.newProxyInstance",
-      "MethodHandles",
       "VarHandle",
       "Linker.nativeLinker",
       "@SneakyThrows"
@@ -362,7 +344,6 @@
     "keywords": [
       "try",
       "catch",
-      "finally",
       "assert",
       "Objects.requireNonNull",
       "instanceof"
@@ -467,15 +448,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "mutex",
-      "lock",
-      "synchronized",
-      "Semaphore",
-      "ReentrantLock",
-      "ReadWriteLock",
-      "Condition"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {

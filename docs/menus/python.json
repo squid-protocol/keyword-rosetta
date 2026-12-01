@@ -27,7 +27,6 @@
     "keywords": [
       "if",
       "elif",
-      "else",
       "for",
       "while"
     ],
@@ -325,10 +324,8 @@
     "core": false,
     "keywords": [
       "raise",
-      "quit",
-      "exit",
       "sys.exit",
-      "abort"
+      "os._exit"
     ],
     "pattern_defined": true
   },

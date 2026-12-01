@@ -704,7 +704,7 @@
    "tcl": 2,
    "typescript": 2,
    "yacc": 2,
-   "yaml": 0,
+   "yaml": 2,
    "zig": 2,
    "zscript": 2
   },
@@ -881,7 +881,7 @@
    "tcl": 2,
    "typescript": 2,
    "yacc": 2,
-   "yaml": 1,
+   "yaml": 2,
    "zig": 2,
    "zscript": 2
   },
@@ -940,7 +940,7 @@
    "tcl": 2,
    "typescript": 2,
    "yacc": 2,
-   "yaml": 0,
+   "yaml": 2,
    "zig": 2,
    "zscript": null
   },
@@ -1058,7 +1058,7 @@
    "tcl": 2,
    "typescript": 2,
    "yacc": 2,
-   "yaml": 0,
+   "yaml": 2,
    "zig": 2,
    "zscript": 2
   },
@@ -1260,7 +1260,7 @@
    "embedded_python": 1,
    "fortran": 1,
    "fsharp": 1,
-   "go": 13,
+   "go": 5,
    "groovy": 1,
    "haskell": 1,
    "hlasm": 1,
@@ -1530,7 +1530,7 @@
    "tcl": 0,
    "typescript": 0,
    "yacc": 0,
-   "yaml": 0,
+   "yaml": 2,
    "zig": 0,
    "zscript": 0
   },
@@ -2592,7 +2592,7 @@
    "tcl": 0.75,
    "typescript": 0.91675,
    "yacc": 0.75,
-   "yaml": 1.0,
+   "yaml": 0.75,
    "zig": 0.9285,
    "zscript": 0.875
   },
@@ -2971,7 +2971,7 @@
    "embedded_python": 10.94715,
    "fortran": 1.29535,
    "fsharp": 1.29535,
-   "go": 0.809575,
+   "go": 0.9715,
    "groovy": 1.29535,
    "haskell": 1.29535,
    "hlasm": 1.29535,
@@ -3148,7 +3148,7 @@
    "embedded_python": 93.75,
    "fortran": 93.75,
    "fsharp": 87.5,
-   "go": 63.09525,
+   "go": 71.4286,
    "groovy": 96.428575,
    "haskell": 89.285725,
    "hlasm": 93.75,
@@ -3207,7 +3207,7 @@
    "embedded_python": 56.2909,
    "fortran": 41.161475,
    "fsharp": 29.19685,
-   "go": 29.024250000000002,
+   "go": 29.127625000000002,
    "groovy": 30.582875,
    "haskell": 41.69685,
    "hlasm": 29.19685,
@@ -3241,7 +3241,7 @@
    "tcl": 29.19685,
    "typescript": 29.19685,
    "yacc": 29.19685,
-   "yaml": 28.665824999999998,
+   "yaml": 29.19685,
    "zig": 29.19685,
    "zscript": 13.922375
   },
@@ -3619,7 +3619,7 @@
    "dockerfile": 10,
    "embedded_python": 16.75,
    "fortran": 15,
-   "fsharp": 9.75,
+   "fsharp": 9,
    "go": 19,
    "groovy": 17.5,
    "haskell": 10,
@@ -3737,7 +3737,7 @@
    "dockerfile": 12,
    "embedded_python": 12,
    "fortran": 14,
-   "fsharp": 13,
+   "fsharp": 16,
    "go": 17,
    "groovy": 17,
    "haskell": 17,
@@ -3855,12 +3855,12 @@
    "dockerfile": 82,
    "embedded_python": 190,
    "fortran": 158,
-   "fsharp": 143,
-   "go": 155,
+   "fsharp": 141,
+   "go": 147,
    "groovy": 155,
    "haskell": 118,
    "hlasm": 145,
-   "html": 88,
+   "html": 87,
    "java": 143,
    "javascript": 177,
    "jcl": 101,
@@ -3890,7 +3890,7 @@
    "tcl": 133,
    "typescript": 180,
    "yacc": 57,
-   "yaml": 142,
+   "yaml": 151,
    "zig": 167,
    "zscript": 120
   },
@@ -3914,7 +3914,7 @@
    "dockerfile": 7.15,
    "embedded_python": 15.235,
    "fortran": 10.425,
-   "fsharp": 6.72,
+   "fsharp": 6.705,
    "go": 10.48,
    "groovy": 10.525,
    "haskell": 7.75,
@@ -3973,7 +3973,7 @@
    "dockerfile": 0.05,
    "embedded_python": 0.02575,
    "fortran": 0.03125,
-   "fsharp": 0.0535,
+   "fsharp": 0.06825,
    "go": 0.02775,
    "groovy": 0.02875,
    "haskell": 0.0625,
@@ -4067,7 +4067,7 @@
    "tcl": 2,
    "typescript": 2,
    "yacc": 2,
-   "yaml": 0,
+   "yaml": 2,
    "zig": 2,
    "zscript": 2
   },
@@ -4362,7 +4362,7 @@
    "tcl": 5,
    "typescript": 4,
    "yacc": 6,
-   "yaml": 3,
+   "yaml": 4,
    "zig": 5,
    "zscript": 2
   },
@@ -4480,7 +4480,7 @@
    "tcl": 2,
    "typescript": 2,
    "yacc": 2,
-   "yaml": 2,
+   "yaml": 4,
    "zig": 2,
    "zscript": 2
   },
@@ -4505,7 +4505,7 @@
    "embedded_python": 1,
    "fortran": 1,
    "fsharp": 1,
-   "go": 13,
+   "go": 5,
    "groovy": 1,
    "haskell": 1,
    "hlasm": 1,
@@ -4568,7 +4568,7 @@
    "groovy": 2,
    "haskell": 2,
    "hlasm": 2,
-   "html": 5,
+   "html": 4,
    "java": 2,
    "javascript": 2,
    "jcl": 2,
@@ -4598,7 +4598,7 @@
    "tcl": 2,
    "typescript": 2,
    "yacc": 2,
-   "yaml": 0,
+   "yaml": 2,
    "zig": 2,
    "zscript": 0
   },
@@ -5390,7 +5390,7 @@
    "embedded_python": 1,
    "fortran": 1,
    "fsharp": 2,
-   "go": 5,
+   "go": 4,
    "groovy": 1,
    "haskell": 2,
    "hlasm": 1,
@@ -5449,7 +5449,7 @@
    "embedded_python": 1,
    "fortran": 1,
    "fsharp": 0,
-   "go": 4,
+   "go": 3,
    "groovy": 0,
    "haskell": 1,
    "hlasm": 1,
@@ -5909,7 +5909,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "b3f824446f7c62f801221fd4a5914d1f5f51e829",
+ "engine_commit": "e783806e8ac28c5c76b023b6cd07fabda3149beb",
  "context_metrics": [
   "total_loc",
   "coding_loc",
@@ -6057,7 +6057,7 @@
   {
    "metric": "risk_verification",
    "n": 43,
-   "rho": 0.58,
+   "rho": 0.585,
    "verdict": "weak",
    "held": [
     "high_risk_execution"
@@ -6120,7 +6120,6 @@
   "class_start/jcl": "scoring",
   "class_start/kotlin": "inherency",
   "class_start/yaml": "scoring",
-  "cleanup/yaml": "unexplained",
   "closeness_score/clist": "unexplained",
   "closeness_score/db2_sql": "inherency",
   "closeness_score/fsharp": "extraction",
@@ -6153,6 +6152,7 @@
   "debug_prints/cobol": "inherency",
   "debug_prints/dockerfile": "inherency",
   "debug_prints/scheme": "inherency",
+  "debug_prints/yaml": "inherency",
   "def_encapsulation/haskell": "inherency",
   "dependency_density/clist": "unexplained",
   "dependency_density/db2_sql": "echo",
@@ -6166,7 +6166,6 @@
   "encapsulation_ratio/bms": "scoring",
   "encapsulation_ratio/html": "scoring",
   "encapsulation_ratio/markdown": "scoring",
-  "encapsulation_ratio/yaml": "unexplained",
   "func_complexity_gini/bms": "inherency",
   "func_complexity_gini/css": "scoring",
   "func_complexity_gini/html": "inherency",
@@ -6180,7 +6179,6 @@
   "func_start/html": "inherency",
   "functions_found/dockerfile": "scoring",
   "functions_found/html": "scoring",
-  "globals/yaml": "unexplained",
   "high_risk_execution/clist": "unexplained",
   "high_risk_execution/groovy": "scoring",
   "high_risk_execution/html": "unexplained",
@@ -6263,7 +6261,6 @@
   "risk_dead_code/hlasm": "echo",
   "risk_dead_code/jcl": "scoring",
   "risk_dead_code/rexx": "echo",
-  "risk_documentation/go": "echo",
   "risk_safety_score/acs": "inherency",
   "risk_safety_score/crystal": "echo",
   "risk_safety_score/embedded_python": "scoring",
@@ -6296,7 +6293,6 @@
   "risk_tech_debt/sqlite": "scoring",
   "safety_bypasses/fortran": "scoring",
   "safety_bypasses/haskell": "scoring",
-  "safety_bypasses/yaml": "unexplained",
   "state_mutation/clist": "unexplained",
   "state_mutation/crystal": "scoring",
   "state_mutation/embedded_python": "scoring",
@@ -6305,8 +6301,7 @@
   "sync_locks/agc_assembly": "inherency",
   "sync_locks/jcl": "inherency",
   "sync_locks/solidity": "inherency",
-  "sync_locks/zig": "inherency",
-  "telemetry/yaml": "unexplained"
+  "sync_locks/zig": "inherency"
  },
  "open_defect_share": {
   "args": [
@@ -6338,7 +6333,7 @@
    49
   ],
   "cleanup": [
-   1,
+   0,
    54
   ],
   "closeness_score": [
@@ -6378,7 +6373,7 @@
    52
   ],
   "encapsulation_ratio": [
-   1,
+   0,
    57
   ],
   "fragile_debt": [
@@ -6402,7 +6397,7 @@
    55
   ],
   "globals": [
-   1,
+   0,
    54
   ],
   "high_risk_execution": [
@@ -6518,7 +6513,7 @@
    55
   ],
   "safety_bypasses": [
-   1,
+   0,
    54
   ],
   "short_circuit": [
@@ -6538,7 +6533,7 @@
    46
   ],
   "telemetry": [
-   1,
+   0,
    52
   ],
   "test": [

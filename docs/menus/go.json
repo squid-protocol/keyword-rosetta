@@ -174,9 +174,7 @@
   },
   "generics": {
     "core": false,
-    "keywords": [
-      "any"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "globals": {
@@ -257,8 +255,7 @@
     "core": false,
     "keywords": [
       "panic",
-      "os.Exit",
-      "log.Fatal"
+      "os.Exit"
     ],
     "pattern_defined": true
   },
@@ -397,6 +394,8 @@
       "Unlock",
       "RLock",
       "RUnlock",
+      "TryLock",
+      "TryRLock",
       "sync.Map",
       "sync.Pool"
     ],
@@ -427,8 +426,7 @@
       "time.AfterFunc",
       "time.Tick",
       "time.NewTimer",
-      "time.NewTicker",
-      "runtime.Gosched"
+      "time.NewTicker"
     ],
     "pattern_defined": true
   },

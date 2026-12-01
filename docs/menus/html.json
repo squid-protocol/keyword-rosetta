@@ -159,6 +159,7 @@
   "listeners": {
     "core": false,
     "keywords": [
+      "hx-trigger",
       "addEventListener"
     ],
     "pattern_defined": true

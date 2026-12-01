@@ -8,46 +8,46 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | language | red-zone metrics | amber | n/a cells | ledgered shapes | upstream issues |
 |---|---|---|---|---|---|
-| [abap](#abap) | 0 | 0 | 0 | 7 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 |
+| [abap](#abap) | 0 | 0 | 0 | 8 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
 | [acs](#acs) | 3 | 0 | 7 | 4 | #5782 |
-| [ada](#ada) | 0 | 0 | 0 | 5 | #2535 #2546 #2822 |
+| [ada](#ada) | 0 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
 | [agc_assembly](#agc_assembly) | 1 | 0 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
 | [apex](#apex) | 2 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
-| [assembly](#assembly) | 0 | 0 | 0 | 7 | #2535 #2727 #2764 #2858 #2869 |
+| [assembly](#assembly) | 0 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
 | [bms](#bms) | 5 | 1 | 16 | 7 | #2503 #2505 #3077 |
 | [c](#c) | 0 | 1 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
 | [clist](#clist) | 9 | 2 | 7 | 2 | — |
-| [cobol](#cobol) | 0 | 1 | 0 | 21 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 |
+| [cobol](#cobol) | 0 | 1 | 0 | 22 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
 | [cpp](#cpp) | 0 | 1 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
-| [crystal](#crystal) | 6 | 1 | 0 | 4 | #2817 |
+| [crystal](#crystal) | 6 | 1 | 0 | 5 | #2817 #9659 |
 | [csharp](#csharp) | 0 | 0 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
-| [css](#css) | 4 | 3 | 5 | 20 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 |
+| [css](#css) | 4 | 3 | 5 | 21 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 #9659 |
 | [dart](#dart) | 0 | 0 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
-| [db2_sql](#db2_sql) | 9 | 1 | 1 | 7 | #2511 #2655 #2730 #2866 |
-| [dockerfile](#dockerfile) | 3 | 4 | 1 | 21 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 |
-| [embedded_python](#embedded_python) | 7 | 0 | 0 | 15 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 |
-| [fortran](#fortran) | 0 | 2 | 0 | 15 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 |
+| [db2_sql](#db2_sql) | 9 | 1 | 1 | 8 | #2511 #2655 #2730 #2866 #9659 |
+| [dockerfile](#dockerfile) | 3 | 4 | 1 | 22 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 #9659 |
+| [embedded_python](#embedded_python) | 7 | 0 | 0 | 16 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 #9659 |
+| [fortran](#fortran) | 0 | 2 | 0 | 16 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 #9659 |
 | [fsharp](#fsharp) | 8 | 0 | 0 | 6 | #2729 #5780 #9659 |
-| [go](#go) | 6 | 2 | 0 | 14 | #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 |
+| [go](#go) | 6 | 1 | 0 | 15 | #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 #9879 |
 | [groovy](#groovy) | 0 | 1 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
 | [haskell](#haskell) | 3 | 1 | 0 | 16 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
-| [hlasm](#hlasm) | 2 | 0 | 1 | 4 | #2503 |
+| [hlasm](#hlasm) | 2 | 0 | 1 | 5 | #2503 #9659 |
 | [html](#html) | 9 | 5 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
 | [java](#java) | 0 | 0 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
 | [javascript](#javascript) | 0 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
 | [jcl](#jcl) | 2 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
 | [kotlin](#kotlin) | 0 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
-| [livecode](#livecode) | 0 | 0 | 0 | 12 | #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 |
+| [livecode](#livecode) | 0 | 0 | 0 | 13 | #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
 | [lua](#lua) | 0 | 0 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
 | [m4](#m4) | 1 | 1 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
-| [makefile](#makefile) | 4 | 0 | 2 | 19 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 |
+| [makefile](#makefile) | 4 | 0 | 2 | 20 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
 | [markdown](#markdown) | 8 | 1 | 29 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
 | [matlab](#matlab) | 0 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
 | [objective-c](#objective-c) | 0 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
 | [perl](#perl) | 0 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
 | [php](#php) | 0 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
-| [pli](#pli) | 0 | 0 | 0 | 2 | — |
-| [postgresql](#postgresql) | 4 | 1 | 1 | 6 | #2655 #2730 #2866 |
+| [pli](#pli) | 0 | 0 | 0 | 3 | #9659 |
+| [postgresql](#postgresql) | 4 | 1 | 1 | 7 | #2655 #2730 #2866 #9659 |
 | [powershell](#powershell) | 2 | 0 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
 | [python](#python) | 5 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
 | [rexx](#rexx) | 1 | 1 | 2 | 4 | #2503 #2504 #2730 |
@@ -57,12 +57,12 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [scheme](#scheme) | 0 | 0 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
 | [shell](#shell) | 0 | 0 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
 | [solidity](#solidity) | 0 | 0 | 1 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
-| [sqlite](#sqlite) | 9 | 2 | 3 | 17 | #2535 #2547 #2549 #2655 #2730 #2765 #2792 #2822 #2841 #2866 |
+| [sqlite](#sqlite) | 9 | 2 | 3 | 18 | #2535 #2547 #2549 #2655 #2730 #2765 #2792 #2822 #2841 #2866 #9659 |
 | [swift](#swift) | 5 | 0 | 0 | 14 | #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
-| [tcl](#tcl) | 0 | 0 | 0 | 10 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 |
+| [tcl](#tcl) | 0 | 0 | 0 | 11 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
 | [typescript](#typescript) | 0 | 0 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
-| [yacc](#yacc) | 5 | 0 | 2 | 10 | #2644 #2689 #2729 #2770 |
-| [yaml](#yaml) | 5 | 3 | 1 | 16 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 |
+| [yacc](#yacc) | 5 | 0 | 2 | 11 | #2644 #2689 #2729 #2770 #9659 |
+| [yaml](#yaml) | 2 | 1 | 1 | 17 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
 | [zig](#zig) | 0 | 0 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
 | [zscript](#zscript) | 1 | 0 | 5 | 4 | — |
 
@@ -75,6 +75,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.abap | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `abap-args-counts-call-site-keywords` | upstream-bug | [#2824](https://github.com/squid-protocol/gitgalaxy/issues/2824) | (notes) | main.abap records args 7 for 4 declared parameters |
 | `doc-ownership-author-collision-batch2` | upstream-bug | [#2650](https://github.com/squid-protocol/gitgalaxy/issues/2650) [#2659](https://github.com/squid-protocol/gitgalaxy/issues/2659) | — | each language's doc rule included a bare AUTHOR/Author:/meta-name=author alternative that the ownership rule already owns exclusively, so every header author line double… |
@@ -83,7 +84,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.abap** · `* decoy: this suite never uses TRUNCATE and the SY-SUBRC field stays in prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires globals 1, high_risk_execution 1 when the marker is removed. Re-authored 2026-09-06 (keyword-rosetta#73): the previous prose fired nothing (or one keyword), so it asserted nothing about comment stripping.
-- **b.abap** · `lv_note = 'PLAIN TRUNCATE DECOY TEXT'. (inside probe_state)` (string): danger-only decoy (#17 redesign, wave 3): TRUNCATE is abap's own danger keyword and was ALREADY in the retired sentence, but it read 0 — the sentence's own TRY fed abap's safety rule and the Silencer Region dampener (high_risk <- safety, 500 chars, same function) silenced it. That is the same mechanism the pilot found in python, not the 'third shielding profile' this entry previously recorded: abap shields nothing. Dropping TRY takes safety 1->0 and high_risk_execution 0->1. IF and SELECT never counted here (abap's branch and io rules do not match them), which is why no other count moves. Ledger: string-literal-selective-shielding
+- **b.abap** · `lv_note = 'PLAIN TRUNCATE DECOY TEXT'. (inside probe_state)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign, wave 3): TRUNCATE is abap's own danger keyword and was ALREADY in the retired sentence, but it read 0 — the sentence's own TRY fed abap's safety rule and the Silencer Region dampener (high_risk <- safety, 500 chars, same function) silenced it. That is the same mechanism the pilot found in python, not the 'third shielding profile' this entry previously recorded: abap shields nothing. Dropping TRY takes safety 1->0 and high_risk_execution 0->1. IF and SELECT never counted here (abap's branch and io rules do not match them), which is why no other count moves. Ledger: string-literal-selective-shielding
 - **c.abap** · `hack_level = cv_level` (code): inert (underscore + lowercase vs case-sensitive \bHACK\b)
 - **main.abap** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -123,13 +124,14 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.adb | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.adb | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `ada-end-if-branch-inflation` | keyword-overlap | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | (notes) | ada's closing 'end if' re-matches \bif\b: every well-formed if statement counts branch at least twice (if + end if) |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.adb** · `never calls OS_Exit and no loop keyword` (comment): stripped: contributed 0
-- **b.adb** · `Note := "plain OS_Exit decoy text"; (Probe_State)` (string): danger-only decoy (#17 redesign): "OS_Exit" COUNTS from inside the literal (+1), undampened — Probe_State carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 1->0, state_mutation 6->2. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
+- **b.adb** · `Note := "plain OS_Exit decoy text"; (Probe_State)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign): "OS_Exit" COUNTS from inside the literal (+1), undampened — Probe_State carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 1->0, state_mutation 6->2. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
 - **c.adb** · `Hack_Level : Integer` (code): inert (underscore + lowercase vs case-sensitive \bHACK\b); declared without := so no state hit
 - **main.adb** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -205,6 +207,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `asm-call-ret-in-branch` | engine-semantic | [#2764](https://github.com/squid-protocol/gitgalaxy/issues/2764) | (notes) | assembly's branch rule includes call and ret (all control transfers) — correct for asm morphology but it means every probe body's ret and every glue call counts branch (… |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.asm | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `globals-contract-2858` | upstream-bug | [#2858](https://github.com/squid-protocol/gitgalaxy/issues/2858) | — | The globals rule had no stated contract; its two open-defect cells were two one-owner/ambiguity misfires (csharp's `Environment.` prefix counting the planted `Environmen… |
 | `safety-contract-2869` | upstream-bug | [#2869](https://github.com/squid-protocol/gitgalaxy/issues/2869) | — | The safety rule had no stated contract; its two open-defect cells were two diseases each |
 | `api-export-names-suppress-orphan-credit` | upstream-question | [#2727](https://github.com/squid-protocol/gitgalaxy/issues/2727) | — | In these four the api plant NAMES the probe functions -- `global probe_x` (NASM), `Export-ModuleMember -Function probe_x`, `module_function :probe_x`, `namespace export … |
@@ -213,7 +216,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.asm** · `; decoy: this suite never runs hlt and no loop branch stays outside prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires bitwise_ops 1, branch 1, high_risk_execution 1, panics_and_aborts 1, thread_sleeps 1 when the marker is removed; bitwise_ops, panics_and_aborts, thread_sleeps are not manifest keys, so not listed in signals. Re-authored 2026-09-06 (keyword-rosetta#73): the previous prose named 'halts' and 'branch', neither of which assembly's rules match -- it scored 2 only by accident, on the English words 'in' (io's `in` mnemonic) and 'and' (bitwise_ops). hlt and loop are the real mnemonics.
-- **b.asm** · `msg db "plain sys_exit decoy text" (inside probe_state)` (string): danger-only decoy (#17 redesign, wave 3): sys_exit COUNTS from inside the literal (+1), undampened -- probe_state carries no safety keyword. Retiring the shared sentence dropped branch 6->5 (its 'jmp') and io 1->0 (its 'syscall'). state_mutation was 6 until gitgalaxy#2764: probe_state's own 'ret' used to be a branch keyword, so the x3 flux weighting survived the loss of the phantom jmp. With call/ret/jmp out of `branch`, b.asm has no branch context at all and state_mutation reads its raw 2 (inc + dec) -- the same de-amplification #2634 produced for apex. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
+- **b.asm** · `msg db "plain sys_exit decoy text" (inside probe_state)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign, wave 3): sys_exit COUNTS from inside the literal (+1), undampened -- probe_state carries no safety keyword. Retiring the shared sentence dropped branch 6->5 (its 'jmp') and io 1->0 (its 'syscall'). state_mutation was 6 until gitgalaxy#2764: probe_state's own 'ret' used to be a branch keyword, so the x3 flux weighting survived the loss of the phantom jmp. With call/ret/jmp out of `branch`, b.asm has no branch context at all and state_mutation reads its raw 2 (inc + dec) -- the same de-amplification #2634 produced for apex. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
 - **c.asm** · `mov rax, hack_level` (code): inert (underscore + lowercase)
 - **main.asm** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -332,6 +335,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `function-body-length-morphology` | engine-semantic | — | — | The residual shape cells after gitgalaxy#2689's other four mechanisms are accounted for, and they are all the same thing seen from two directions: identical planted inte… |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | a.cpy | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `units-public-main-outside-api-contract` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D2: is_public per function is the union of three sources -- A) the unit's own header matches the language's api rule, B) the unit's name appears i… |
 | `cobol-args-clause-match-morphology` | intended-morphology | — | (notes) | cobol args 1 vs planted 13 is intended morphology, not an authoring gap (bucket-3 test run before ledgering, jcl PARM= precedent checked) |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
@@ -347,7 +351,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.cbl** · `never ALTER this flow and no PERFORM loop` (comment): stripped: contributed 0
-- **a.cpy** · `DISPLAY 'PLAIN ALTER DECOY TEXT'. (inside PROBE-GLOBALS)` (string): danger-only decoy (#17 redesign, wave 3): ALTER is cobol's own danger keyword and was already in the retired sentence, counting +1 undampened — cobol shields nothing and PROBE-GLOBALS carries no safety keyword, so high_risk_execution does not move. What the redesign removes is the contamination: branch 1->0 (the old 'IF') and io 1->0 (the old 'OPEN'). Ledger: string-literal-selective-shielding
+- **a.cpy** · `DISPLAY 'PLAIN ALTER DECOY TEXT'. (inside PROBE-GLOBALS)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign, wave 3): ALTER is cobol's own danger keyword and was already in the retired sentence, counting +1 undampened — cobol shields nothing and PROBE-GLOBALS carries no safety keyword, so high_risk_execution does not move. What the redesign removes is the contamination: branch 1->0 (the old 'IF') and io 1->0 (the old 'OPEN'). Ledger: string-literal-selective-shielding
 - **c.cpy** · `77 HACK-LEVEL PIC 9. / DISPLAY HACK-LEVEL.` (code): INERT (fixed): gitgalaxy#2537 (PR #2622) added hyphenated-identifier guards to the shared debt patterns, so \bHACK\b no longer matches inside HACK-LEVEL and the PROBE-TODO paragraph name no longer adds planned_debt — c.cpy now records exactly the planted * HACK: / * TODO: comments (1 each). Ledger: cobol-hyphen-identifier-debt-leak (resolved)
 - **main.cbl** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -399,13 +403,14 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `state-mutation-2817-plain-reassignment` | engine-semantic | [#2817](https://github.com/squid-protocol/gitgalaxy/issues/2817) | (notes) | gitgalaxy#2817 (deferred from #2765): state_mutation now counts a plain assignment statement -- `x = v`, `obj.attr = v`, `d[k] = v` -- in python, embedded_python and rub… |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `package-manifest-adds-a-graph-node` | intended-morphology | — | (notes) | betweenness_score javascript and python 0.05 against a median of 0.0833335, with identical dependency_links (3) and popularity (0.75) -- so the DAG's edges are right and… |
 | `crystal-api-rule-top-level-def` | upstream-question | — | (notes) | crystal's api rule matches only a column-0 `fun` (a C-callable export) and the web frameworks' `get|post|put|patch|delete "/path"` route macros |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.cr** · `# decoy: this suite never calls abort and has no unless branch` (comment): contributes 0 -- prism strips the comment surface. Prose fires branch 1, high_risk_execution 1 (plus panics_and_aborts, calls_out) when the marker is removed. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys.
-- **b.cr** · `note = "plain system decoy text" (probe_state)` (string): danger-only decoy (#17): "system" COUNTS from inside the literal (+1), undampened -- probe_state carries no safety keyword. Also one plain-assignment state_mutation (note = ...). Ledger: string-literal-selective-shielding, state-flux-branch-weighting
+- **b.cr** · `note = "plain system decoy text" (probe_state)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17): "system" COUNTS from inside the literal (+1), undampened -- probe_state carries no safety keyword. Also one plain-assignment state_mutation (note = ...). Ledger: string-literal-selective-shielding, state-flux-branch-weighting
 - **c.cr** · `hack_level = level` (code): inert (underscore + lowercase)
 - **main.cr** · `phantom_decoy_call` (comment): Graph block-comment decoy: a run of `#` lines (Crystal has no block comment) wrapping a fake call. The phantom call contributes 0 to the calls_out_to topology (entry calls only the three probes).
 
@@ -461,6 +466,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
 | `function-body-length-morphology` | engine-semantic | — | — | The residual shape cells after gitgalaxy#2689's other four mechanisms are accounted for, and they are all the same thing seen from two directions: identical planted inte… |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `tech-debt-floor-census-rebased-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | With the census layer honest (gitgalaxy#2866), these four tech-debt cells stopped inheriting their explanation from raw_state_unreferenced (the cells were out of band be… |
 | `units-documented-structural-absences` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D3: units_documented cannot read 1 for jcl -- it declares NO `doc` rule at all (same shape as the pre-existing api-no-rule-defined entry), so doc_… |
 | `units-public-main-outside-api-contract` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D2: is_public per function is the union of three sources -- A) the unit's own header matches the language's api rule, B) the unit's name appears i… |
@@ -480,7 +486,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - **main.css** · `/* decoy: this suite never uses expression() values and no @media block lives outside prose */` (comment): contributes 0 -- prism strips the comment surface. Prose fires branch 1, high_risk_execution 1 when the marker is removed. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys. 2026-09-08 #2878: the prose carries the rule's anchored form (contract C2) so it still fires 2+ code-stream rules with the marker stripped.
 - **main.css** · `@media / @supports / @container` (code): the three planted branch at-rules are TRIPLE-counted: each is func_start (the #2507/#2513 'closest function-shaped construct' precedent), @media/@supports/@container are branch, and @supports is also safety — one @supports line = 3 signals
-- **b.css** · `content: "plain expression() decoy text" (@keyframes probe-state)` (string): the declaration goes INSIDE the existing @keyframes probe-state block, so structural_boundaries and func_start are unmoved; a new selector would have cost class_start +1. `expression` is css's own danger vocabulary (the IE expression() sink c.css plants for real). 2026-09-08 #2878: the literal carries the rule's anchored form (contract C2) so it keeps asserting the stream contract's +1.
+- **b.css** · `content: "plain expression() decoy text" (@keyframes probe-state)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. the declaration goes INSIDE the existing @keyframes probe-state block, so structural_boundaries and func_start are unmoved; a new selector would have cost class_start +1. `expression` is css's own danger vocabulary (the IE expression() sink c.css plants for real). 2026-09-08 #2878: the literal carries the rule's anchored form (contract C2) so it keeps asserting the stream contract's +1.
 - **main.css** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
 </details>
@@ -530,6 +536,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `tech-debt-floor-census-rebased-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | With the census layer honest (gitgalaxy#2866), these four tech-debt cells stopped inheriting their explanation from raw_state_unreferenced (the cells were out of band be… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | — | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
@@ -539,7 +546,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.sql** · `-- decoy: this shell never runs EXECUTE IMMEDIATE and no FETCH arrives outside prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires high_risk_execution 1 (EXECUTE IMMEDIATE) and io 1 (FETCH, not followed by FIRST) when the marker is removed; verified against the live compiled rules and by main's counts staying at their planted values in the report run.
-- **b.sql** · `INSERT INTO T1 VALUES ('plain DROP DATABASE decoy text'); (probe_state's carrier statement)` (string): danger-only literal, +1 high_risk_execution in b.sql (DROP DATABASE matches inside the string -- gitgalaxy#2535, no literal shielding). Same sentence as sqlite's decoy for cross-language comparability. Fillers (plain/decoy/text) checked against the menu: no other rule fires. Placed in probe_state, which carries no safety keywords, keeping the Silencer Region out of the experiment; b-file placement matches the corpus majority (see risk-safety-score-decoy-file-shortcircuit).
+- **b.sql** · `INSERT INTO T1 VALUES ('plain DROP DATABASE decoy text'); (probe_state's carrier statement)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only literal, +1 high_risk_execution in b.sql (DROP DATABASE matches inside the string -- gitgalaxy#2535, no literal shielding). Same sentence as sqlite's decoy for cross-language comparability. Fillers (plain/decoy/text) checked against the menu: no other rule fires. Placed in probe_state, which carries no safety keywords, keeping the Silencer Region out of the experiment; b-file placement matches the corpus majority (see risk-safety-score-decoy-file-shortcircuit).
 - **a.sql** · `DECLARE HACK_LEVEL VARCHAR(128)` (code): contributes 0 -- db2_sql's fragile_debt is GLOBAL_FRAGILE_DEBT run over the comment stream only (detector.comment_analysis), so a code identifier carrying HACK never reaches it. a.sql's fragile_debt stayed 0 in the report run.
 - **main.sql** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -570,6 +577,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `slicer-segments-statements-not-functions` | engine-semantic | [#2792](https://github.com/squid-protocol/gitgalaxy/issues/2792) | — | functions_found dockerfile 17 and sqlite 31 against a median of 13 (the SPEC's 12 probes + entry) |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.dockerfile | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.dockerfile | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `tech-debt-floor-census-rebased-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | With the census layer honest (gitgalaxy#2866), these four tech-debt cells stopped inheriting their explanation from raw_state_unreferenced (the cells were out of band be… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
@@ -586,7 +594,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.dockerfile** · `# decoy: this suite never calls exec and no while loop runs outside prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires branch 1, high_risk_execution 1 when the marker is removed. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys.
-- **b.dockerfile** · `RUN export NOTE="plain eval decoy text" (the NOTE export line)` (string): danger-only decoy (#17 redesign): "eval" was already dockerfile's own danger keyword and still COUNTS from inside the literal (+1) — what the redesign removes is the branch/io contamination that made the old read ambiguous. Retiring the shared sentence also dropped branch 1->0, io 1->0, state_mutation 4->2. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
+- **b.dockerfile** · `RUN export NOTE="plain eval decoy text" (the NOTE export line)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign): "eval" was already dockerfile's own danger keyword and still COUNTS from inside the literal (+1) — what the redesign removes is the branch/io contamination that made the old read ambiguous. Retiring the shared sentence also dropped branch 1->0, io 1->0, state_mutation 4->2. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
 - **main.dockerfile** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
 </details>
@@ -613,6 +621,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `state-mutation-2817-plain-reassignment` | engine-semantic | [#2817](https://github.com/squid-protocol/gitgalaxy/issues/2817) | (notes) | gitgalaxy#2817 (deferred from #2765): state_mutation now counts a plain assignment statement -- `x = v`, `obj.attr = v`, `d[k] = v` -- in python, embedded_python and rub… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.py | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `embedded-python-classifier-import-floor` | intended-morphology | [#2875](https://github.com/squid-protocol/gitgalaxy/issues/2875) | — | embedded_python import reads 7 against the cross-language median of 3, and cannot read less than 4: the language IS its import |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
 | `batch4-dual-keyword-overlaps` | keyword-overlap | — | — | Collective entry for batch 4's finditer-confirmed dual-rule keywords, each detailed in its language's manifest notes: agc RESUME (cleanup+branch), livecode global (globa… |
@@ -624,7 +633,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.py** · `# decoy: this suite never calls machine.reset and no while loop runs outside prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires branch 2, high_risk_execution 1 when the marker is removed. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys.
-- **b.py** · `note = "plain machine.reset decoy line" (probe_state)` (string): danger-only decoy (#17 redesign): "machine.reset" COUNTS from inside the literal (+1), undampened — probe_state carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 2->0, safety 3->2, io 1->0, state_mutation 6->2. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
+- **b.py** · `note = "plain machine.reset decoy line" (probe_state)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign): "machine.reset" COUNTS from inside the literal (+1), undampened — probe_state carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 2->0, safety 3->2, io 1->0, state_mutation 6->2. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
 - **c.py** · `hack_level = level` (code): inert (underscore)
 - **main.py** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -643,6 +652,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | (notes) | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | — | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `fortran-common-globals-safety-dual-classification` | intended-morphology | — | — | fortran reads safety_bypasses 3 against a planted 2 because probe_globals plants a COMMON block, which legitimately fires BOTH rules |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `fortran-goto-dual-branch-highrisk` | keyword-overlap | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | (notes) | GOTO is in both fortran's branch rule and its high_risk_execution rule — one planted GOTO counts both |
@@ -658,7 +668,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.f90** · `never uses GOTO and no DO loop -> re-authored 2026-09-08: `this suite never calls STOP and no DO loop appears outside prose`` (comment): stripped: contributed 0 2026-09-08 #2878: the prose carries the rule's anchored form (contract C2) so it still fires 2+ code-stream rules with the marker stripped.
-- **b.f90** · `NOTE = 'PLAIN ASSIGN DECOY TEXT'` (string): danger-only decoy (#17 redesign): ASSIGN COUNTS from inside the literal (+1) -- same unshielded read as before, now uncontaminated. ASSIGN chosen over GOTO deliberately: GOTO is ALSO a fortran branch keyword, so the old literal's phantom branch context tripled this file's 2 assignments via the flux weighting (state 6) and added branch +2/io +1 noise. Now state reads 2 raw at x1.
+- **b.f90** · `NOTE = 'PLAIN ASSIGN DECOY TEXT'` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign): ASSIGN COUNTS from inside the literal (+1) -- same unshielded read as before, now uncontaminated. ASSIGN chosen over GOTO deliberately: GOTO is ALSO a fortran branch keyword, so the old literal's phantom branch context tripled this file's 2 assignments via the flux weighting (state 6) and added branch +2/io +1 noise. Now state reads 2 raw at x1.
 - **c.f90** · `HACK_LEVEL = LEV` (code): inert (underscore tokenization, as python) — but the assignment itself counts state_mutation +1 (fortran counts every NAME = value)
 - **main.f90** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -702,17 +712,17 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
 - 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
-- 🔴 `doc`: 13 vs median 1 (+1200%)
+- 🔴 `doc`: 5 vs median 1 (+400%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
-- 🟡 `risk_cognitive_load`: 0.809575 vs median 1.29535 (-38%)
-- 🟡 `risk_documentation`: 63.0953 vs median 93.75 (-33%)
+- 🟡 `risk_cognitive_load`: 0.9715 vs median 1.29535 (-25%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `composite-nonlinearity-amplifies-in-band-inputs` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) | — | These are the shape cells that survive every other explanation, and they are the interesting ones: mainstream procedural languages whose every INPUT is in band -- branch… |
+| `go-doc-block-above-declaration` | engine-semantic | [#9879](https://github.com/squid-protocol/gitgalaxy/issues/9879) | (notes) | gitgalaxy#9879 (issues #9807-#9809) moved Go's file-level doc count to the godoc definition: one hit per comment block (`//` lines or one `/* */`) directly above a top-l… |
 | `go-doc-counts-every-line-comment` | engine-semantic | [#9345](https://github.com/squid-protocol/gitgalaxy/issues/9345) | (notes) | Go's doc rule is `^//[ \t]+\S` (gitgalaxy#8863 / PR #9325): a `// text` line comment counts as doc wherever it sits |
 | `module-tree-import-resolvers-flat-shell-layout` | engine-semantic | — | (notes) | Under the gitgalaxy#3798 import-graph accuracy resolvers in `network_risk_sensor.py`, Go (#6571, `core/go_modules.py`), Rust (#4544/#6603, `core/rust_modules.py`) and Sw… |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
@@ -808,6 +818,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | — | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
 | `hlasm-stated-absences` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | Both rules are None by real morphology, not engine gap (gitgalaxy#2503's landing; the profile documents each inline) |
 | `planted-comment-tags-exceed-zero-median` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposur… |
@@ -815,7 +826,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.asm** · `*ROSDECOY ABEND 777 AFTER EXEC CICS DELAY STAYS PROSE` (comment): contributes 0 -- prism's bms-mode positional stripper (gitgalaxy#2503 widened the gate to hlasm) removes the column-1 * line. With the marker stripped the prose is statement-shaped by necessity (every hlasm code-stream rule anchors the operation field): name ROSDECOY + op ABEND fires high_risk_execution AND panics_and_aborts (the #2878 termination dual), and the unanchored EXEC CICS DELAY alternative fires thread_sleeps AND concurrency (the pli-inherited CICS dual) -- four rules from one stripped line.
-- **main.asm** · `DC C'EXEC CICS ABEND decoy text'` (string): +1 high_risk_execution in main.asm, the SPEC's literal-counting assertion: hlasm's statement-anchored rules cannot be struck mid-line, but the EXEC CICS command alternations are unanchored (they match wherever the translator-level text appears), so a danger phrase inside a C'...' literal counts like code (gitgalaxy#2535). Spill: panics_and_aborts +1 (EXEC CICS ABEND is the deliberate #2878 dual, so main reads 2 = the ABEND statement + this literal). Placed in PROBEIO, which carries no safety keywords, keeping the Silencer Region out of the experiment. The DC is unnamed so globals stays 0.
+- **main.asm** · `DC C'EXEC CICS ABEND decoy text'` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0) and its panics_and_aborts spill 2 -> 1; the text below is the pre-mask history. +1 high_risk_execution in main.asm, the SPEC's literal-counting assertion: hlasm's statement-anchored rules cannot be struck mid-line, but the EXEC CICS command alternations are unanchored (they match wherever the translator-level text appears), so a danger phrase inside a C'...' literal counts like code (gitgalaxy#2535). Spill: panics_and_aborts +1 (EXEC CICS ABEND is the deliberate #2878 dual, so main reads 2 = the ABEND statement + this literal). Placed in PROBEIO, which carries no safety keywords, keeping the Silencer Region out of the experiment. The DC is unnamed so globals stays 0.
 - **a.asm** · `HACKLBL (PROBEGLB's local label)` (code): contributes 0: fragile_debt's shared rule is \b-anchored, so the HACK inside the HACKLBL identifier never matches in the code stream (rule 18: the debt rules DO sweep the code stream; this asserts the boundary, not comment anchoring). The label is a named DS 0H, which globals deliberately excludes (DC-only, the Rule 17 DSECT-layout ambiguity), so globals stays 2.
 - **main.asm** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -1019,6 +1030,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.lc | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.lc | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `batch4-dual-keyword-overlaps` | keyword-overlap | — | — | Collective entry for batch 4's finditer-confirmed dual-rule keywords, each detailed in its language's manifest notes: agc RESUME (cleanup+branch), livecode global (globa… |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
@@ -1032,7 +1044,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.lc** · `-- decoy: this suite never quits and the quit word stays in prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires branch 1, high_risk_execution 1 when the marker is removed. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys. 2026-09-08 #2878: the prose carries the rule's anchored form (contract C2) so it still fires 2+ code-stream rules with the marker stripped.
-- **b.lc** · `put "plain quit decoy text" into tNote (probe_state)` (string): danger-only decoy (#17 redesign): "quit" COUNTS from inside the literal (+1), undampened — probe_state carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 2->0, safety 1->0, state_mutation 9->3. Ledger: string-literal-selective-shielding, state-flux-branch-weighting 2026-09-08 #2878: the literal carries the rule's anchored form (contract C2) so it keeps asserting the stream contract's +1.
+- **b.lc** · `put "plain quit decoy text" into tNote (probe_state)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign): "quit" COUNTS from inside the literal (+1), undampened — probe_state carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 2->0, safety 1->0, state_mutation 9->3. Ledger: string-literal-selective-shielding, state-flux-branch-weighting 2026-09-08 #2878: the literal carries the rule's anchored form (contract C2) so it keeps asserting the stream contract's +1.
 - **a.lc** · `global gRegion / global gHome` (code): global is dual globals+safety_bypasses in livecode (a bypasses 2, predicted from the menus before scanning)
 - **main.lc** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -1121,6 +1133,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | (notes) | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.mk | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `units-documented-structural-absences` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D3: units_documented cannot read 1 for jcl -- it declares NO `doc` rule at all (same shape as the pre-existing api-no-rule-defined entry), so doc_… |
 | `units-public-main-outside-api-contract` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D2: is_public per function is the union of three sources -- A) the unit's own header matches the language's api rule, B) the unit's name appears i… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
@@ -1139,7 +1152,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.mk** · `# decoy: this suite never runs sudo apt and no wget call lives outside prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires high_risk_execution 1, io 1 when the marker is removed. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys.
-- **b.mk** · `NOTE != echo "plain sudo decoy text" (the module-level NOTE assignment)` (string): danger-only decoy (#17 redesign): "sudo" COUNTS from inside the literal (+1), undampened — the module-level NOTE assignment carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped io 1->0. Ledger: string-literal-selective-shielding
+- **b.mk** · `NOTE != echo "plain sudo decoy text" (the module-level NOTE assignment)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign): "sudo" COUNTS from inside the literal (+1), undampened — the module-level NOTE assignment carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped io 1->0. Ledger: string-literal-selective-shielding
 - **main.mk** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
 </details>
@@ -1291,11 +1304,12 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `risk-safety-score-decoy-file-shortcircuit` | engine-semantic | — | — | _calc_safety returns 0.0 the moment attack_hits == 0 (signal_processor.py -- the same zero-input short-circuit family as risk-api-exposure-zero-api-shortcircuit), and th… |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.pli** · `OPEN FILE(NOTES) and IF SQLCODE checks live in prose only` (comment): stripped: contributed 0. The prose carries three anchored code-stream forms (contract C2): OPEN FILE( is io's record-I/O shape, IF SQLCODE is safety's embedded-SQL response test, and the bare IF is branch's -- pli's core menus are empty (statement-anchored rules), so the decoy plants the rules' own shapes, the fortran/bms precedent.
-- **a.pli** · `DCL MSG CHAR(22) INIT('PLAIN STOP; DECOY TEXT') (inside PROBE_GLOBALS)` (string): danger-only decoy (#17 design): STOP; COUNTS from inside the literal (+1, unshielded -- gitgalaxy#2535, no literal-shielding mechanism) and also counts panics_and_aborts +1 (unscored dual, gitgalaxy#2878's termination family -- same as fortran's STOP). STOP; is pli's own statement-shaped danger keyword; it is not a branch keyword, so no phantom flux context. Planted via DCL ... INIT (pli's declaration initial value), not an assignment, so state_mutation stays 0 in this file. PROBE_GLOBALS carries no safety keyword, keeping the Silencer Region out of the experiment.
+- **a.pli** · `DCL MSG CHAR(22) INIT('PLAIN STOP; DECOY TEXT') (inside PROBE_GLOBALS)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 design): STOP; COUNTS from inside the literal (+1, unshielded -- gitgalaxy#2535, no literal-shielding mechanism) and also counts panics_and_aborts +1 (unscored dual, gitgalaxy#2878's termination family -- same as fortran's STOP). STOP; is pli's own statement-shaped danger keyword; it is not a branch keyword, so no phantom flux context. Planted via DCL ... INIT (pli's declaration initial value), not an assignment, so state_mutation stays 0 in this file. PROBE_GLOBALS carries no safety keyword, keeping the Silencer Region out of the experiment.
 - **c.pli** · `DCL HACK_LEVEL FIXED BIN(15);` (code): inert (underscore tokenization, as python -- \bHACK\b cannot fire mid-identifier; the gitgalaxy#2537 hyphen guard is not even needed). c.pli records exactly the planted /* HACK: */ comment (1).
 - **main.pli** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -1317,6 +1331,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | (notes) | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `tech-debt-floor-census-rebased-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | With the census layer honest (gitgalaxy#2866), these four tech-debt cells stopped inheriting their explanation from raw_state_unreferenced (the cells were out of band be… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
@@ -1325,7 +1340,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.sql** · `-- decoy: this suite never runs DROP DATABASE and no VACUUM or DISCARD lives outside prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires high_risk_execution 1 (DROP DATABASE) and cleanup 2 (VACUUM, DISCARD) when the marker is removed; both are manifest keys.
-- **b.sql** · `PERFORM 'plain DROP DATABASE decoy text'; (probe_state's carrier statement)` (string): danger-only decoy: 'DROP DATABASE' COUNTS from inside the literal (+1 high_risk_execution). postgresql's danger vocabulary is multi-word or call-shaped, so the literal needs two words, as in sqlite. DROP DATABASE is not a safety_bypasses or cleanup keyword (those take DROP TABLE/VIEW/INDEX/...), so nothing else moves. Ledger: string-literal-selective-shielding
+- **b.sql** · `PERFORM 'plain DROP DATABASE decoy text'; (probe_state's carrier statement)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy: 'DROP DATABASE' COUNTS from inside the literal (+1 high_risk_execution). postgresql's danger vocabulary is multi-word or call-shaped, so the literal needs two words, as in sqlite. DROP DATABASE is not a safety_bypasses or cleanup keyword (those take DROP TABLE/VIEW/INDEX/...), so nothing else moves. Ledger: string-literal-selective-shielding
 - **c.sql** · `PERFORM hack_level;` (code): inert (underscore + lowercase)
 - **main.sql** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -1634,6 +1649,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `risk-api-exposure-zero-api-shortcircuit` | engine-semantic | — | — | _calc_api_exposure (signal_processor.py L1721) opens with `if api_hits == 0: return 0.0` |
 | `slicer-segments-statements-not-functions` | engine-semantic | [#2792](https://github.com/squid-protocol/gitgalaxy/issues/2792) | — | functions_found dockerfile 17 and sqlite 31 against a median of 13 (the SPEC's 12 probes + entry) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.sql | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `tech-debt-floor-census-rebased-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | With the census layer honest (gitgalaxy#2866), these four tech-debt cells stopped inheriting their explanation from raw_state_unreferenced (the cells were out of band be… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
@@ -1650,7 +1666,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.sql** · `-- decoy: this suite never runs DROP DATABASE and no SELECT statement lives outside prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires high_risk_execution 1, io 1, structural_boundaries 1 when the marker is removed; structural_boundaries is not a manifest key, so not listed in signals. Re-authored 2026-09-06 (keyword-rosetta#73): the previous prose fired nothing (or one keyword), so it asserted nothing about comment stripping.
-- **b.sql** · `SELECT 'plain DROP DATABASE decoy text'; (probe_state's carrier statement)` (string): danger-only decoy (#17 redesign, wave 3): 'DROP DATABASE' COUNTS from inside the literal (+1). sqlite's danger vocabulary is multi-word (PRAGMA legacy_alter_table | DROP DATABASE) or a line-anchored dot-command, so a single bare token cannot express it — this is the one language where the decoy needs two words. Retiring the shared sentence dropped io 5->3 (its UPDATE and SELECT both being io keywords) and state_mutation 3->2 (its UPDATE). The carrier SELECT keeps its own io hit; b.sql io 3 is now planted UPDATE + carrier SELECT + .read. Ledger: string-literal-selective-shielding
+- **b.sql** · `SELECT 'plain DROP DATABASE decoy text'; (probe_state's carrier statement)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign, wave 3): 'DROP DATABASE' COUNTS from inside the literal (+1). sqlite's danger vocabulary is multi-word (PRAGMA legacy_alter_table | DROP DATABASE) or a line-anchored dot-command, so a single bare token cannot express it — this is the one language where the decoy needs two words. Retiring the shared sentence dropped io 5->3 (its UPDATE and SELECT both being io keywords) and state_mutation 3->2 (its UPDATE). The carrier SELECT keeps its own io hit; b.sql io 3 is now planted UPDATE + carrier SELECT + .read. Ledger: string-literal-selective-shielding
 - **c.sql** · `hack_level;` (code): inert (underscore + lowercase)
 - **main.sql** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
@@ -1702,6 +1718,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `function-body-length-morphology` | engine-semantic | — | — | The residual shape cells after gitgalaxy#2689's other four mechanisms are accounted for, and they are all the same thing seen from two directions: identical planted inte… |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.tcl | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.tcl | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `encapsulation-scope-is-not-visibility` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | The encapsulation contract (gitgalaxy#2766, docs/encapsulation_rule_contract.md C4) states one hit as a declaration-position marker excluding a name from the public surf… |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
@@ -1712,7 +1729,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.tcl** · `# decoy: this suite never execs and the exit word stays in prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires high_risk_execution 1, panics_and_aborts 1 when the marker is removed; panics_and_aborts is not a manifest key, so not listed in signals. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys.
-- **b.tcl** · `set note "plain exec decoy text" (probe_state)` (string): danger-only decoy (#17 redesign): "exec" COUNTS from inside the literal (+1), undampened — probe_state carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 2->0, safety 1->0, io 2->1, safety_bypasses 3->2, state_mutation 9->3. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
+- **b.tcl** · `set note "plain exec decoy text" (probe_state)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17 redesign): "exec" COUNTS from inside the literal (+1), undampened — probe_state carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 2->0, safety 1->0, io 2->1, safety_bypasses 3->2, state_mutation 9->3. Ledger: string-literal-selective-shielding, state-flux-branch-weighting
 - **main.tcl** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
 </details>
@@ -1765,6 +1782,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `api-non-function-surfaces` | engine-semantic | [#2729](https://github.com/squid-protocol/gitgalaxy/issues/2729) | — | These languages have no per-function visibility construct at all, so their api rule matches a FILE-level declaration and the corpus plants one per file: css `@property -… |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `units-public-main-outside-api-contract` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D2: is_public per function is the union of three sources -- A) the unit's own header matches the language's api rule, B) the unit's name appears i… |
 | `yacc-test-no-native-testing-concept` | engine-semantic | — | — | yacc.py's test rule is None |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
@@ -1776,7 +1794,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.y** · `/* decoy: this suite never calls abort and no while loop lives outside a rule action */` (comment): contributes 0 -- prism strips the comment surface. Prose fires branch 1, high_risk_execution 1, panics_and_aborts 1 when the marker is removed; panics_and_aborts is not a manifest key, so not listed in signals. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys.
-- **b.y** · `(void)"plain abort decoy text" (probe_state action block)` (string): RECORD-ONLY (keyword-rosetta#71): the literal has been in b.y since the #17 redesign and is the whole of b.y's high_risk_execution 1, but the decoys array was left empty, so yacc read as a language with no decoy at all. No count changes with this entry. The `(void)` cast keeps it a statement inside the C action block without adding a state_mutation; `abort` is yacc's own danger vocabulary (abort|exit|YYNOMEM) and is not a branch keyword.
+- **b.y** · `(void)"plain abort decoy text" (probe_state action block)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. RECORD-ONLY (keyword-rosetta#71): the literal has been in b.y since the #17 redesign and is the whole of b.y's high_risk_execution 1, but the decoys array was left empty, so yacc read as a language with no decoy at all. No count changes with this entry. The `(void)` cast keeps it a statement inside the C action block without adding a state_mutation; `abort` is yacc's own danger vocabulary (abort|exit|YYNOMEM) and is not a branch keyword.
 - **main.y** · `phantom_decoy_call` (comment): Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology.
 
 </details>
@@ -1786,13 +1804,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `avg_func_args`: 0 vs median 1 (-100%)
-- 🔴 `cleanup`: 0 vs median 2 (-100%)
-- 🔴 `globals`: 0 vs median 2 (-100%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
-- 🔴 `telemetry`: 0 vs median 2 (-100%)
-- 🟡 `encapsulation_ratio`: 1 vs median 0.75 (+33%)
 - 🟡 `risk_api_exposure`: 15.9363 vs median 31.8725 (-50%)
-- 🟡 `safety_bypasses`: 1 vs median 2 (-50%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
 
@@ -1803,6 +1816,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `container-construct-reads-as-class-start` | engine-semantic | — | — | The SPEC probe program is function-only: 12 probes plus an entry point, no type declarations, so 40 of 46 languages plant class_start 0 and the corpus median is 0 |
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
 | `secrets-lens-inert-formats` | engine-semantic | — | — | The SPEC's engine-lens secret plant (one comment-form `api_key = "R0SETTA-PLANT-SECRET-2026"` in every language's c.<ext>, 46/46) reads a uniform 25.0 in 44 languages; m… |
+| `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
 | `no-lock-construct-sync-locks` | intended-morphology | — | — | No lock/serialization construct exists, per-language: css and html -- markup and styling have no shared mutable state to serialize (html's closest stability idioms reado… |
@@ -1818,7 +1832,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.yml** · `# decoy: this suite never calls eval and no while loop runs outside prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires branch 1, high_risk_execution 1 when the marker is removed. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys.
-- **b.yml** · `NOTE: "plain eval decoy text" (probe_state env block)` (string): replaces the value of the existing NOTE key in probe_state's env block, so state_mutation (which the env: block header carries) and args are unmoved. Same shape as dockerfile's RUN export NOTE=.
+- **b.yml** · `NOTE: "plain eval decoy text" (probe_state env block)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. replaces the value of the existing NOTE key in probe_state's env block, so state_mutation (which the env: block header carries) and args are unmoved. Same shape as dockerfile's RUN export NOTE=.
 - **main.yml** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
 </details>
