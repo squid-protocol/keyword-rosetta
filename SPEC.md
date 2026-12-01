@@ -233,7 +233,12 @@ Verified empirically; every generator must account for them:
    layer's weighted view (`risk_state_flux`, safety), never in the recorded count a
    manifest pins. Bake every literal keyword into the file's expected counts and
    describe it in the decoy's `outcome` field.
-4. **Known keyword overlaps** (record, don't avoid): `assert` hits both `safety`
+4. **Go's `doc` is godoc's, per comment block** (gitgalaxy#9879, 2026-12-01): one hit per comment block
+   directly above a top-level declaration (`func`/`type`/`var`/`const`/`package`, no blank line between), not
+   one per `//` line. The two-line header every Go shell opens with sits directly above `package main`, so it
+   counts once per file as the package doc -- a property of the shell, not a plant (main.go doc 2 = header +
+   the planted entry comment; c.go doc 1 = header only). Comments inside bodies and trailing comments count 0.
+5. **Known keyword overlaps** (record, don't avoid): `assert` hits both `safety`
    and `test`; `os.`/`sys.` prefixes needed for `globals` also hit python-family
    `io`. Every language will have its own — the report run reveals them.
 
