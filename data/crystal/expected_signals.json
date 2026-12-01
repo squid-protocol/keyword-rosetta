@@ -88,7 +88,7 @@
       "class_start": 0,
       "branch": 0,
       "io": 0,
-      "high_risk_execution": 1,
+      "high_risk_execution": 0,
       "globals": 0,
       "test": 0,
       "safety": 0,
@@ -181,7 +181,7 @@
       "signals": [
         "high_risk_execution"
       ],
-      "outcome": "danger-only decoy (#17): \"system\" COUNTS from inside the literal (+1), undampened -- probe_state carries no safety keyword. Also one plain-assignment state_mutation (note = ...). Ledger: string-literal-selective-shielding, state-flux-branch-weighting"
+      "outcome": "INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17): \"system\" COUNTS from inside the literal (+1), undampened -- probe_state carries no safety keyword. Also one plain-assignment state_mutation (note = ...). Ledger: string-literal-selective-shielding, state-flux-branch-weighting"
     },
     {
       "file": "c.cr",
@@ -200,5 +200,5 @@
       "outcome": "Graph block-comment decoy: a run of `#` lines (Crystal has no block comment) wrapping a fake call. The phantom call contributes 0 to the calls_out_to topology (entry calls only the three probes)."
     }
   ],
-  "notes": "Lexical family line_exclusive (# only). No classes: class_start 0 is SPEC rule 2's tripwire (gitgalaxy#5781's note to plant class/struct/module was not followed -- it contradicts SPEC rule 2). Probes are top-level `def`s taking one type-restricted argument; the import chain is `require \"./x\"`. api 0 planted: the engine's api rule counts only a column-0 `fun` (C export) and `get \"/path\"` route macros, never a top-level `def` (public by default); a `fun` probe would also drop out of the `args` rule (def/macro parameter lists only) -- ledger crystal-api-rule-top-level-def. api_orphan_credit 3 in a/b/c (uncalled probes, nothing names them); main 0. state_mutation: main 3 (disk/folder/plug =), a 2 (region/args =), b 3 (note = plus .push/.pop), c 1 (hack_level =); plain re-assignment counts per gitgalaxy#2817. Incidental unplanted reads, not asserted: main ipc_rpc_bridges 1 + panics_and_aborts 1 (abort/system), b explicit_casts 1 (unsafe_as) -- `items : Array` is deliberately unparenthesised because `Array(Int32)` in a parameter list reads as a call to Array in calls_out_to. shard.yml is the idiomatic manifest and is not asserted (yaml scan, doc 1). Secret plant: c.cr comment-form api_key, sec_hardcoded_secrets 1. 2026-11-13: joined ledger entries state-mutation-2817-plain-reassignment (state_mutation 9 vs 2 median) and package-manifest-adds-a-graph-node (shard.yml adds a 5th graph node -> betweenness_score 0.05)."
+  "notes": "Lexical family line_exclusive (# only). No classes: class_start 0 is SPEC rule 2's tripwire (gitgalaxy#5781's note to plant class/struct/module was not followed -- it contradicts SPEC rule 2). Probes are top-level `def`s taking one type-restricted argument; the import chain is `require \"./x\"`. api 0 planted: the engine's api rule counts only a column-0 `fun` (C export) and `get \"/path\"` route macros, never a top-level `def` (public by default); a `fun` probe would also drop out of the `args` rule (def/macro parameter lists only) -- ledger crystal-api-rule-top-level-def. api_orphan_credit 3 in a/b/c (uncalled probes, nothing names them); main 0. state_mutation: main 3 (disk/folder/plug =), a 2 (region/args =), b 3 (note = plus .push/.pop), c 1 (hack_level =); plain re-assignment counts per gitgalaxy#2817. Incidental unplanted reads, not asserted: main ipc_rpc_bridges 1 + panics_and_aborts 1 (abort/system), b explicit_casts 1 (unsafe_as) -- `items : Array` is deliberately unparenthesised because `Array(Int32)` in a parameter list reads as a call to Array in calls_out_to. shard.yml is the idiomatic manifest and is not asserted (yaml scan, doc 1). Secret plant: c.cr comment-form api_key, sec_hardcoded_secrets 1. 2026-11-13: joined ledger entries state-mutation-2817-plain-reassignment (state_mutation 9 vs 2 median) and package-manifest-adds-a-graph-node (shard.yml adds a 5th graph node -> betweenness_score 0.05). 2026-12-01 (keyword-rosetta string re-plant, gitgalaxy#9709): the engine masks string literals in this language, so b.cr's string decoy now reads high_risk_execution 0 (was 1) -- the decoy is inert as SPEC intends; manifest expectation 1 -> 0, nothing else moves."
 }
