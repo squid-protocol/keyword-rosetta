@@ -417,7 +417,7 @@
    "abap": 0.223983,
    "acs": 0.223983,
    "ada": 0.223983,
-   "agc_assembly": 0.223983,
+   "agc_assembly": 0.2220945,
    "apex": 0.223983,
    "assembly": 0.223983,
    "bms": 0.223983,
@@ -1833,7 +1833,7 @@
    "abap": 0.223983,
    "acs": 0.223983,
    "ada": 0.223983,
-   "agc_assembly": 0.223983,
+   "agc_assembly": 0.2220945,
    "apex": 0.223983,
    "assembly": 0.223983,
    "bms": 0.223983,
@@ -1892,7 +1892,7 @@
    "abap": 223.983,
    "acs": 223.983,
    "ada": 223.983,
-   "agc_assembly": 223.983,
+   "agc_assembly": 222.0945,
    "apex": 223.983,
    "assembly": 223.983,
    "bms": 223.983,
@@ -1951,7 +1951,7 @@
    "abap": 0.0833335,
    "acs": 0.0833335,
    "ada": 0.0833335,
-   "agc_assembly": 0.0833335,
+   "agc_assembly": 0.02083325,
    "apex": 0.0833335,
    "assembly": 0.0833335,
    "bms": 0.0833335,
@@ -2010,7 +2010,7 @@
    "abap": 0.23958325,
    "acs": 0.23958325,
    "ada": 0.23958325,
-   "agc_assembly": 0.23958325,
+   "agc_assembly": 0.328125,
    "apex": 0.23958325,
    "assembly": 0.23958325,
    "bms": 0.23958325,
@@ -2069,7 +2069,7 @@
    "abap": 0.5,
    "acs": 0.5,
    "ada": 0.5,
-   "agc_assembly": 0.5,
+   "agc_assembly": 0.54175,
    "apex": 0.5,
    "assembly": 0.5,
    "bms": 0.5,
@@ -2128,7 +2128,7 @@
    "abap": 0.75,
    "acs": 0.75,
    "ada": 0.75,
-   "agc_assembly": 0.75,
+   "agc_assembly": 1.25,
    "apex": 0.75,
    "assembly": 0.75,
    "bms": 0.75,
@@ -2187,7 +2187,7 @@
    "abap": 0.015,
    "acs": 0.015,
    "ada": 0.015,
-   "agc_assembly": 0.015,
+   "agc_assembly": 0.025,
    "apex": 0.015,
    "assembly": 0.015,
    "bms": 0.015,
@@ -3485,7 +3485,7 @@
    "abap": 2.373875,
    "acs": 2.3773,
    "ada": 2.37685,
-   "agc_assembly": 2.371925,
+   "agc_assembly": 2.373425,
    "apex": 2.3899,
    "assembly": 2.375925,
    "bms": 2.3625249999999998,
@@ -3544,7 +3544,7 @@
    "abap": 23.5,
    "acs": 27.75,
    "ada": 27,
-   "agc_assembly": 19.25,
+   "agc_assembly": 21.5,
    "apex": 26.25,
    "assembly": 28.25,
    "bms": 14,
@@ -3603,7 +3603,7 @@
    "abap": 16,
    "acs": 18.5,
    "ada": 19.5,
-   "agc_assembly": 13.25,
+   "agc_assembly": 15.5,
    "apex": 17.75,
    "assembly": 20.25,
    "bms": 8.75,
@@ -3662,7 +3662,7 @@
    "abap": 4.5,
    "acs": 5.770833333333333,
    "ada": 5.520833333333333,
-   "agc_assembly": 3.4791666666666665,
+   "agc_assembly": 4.041666666666667,
    "apex": 5.3125,
    "assembly": 5.1875,
    "bms": 2.625,
@@ -3780,7 +3780,7 @@
    "abap": 148,
    "acs": 135.5,
    "ada": 164.5,
-   "agc_assembly": 151,
+   "agc_assembly": 171,
    "apex": 138.25,
    "assembly": 145.75,
    "bms": 214.25,
@@ -3839,7 +3839,7 @@
    "abap": 178,
    "acs": 120,
    "ada": 144,
-   "agc_assembly": 136,
+   "agc_assembly": 154,
    "apex": 133,
    "assembly": 159,
    "bms": 147,
@@ -3898,7 +3898,7 @@
    "abap": 10.445,
    "acs": 11.57,
    "ada": 10.79,
-   "agc_assembly": 10.49,
+   "agc_assembly": 10.66,
    "apex": 10.43,
    "assembly": 10.48,
    "bms": 0.435,
@@ -3957,7 +3957,7 @@
    "abap": 0.02675,
    "acs": 0.02425,
    "ada": 0.0235,
-   "agc_assembly": 0.0395,
+   "agc_assembly": 0.02675,
    "apex": 0.02875,
    "assembly": 0.02775,
    "bms": 0.0,
@@ -5909,7 +5909,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "46a9394bb0b1c163ce6e00b480fbb831aa6a661e",
+ "engine_commit": "4263077ad349b019744d0976dcd4f25ec89c35f1",
  "context_metrics": [
   "total_loc",
   "coding_loc",
@@ -6043,7 +6043,7 @@
   {
    "metric": "risk_secrets_risk",
    "n": 45,
-   "rho": -0.894,
+   "rho": -0.89,
    "verdict": "leak",
    "held": [
     "dead_code",
@@ -6057,7 +6057,7 @@
   {
    "metric": "risk_verification",
    "n": 43,
-   "rho": 0.585,
+   "rho": 0.581,
    "verdict": "weak",
    "held": [
     "high_risk_execution"
@@ -6116,6 +6116,7 @@
   "avg_func_complexity/html": "inherency",
   "avg_func_complexity/markdown": "inherency",
   "avg_func_complexity/sqlite": "inherency",
+  "betweenness_score/agc_assembly": "unexplained",
   "betweenness_score/clist": "unexplained",
   "betweenness_score/crystal": "inherency",
   "betweenness_score/db2_sql": "inherency",
@@ -6132,6 +6133,7 @@
   "class_start/jcl": "scoring",
   "class_start/kotlin": "inherency",
   "class_start/yaml": "scoring",
+  "closeness_score/agc_assembly": "unexplained",
   "closeness_score/clist": "unexplained",
   "closeness_score/db2_sql": "inherency",
   "closeness_score/fsharp": "extraction",
@@ -6166,6 +6168,7 @@
   "debug_prints/scheme": "inherency",
   "debug_prints/yaml": "inherency",
   "def_encapsulation/haskell": "inherency",
+  "dependency_density/agc_assembly": "unexplained",
   "dependency_density/clist": "unexplained",
   "dependency_density/db2_sql": "echo",
   "dependency_density/fsharp": "echo",
@@ -6211,6 +6214,7 @@
   "max_func_complexity/html": "inherency",
   "max_func_complexity/markdown": "inherency",
   "max_func_complexity/sqlite": "inherency",
+  "popularity/agc_assembly": "unexplained",
   "popularity/clist": "unexplained",
   "popularity/db2_sql": "inherency",
   "popularity/fsharp": "extraction",
@@ -6329,7 +6333,7 @@
    57
   ],
   "betweenness_score": [
-   2,
+   3,
    57
   ],
   "branch": [
@@ -6349,7 +6353,7 @@
    54
   ],
   "closeness_score": [
-   2,
+   3,
    57
   ],
   "cog_raw": [
@@ -6373,7 +6377,7 @@
    57
   ],
   "dependency_density": [
-   1,
+   2,
    57
   ],
   "dependency_links": [
@@ -6457,7 +6461,7 @@
    56
   ],
   "popularity": [
-   2,
+   3,
    57
   ],
   "producer_ratio": [

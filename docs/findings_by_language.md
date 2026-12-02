@@ -11,7 +11,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [abap](#abap) | 0 | 0 | 0 | 8 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
 | [acs](#acs) | 3 | 0 | 7 | 4 | #5782 |
 | [ada](#ada) | 0 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
-| [agc_assembly](#agc_assembly) | 1 | 0 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
+| [agc_assembly](#agc_assembly) | 4 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
 | [apex](#apex) | 2 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
 | [assembly](#assembly) | 0 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
 | [bms](#bms) | 5 | 1 | 16 | 7 | #2503 #2505 #3077 |
@@ -141,7 +141,11 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `betweenness_score`: 0.0208333 vs median 0.0833335 (-75%)
+- 🔴 `dependency_density`: 0.025 vs median 0.015 (+67%)
+- 🔴 `popularity`: 1.25 vs median 0.75 (+67%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
+- 🟡 `closeness_score`: 0.328125 vs median 0.239583 (+37%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`
 
