@@ -12,7 +12,7 @@ func ProbeBypass(shape int) int {
 
 func ProbeTelemetry(msg int) int {
     slog.Info(msg)
-    zap.Error(msg)
+    slog.Warn(msg)
     return msg
 }
 

@@ -11,6 +11,7 @@ func ProbeGlobals(env int) int {
 }
 
 func ProbeTest(kit int) int {
+    var t *testing.T
     t.Run(kit)
     t.Run(kit)
     return kit
