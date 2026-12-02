@@ -134,15 +134,7 @@
   },
   "events": {
     "core": false,
-    "keywords": [
-      "emit",
-      "on",
-      "once",
-      "off",
-      "dispatchEvent",
-      "EventEmitter",
-      "EventTarget"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "exfiltration_camouflage": {
@@ -275,13 +267,7 @@
   },
   "listeners": {
     "core": false,
-    "keywords": [
-      "on",
-      "addEventListener",
-      "subscribe",
-      "watch",
-      "effect"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "llm_api": {
@@ -311,11 +297,7 @@
   },
   "panics_and_aborts": {
     "core": false,
-    "keywords": [
-      "throw",
-      "abort",
-      "process.exit"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "planned_debt": {
@@ -371,10 +353,6 @@
   "safety": {
     "core": true,
     "keywords": [
-      "try",
-      "catch",
-      "typeof",
-      "instanceof",
       "Array.isArray",
       "Object.hasOwn"
     ],
@@ -383,8 +361,6 @@
   "safety_bypasses": {
     "core": true,
     "keywords": [
-      "with",
-      "void",
       "eslint-disable",
       "@ts-nocheck"
     ],
@@ -493,20 +469,15 @@
   },
   "thread_sleeps": {
     "core": false,
-    "keywords": [
-      "sleep",
-      "setTimeout",
-      "setInterval",
-      "setImmediate",
-      "Atomics.wait"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "time_date_logic": {
     "core": false,
     "keywords": [
       "new Date",
-      "performance.now"
+      "performance.now",
+      "process.hrtime"
     ],
     "pattern_defined": true
   },

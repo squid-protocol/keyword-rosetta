@@ -3567,7 +3567,7 @@
    "hlasm": 21.25,
    "html": 13,
    "java": 26.75,
-   "javascript": 27.5,
+   "javascript": 28.5,
    "jcl": 13,
    "kotlin": 27,
    "livecode": 23.75,
@@ -3626,7 +3626,7 @@
    "hlasm": 16.75,
    "html": 8,
    "java": 18,
-   "javascript": 18,
+   "javascript": 19,
    "jcl": 7.75,
    "kotlin": 18,
    "livecode": 15,
@@ -3685,7 +3685,7 @@
    "hlasm": 4.5625,
    "html": 0.0,
    "java": 5.395833333333334,
-   "javascript": 5.375,
+   "javascript": 5.708333333333333,
    "jcl": 1.9583333333333335,
    "kotlin": 5.229166666666667,
    "livecode": 4.4375,
@@ -3803,7 +3803,7 @@
    "hlasm": 174.25,
    "html": 104.5,
    "java": 138,
-   "javascript": 146,
+   "javascript": 148.5,
    "jcl": 151.5,
    "kotlin": 144.25,
    "livecode": 135.5,
@@ -3862,7 +3862,7 @@
    "hlasm": 145,
    "html": 87,
    "java": 143,
-   "javascript": 177,
+   "javascript": 182,
    "jcl": 101,
    "kotlin": 167,
    "livecode": 132,
@@ -3921,7 +3921,7 @@
    "hlasm": 9.309999999999999,
    "html": 28.8825,
    "java": 10.46,
-   "javascript": 10.46,
+   "javascript": 10.53,
    "jcl": 7.13,
    "kotlin": 10.46,
    "livecode": 11.45,
@@ -5909,7 +5909,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "3b8892daa806fee8a07f3747cbbe398ab8b01935",
+ "engine_commit": "46a9394bb0b1c163ce6e00b480fbb831aa6a661e",
  "context_metrics": [
   "total_loc",
   "coding_loc",
@@ -6043,7 +6043,7 @@
   {
    "metric": "risk_secrets_risk",
    "n": 45,
-   "rho": -0.9,
+   "rho": -0.894,
    "verdict": "leak",
    "held": [
     "dead_code",
@@ -6057,13 +6057,25 @@
   {
    "metric": "risk_verification",
    "n": 43,
-   "rho": 0.584,
+   "rho": 0.585,
    "verdict": "weak",
    "held": [
     "high_risk_execution"
    ],
    "stratum": "irc0",
    "where": "_calc_verification: untested impact / _mass_loc(loc) (signal_processor.py ~L1664) -- same floor, same constant denominator"
+  },
+  {
+   "metric": "risk_api_exposure",
+   "n": 40,
+   "rho": -0.404,
+   "verdict": "weak",
+   "held": [
+    "raw_arch_api",
+    "def_encapsulation"
+   ],
+   "stratum": "irc0",
+   "where": "_calc_api_exposure: log1p(api) / log1p(max(total_loc, 50)) (signal_processor.py ~L1738) -- same floor, same constant denominator"
   },
   {
    "metric": "risk_documentation",
