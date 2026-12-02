@@ -397,8 +397,7 @@
   "safety_bypasses": {
     "core": true,
     "keywords": [
-      "Any",
-      "cast"
+      "Any"
     ],
     "pattern_defined": true
   },
