@@ -4,9 +4,9 @@
 import c
 
 
-def probe_bypass(shape):
-    loose = Any
-    coerce = cast
+def probe_bypass(shape: Any) -> Any:
+    loose = shape
+    coerce = loose
     return loose, coerce
 
 
