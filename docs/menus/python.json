@@ -284,9 +284,7 @@
     "keywords": [
       "on_event",
       "add_listener",
-      "subscribe",
-      "callback",
-      "handler"
+      "subscribe"
     ],
     "pattern_defined": true
   },

@@ -328,10 +328,10 @@
 <text x="763.1" y="906.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">54/55</text>
 <text x="945.2" y="917.0" font-size="8" fill="#9aa4ad" text-anchor="middle">embedded_python</text>
 <text x="16" y="942.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">safety_bypasses</text>
-<text x="272" y="942.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">n/a 3 · 3 doc</text>
+<text x="272" y="942.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">n/a 3 · 2 doc</text>
 <rect x="288" y="931.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="931.0" width="111.4" height="14" fill="#2f855a" rx="2"/>
-<rect x="399.4" y="931.0" width="6.6" height="14" fill="#a3acb3"/>
+<rect x="288" y="931.0" width="113.6" height="14" fill="#2f855a" rx="2"/>
+<rect x="401.6" y="931.0" width="4.4" height="14" fill="#a3acb3"/>
 <text x="293.0" y="942.0" font-size="10.5" font-weight="700" fill="#ffffff">100%</text>
 <rect x="422.0" y="932.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="932.0" width="127.3" height="12" fill="#1c3527"/>
@@ -339,12 +339,10 @@
 <line x1="829.3" y1="932.0" x2="829.3" y2="944.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="930.0" x2="702.0" y2="946.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="938.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="940.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">51</text>
+<text x="702.0" y="940.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">52</text>
 <circle cx="829.3" cy="938.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="956.5" cy="938.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<circle cx="574.7" cy="938.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<text x="763.1" y="942.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">51/54</text>
-<text x="574.7" y="953.0" font-size="8" fill="#9aa4ad" text-anchor="middle">python</text>
+<text x="763.1" y="942.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">52/54</text>
 <text x="829.3" y="953.0" font-size="8" fill="#9aa4ad" text-anchor="middle">fortran</text>
 <text x="956.5" y="953.0" font-size="8" fill="#9aa4ad" text-anchor="middle">haskell</text>
 <text x="16" y="978.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">state_mutation</text>
@@ -1204,7 +1202,7 @@
 <circle cx="811.0" cy="2306.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="711.4" cy="2306.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="714.4" cy="2306.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<circle cx="941.9" cy="2306.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
+<circle cx="946.5" cy="2306.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="713.5" cy="2306.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="936.2" cy="2306.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="568.8" cy="2306.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
@@ -1451,13 +1449,13 @@
 <text x="710.4" y="2578.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="787.5" cy="2576.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="807.9" cy="2576.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<circle cx="683.6" cy="2576.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
+<circle cx="685.9" cy="2576.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
+<text x="693.2" y="2578.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="681.4" cy="2576.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="712.7" cy="2576.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="736.2" cy="2576.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
 <text x="743.5" y="2578.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="696.8" cy="2576.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<circle cx="685.9" cy="2576.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="713.1" cy="2576.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="652.8" cy="2576.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="724.0" cy="2576.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
@@ -1633,7 +1631,7 @@
 <circle cx="717.8" cy="2684.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="775.7" cy="2684.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="677.4" cy="2684.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<circle cx="798.6" cy="2684.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
+<circle cx="800.3" cy="2684.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="670.4" cy="2684.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="765.2" cy="2684.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="619.5" cy="2684.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
@@ -1947,7 +1945,7 @@
 <line x1="829.3" y1="3092.0" x2="829.3" y2="3104.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="3090.0" x2="702.0" y2="3106.0" stroke="#8f8e86"/>
 <circle cx="651.1" cy="3098.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="651.1" y="3100.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">17</text>
+<text x="651.1" y="3100.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">18</text>
 <circle cx="752.9" cy="3098.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
 <text x="752.9" y="3100.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">17</text>
 <circle cx="702.0" cy="3098.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
@@ -1956,9 +1954,8 @@
 <text x="454.8" y="3100.5" font-size="6.5" font-weight="700" fill="#a3acb3" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="854.7" cy="3098.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="803.8" cy="3098.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<circle cx="600.2" cy="3098.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="549.3" cy="3098.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<text x="763.1" y="3102.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">51/57</text>
+<text x="763.1" y="3102.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">52/57</text>
 <text x="447.5" y="3113.0" font-size="8" fill="#9aa4ad" text-anchor="middle">bms</text>
 <text x="480.4" y="3113.0" font-size="8" fill="#9aa4ad" text-anchor="middle">markdown</text>
 <text x="549.3" y="3113.0" font-size="8" fill="#9aa4ad" text-anchor="middle">zscript</text>

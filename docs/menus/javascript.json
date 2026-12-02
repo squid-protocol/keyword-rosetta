@@ -359,10 +359,7 @@
     "keywords": [
       "prototype",
       "__proto__",
-      "Object.assign",
-      "Reflect",
-      "Proxy",
-      "Object.defineProperty"
+      "Proxy"
     ],
     "pattern_defined": true
   },
@@ -376,7 +373,6 @@
     "keywords": [
       "try",
       "catch",
-      "finally",
       "typeof",
       "instanceof",
       "Array.isArray",
@@ -476,7 +472,9 @@
       "mocha",
       "vitest",
       "beforeEach",
-      "afterEach"
+      "afterEach",
+      "beforeAll",
+      "afterAll"
     ],
     "pattern_defined": true
   },
@@ -497,7 +495,6 @@
     "core": false,
     "keywords": [
       "sleep",
-      "delay",
       "setTimeout",
       "setInterval",
       "setImmediate",
@@ -508,7 +505,6 @@
   "time_date_logic": {
     "core": false,
     "keywords": [
-      "Date.now",
       "new Date",
       "performance.now"
     ],

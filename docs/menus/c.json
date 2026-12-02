@@ -238,9 +238,7 @@
   "listeners": {
     "core": false,
     "keywords": [
-      "on_event",
-      "handler",
-      "callback"
+      "on_event"
     ],
     "pattern_defined": true
   },
