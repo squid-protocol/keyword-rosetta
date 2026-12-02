@@ -16,7 +16,11 @@ export function probeTest(kit) {
 }
 
 export function probeSafety(value) {
-  const kind = typeof value;
-  const flag = value instanceof Number;
-  return [kind, flag];
+  try {
+    const kind = value;
+    return kind;
+  } catch (err) {
+    const flag = err;
+    return flag;
+  }
 }
