@@ -59,10 +59,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "go func",
-      "errgroup.Group"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -308,8 +305,7 @@
   "regex_execution": {
     "core": false,
     "keywords": [
-      "regexp.Compile",
-      "regexp.MustCompile"
+      "regexp.Match"
     ],
     "pattern_defined": true
   },
@@ -387,18 +383,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "Mutex",
-      "RWMutex",
-      "Lock",
-      "Unlock",
-      "RLock",
-      "RUnlock",
-      "TryLock",
-      "TryRLock",
-      "sync.Map",
-      "sync.Pool"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {
@@ -408,9 +393,7 @@
   },
   "test": {
     "core": true,
-    "keywords": [
-      "t.Run"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test_skip": {
@@ -432,16 +415,7 @@
   },
   "time_date_logic": {
     "core": false,
-    "keywords": [
-      "time.Parse",
-      "time.ParseDuration",
-      "time.Since",
-      "time.Until",
-      "time.Date",
-      "time.Unix",
-      "time.UnixMilli",
-      "time.LoadLocation"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ui_framework": {

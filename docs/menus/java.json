@@ -473,8 +473,7 @@
     "core": false,
     "keywords": [
       "Thread.sleep",
-      "delay",
-      "CountDownLatch.await"
+      "delay"
     ],
     "pattern_defined": true
   },

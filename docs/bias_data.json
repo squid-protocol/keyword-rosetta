@@ -3561,7 +3561,7 @@
    "embedded_python": 28.5,
    "fortran": 22.75,
    "fsharp": 18.5,
-   "go": 28.5,
+   "go": 28.75,
    "groovy": 26.25,
    "haskell": 21,
    "hlasm": 21.25,
@@ -3620,7 +3620,7 @@
    "embedded_python": 16.75,
    "fortran": 15,
    "fsharp": 9,
-   "go": 19,
+   "go": 19.25,
    "groovy": 17.5,
    "haskell": 10,
    "hlasm": 16.75,
@@ -3679,7 +3679,7 @@
    "embedded_python": 4.354166666666666,
    "fortran": 4.4375,
    "fsharp": 2.375,
-   "go": 5.395833333333333,
+   "go": 5.479166666666666,
    "groovy": 5.6875,
    "haskell": 2.375,
    "hlasm": 4.5625,
@@ -3797,7 +3797,7 @@
    "embedded_python": 128,
    "fortran": 155.5,
    "fsharp": 107.75,
-   "go": 135.75,
+   "go": 137.5,
    "groovy": 130,
    "haskell": 136.75,
    "hlasm": 174.25,
@@ -3856,7 +3856,7 @@
    "embedded_python": 190,
    "fortran": 158,
    "fsharp": 141,
-   "go": 147,
+   "go": 148,
    "groovy": 155,
    "haskell": 118,
    "hlasm": 145,
@@ -3915,7 +3915,7 @@
    "embedded_python": 15.235,
    "fortran": 10.425,
    "fsharp": 6.705,
-   "go": 10.48,
+   "go": 10.485,
    "groovy": 10.525,
    "haskell": 7.75,
    "hlasm": 9.309999999999999,
@@ -5909,7 +5909,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "061d1a2a327010da8faa8eccc73566f337db88f9",
+ "engine_commit": "3b8892daa806fee8a07f3747cbbe398ab8b01935",
  "context_metrics": [
   "total_loc",
   "coding_loc",
@@ -6043,7 +6043,7 @@
   {
    "metric": "risk_secrets_risk",
    "n": 45,
-   "rho": -0.901,
+   "rho": -0.9,
    "verdict": "leak",
    "held": [
     "dead_code",
@@ -6057,7 +6057,7 @@
   {
    "metric": "risk_verification",
    "n": 43,
-   "rho": 0.585,
+   "rho": 0.584,
    "verdict": "weak",
    "held": [
     "high_risk_execution"
