@@ -504,10 +504,7 @@
   "time_date_logic": {
     "core": false,
     "keywords": [
-      "datetime.datetime",
-      "timedelta",
-      "time.time",
-      "calendar"
+      "time.time"
     ],
     "pattern_defined": true
   },

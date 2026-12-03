@@ -5,11 +5,11 @@
 <text x="16" y="68" fill="#c3c2b7">every dot is one language's deviation from the cross-language median. <tspan font-weight="600" fill="#e8735f">Red</tspan> is an open engine defect — a rule matching the wrong construct,</text>
 <text x="16" y="84" fill="#c3c2b7">or a scoring weight sitting inside a count — the work left. <tspan font-weight="600" fill="#9aa4ad">Grey</tspan> is a documented variation: the language cannot express the construct,</text>
 <text x="16" y="100" fill="#c3c2b7">a deliberate scoring choice, or an echo of another row. Each row's bar: in band (±25% of the median) · documented · open defect; the badge prints the accounted share — everything that is not an open defect.</text>
-<text x="16" y="134" font-size="22" font-weight="700" fill="#e8735f">0.8%</text>
-<text x="16" y="150" font-size="10.5" fill="#c3c2b7">open-defect share · 25 of 3209 cells</text>
+<text x="16" y="134" font-size="22" font-weight="700" fill="#e8735f">0.9%</text>
+<text x="16" y="150" font-size="10.5" fill="#c3c2b7">open-defect share · 30 of 3209 cells</text>
 <text x="258" y="134" font-size="22" font-weight="700" fill="#f0efec">92%</text>
 <text x="258" y="150" font-size="10.5" fill="#c3c2b7">average share in band, 54 gated metrics</text>
-<text x="499" y="134" font-size="22" font-weight="700" fill="#f0efec">16</text>
+<text x="499" y="134" font-size="22" font-weight="700" fill="#f0efec">21</text>
 <text x="499" y="150" font-size="10.5" fill="#c3c2b7">cells with no verdict at all</text>
 <text x="740" y="134" font-size="22" font-weight="700" fill="#f0efec">57</text>
 <text x="740" y="150" font-size="10.5" fill="#c3c2b7">languages</text>
@@ -563,7 +563,7 @@
 <line x1="16" y1="1344" x2="982" y2="1344" stroke="#3c3d46"/>
 <text x="16" y="1362" font-size="13" font-weight="700" fill="#f0efec" letter-spacing=".6">DEPENDENCY GRAPH CREATION</text>
 <text x="241" y="1362" font-size="11.5" fill="#c3c2b7">graph measures over the same three planted imports (pagerank_score = pagerank; shown once)</text>
-<text x="982" y="1362" font-size="11.5" font-weight="700" fill="#f0efec" text-anchor="end">group: 91% in band · <tspan fill="#e8735f">13 open defects (3%)</tspan></text>
+<text x="982" y="1362" font-size="11.5" font-weight="700" fill="#f0efec" text-anchor="end">group: 89% in band · <tspan fill="#e8735f">18 open defects (5%)</tspan></text>
 <text x="447.5" y="1382" font-size="8.5" fill="#8f8e86" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">−100%</text>
 <text x="574.7" y="1382" font-size="8.5" fill="#8f8e86" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">−50%</text>
 <text x="638.4" y="1382" font-size="8.5" fill="#8f8e86" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">−25%</text>
@@ -585,10 +585,10 @@
 <line x1="829.3" y1="1400.0" x2="829.3" y2="1412.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1398.0" x2="702.0" y2="1414.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="1406.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1408.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">47</text>
+<text x="702.0" y="1408.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">46</text>
 <circle cx="699.9" cy="1406.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<circle cx="674.7" cy="1406.0" r="6.4" fill="#2f855a" fill-opacity=".85"/>
-<text x="674.7" y="1408.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">5</text>
+<circle cx="674.7" cy="1406.0" r="6.7" fill="#2f855a" fill-opacity=".85"/>
+<text x="674.7" y="1408.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">6</text>
 <circle cx="678.0" cy="1406.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
 <text x="678.0" y="1408.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="683.0" cy="1406.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
@@ -603,10 +603,10 @@
 <line x1="829.3" y1="1436.0" x2="829.3" y2="1448.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1434.0" x2="702.0" y2="1450.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="1442.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1444.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">47</text>
+<text x="702.0" y="1444.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">46</text>
 <circle cx="699.9" cy="1442.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<circle cx="674.7" cy="1442.0" r="6.4" fill="#2f855a" fill-opacity=".85"/>
-<text x="674.7" y="1444.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">5</text>
+<circle cx="674.7" cy="1442.0" r="6.7" fill="#2f855a" fill-opacity=".85"/>
+<text x="674.7" y="1444.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">6</text>
 <circle cx="678.0" cy="1442.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
 <text x="678.0" y="1444.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="683.0" cy="1442.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
@@ -614,28 +614,30 @@
 <text x="16" y="1482.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">producer_ratio</text>
 <text x="272" y="1482.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">4 doc</text>
 <rect x="288" y="1471.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="1471.0" width="105.6" height="14" fill="#2f855a" rx="2"/>
-<rect x="393.6" y="1471.0" width="8.3" height="14" fill="#a3acb3"/>
-<rect x="401.9" y="1471.0" width="4.1" height="14" fill="#e05545"/>
-<text x="293.0" y="1482.0" font-size="10.5" font-weight="700" fill="#ffffff">96%</text>
-<text x="410" y="1482.0" font-size="9" font-weight="700" fill="#e8735f">2</text>
+<rect x="288" y="1471.0" width="103.5" height="14" fill="#2f855a" rx="2"/>
+<rect x="391.5" y="1471.0" width="8.3" height="14" fill="#a3acb3"/>
+<rect x="399.8" y="1471.0" width="6.2" height="14" fill="#e05545"/>
+<text x="293.0" y="1482.0" font-size="10.5" font-weight="700" fill="#ffffff">95%</text>
+<text x="410" y="1482.0" font-size="9" font-weight="700" fill="#e8735f">3</text>
 <rect x="422.0" y="1472.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="1472.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="1472.0" x2="574.7" y2="1484.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="1472.0" x2="829.3" y2="1484.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1470.0" x2="702.0" y2="1486.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="1478.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1480.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">50</text>
+<text x="702.0" y="1480.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">49</text>
 <circle cx="723.3" cy="1478.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<circle cx="447.5" cy="1478.0" r="5.3" fill="#e05545" fill-opacity=".85"/>
-<text x="454.8" y="1480.5" font-size="6.5" font-weight="700" fill="#e05545" font-family="ui-monospace, Menlo, monospace">2</text>
+<circle cx="447.5" cy="1478.0" r="5.8" fill="#e05545" fill-opacity=".85"/>
+<text x="447.5" y="1480.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="447.5" cy="1478.0" r="5.8" fill="#a3acb3" fill-opacity=".85"/>
 <text x="447.5" y="1480.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="574.7" cy="1478.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="447.5" cy="1478.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
-<text x="763.1" y="1482.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">51/57</text>
+<circle cx="447.5" cy="1478.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
+<text x="763.1" y="1482.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">50/57</text>
 <text x="447.5" y="1469.0" font-size="8" fill="#e8735f" text-anchor="middle">clist</text>
-<text x="480.4" y="1469.0" font-size="8" fill="#e8735f" text-anchor="middle">fsharp</text>
+<text x="480.4" y="1469.0" font-size="8" fill="#e8735f" text-anchor="middle">csharp</text>
+<text x="515.8" y="1469.0" font-size="8" fill="#e8735f" text-anchor="middle">fsharp</text>
 <text x="447.5" y="1493.0" font-size="8" fill="#9aa4ad" text-anchor="middle">db2_sql</text>
 <text x="475.5" y="1493.0" font-size="8" fill="#9aa4ad" text-anchor="middle">go</text>
 <text x="498.7" y="1493.0" font-size="8" fill="#9aa4ad" text-anchor="middle">swift</text>
@@ -643,27 +645,30 @@
 <text x="16" y="1518.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">dependency_density</text>
 <text x="272" y="1518.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">5 doc</text>
 <rect x="288" y="1507.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="1507.0" width="103.5" height="14" fill="#2f855a" rx="2"/>
-<rect x="391.5" y="1507.0" width="10.4" height="14" fill="#a3acb3"/>
-<rect x="401.9" y="1507.0" width="4.1" height="14" fill="#e05545"/>
-<text x="293.0" y="1518.0" font-size="10.5" font-weight="700" fill="#ffffff">96%</text>
-<text x="410" y="1518.0" font-size="9" font-weight="700" fill="#e8735f">2</text>
+<rect x="288" y="1507.0" width="101.4" height="14" fill="#2f855a" rx="2"/>
+<rect x="389.4" y="1507.0" width="10.4" height="14" fill="#a3acb3"/>
+<rect x="399.8" y="1507.0" width="6.2" height="14" fill="#e05545"/>
+<text x="293.0" y="1518.0" font-size="10.5" font-weight="700" fill="#ffffff">95%</text>
+<text x="410" y="1518.0" font-size="9" font-weight="700" fill="#e8735f">3</text>
 <rect x="422.0" y="1508.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="1508.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="1508.0" x2="574.7" y2="1520.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="1508.0" x2="829.3" y2="1520.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1506.0" x2="702.0" y2="1522.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="1514.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1516.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">50</text>
+<text x="702.0" y="1516.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">49</text>
 <circle cx="871.7" cy="1514.0" r="4.2" fill="#e05545" fill-opacity=".6"/>
-<circle cx="447.5" cy="1514.0" r="4.2" fill="#e05545" fill-opacity=".6"/>
+<circle cx="447.5" cy="1514.0" r="5.3" fill="#e05545" fill-opacity=".85"/>
+<text x="454.8" y="1516.5" font-size="6.5" font-weight="700" fill="#e05545" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="447.5" cy="1514.0" r="6.1" fill="#a3acb3" fill-opacity=".85"/>
 <text x="447.5" y="1516.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">4</text>
 <circle cx="532.3" cy="1514.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="871.7" cy="1514.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
 <circle cx="447.5" cy="1514.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
-<text x="763.1" y="1518.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">50/57</text>
+<circle cx="447.5" cy="1514.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
+<text x="763.1" y="1518.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">49/57</text>
 <text x="447.5" y="1505.0" font-size="8" fill="#e8735f" text-anchor="middle">clist</text>
+<text x="480.4" y="1505.0" font-size="8" fill="#e8735f" text-anchor="middle">csharp</text>
 <text x="871.7" y="1505.0" font-size="8" fill="#e8735f" text-anchor="middle">agc_assembly</text>
 <text x="447.5" y="1529.0" font-size="8" fill="#9aa4ad" text-anchor="middle">db2_sql</text>
 <text x="485.3" y="1529.0" font-size="8" fill="#9aa4ad" text-anchor="middle">fsharp</text>
@@ -673,21 +678,21 @@
 <text x="16" y="1554.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">closeness_score</text>
 <text x="272" y="1554.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">4 doc</text>
 <rect x="288" y="1543.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="1543.0" width="103.5" height="14" fill="#2f855a" rx="2"/>
-<rect x="391.5" y="1543.0" width="8.3" height="14" fill="#a3acb3"/>
-<rect x="399.8" y="1543.0" width="6.2" height="14" fill="#e05545"/>
-<text x="293.0" y="1554.0" font-size="10.5" font-weight="700" fill="#ffffff">95%</text>
-<text x="410" y="1554.0" font-size="9" font-weight="700" fill="#e8735f">3</text>
+<rect x="288" y="1543.0" width="101.4" height="14" fill="#2f855a" rx="2"/>
+<rect x="389.4" y="1543.0" width="8.3" height="14" fill="#a3acb3"/>
+<rect x="397.7" y="1543.0" width="8.3" height="14" fill="#e05545"/>
+<text x="293.0" y="1554.0" font-size="10.5" font-weight="700" fill="#ffffff">93%</text>
+<text x="410" y="1554.0" font-size="9" font-weight="700" fill="#e8735f">4</text>
 <rect x="422.0" y="1544.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="1544.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="1544.0" x2="574.7" y2="1556.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="1544.0" x2="829.3" y2="1556.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1542.0" x2="702.0" y2="1558.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="1550.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1552.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">47</text>
+<text x="702.0" y="1552.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">46</text>
 <circle cx="796.1" cy="1550.0" r="4.2" fill="#e05545" fill-opacity=".6"/>
-<circle cx="447.5" cy="1550.0" r="5.3" fill="#e05545" fill-opacity=".85"/>
-<text x="454.8" y="1552.5" font-size="6.5" font-weight="700" fill="#e05545" font-family="ui-monospace, Menlo, monospace">2</text>
+<circle cx="447.5" cy="1550.0" r="5.8" fill="#e05545" fill-opacity=".85"/>
+<text x="447.5" y="1552.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="651.1" cy="1550.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
 <text x="651.1" y="1552.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="447.5" cy="1550.0" r="5.8" fill="#a3acb3" fill-opacity=".85"/>
@@ -695,9 +700,11 @@
 <circle cx="513.9" cy="1550.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="796.1" cy="1550.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
 <circle cx="447.5" cy="1550.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
-<text x="763.1" y="1554.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">50/57</text>
+<circle cx="447.5" cy="1550.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
+<text x="763.1" y="1554.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">49/57</text>
 <text x="447.5" y="1541.0" font-size="8" fill="#e8735f" text-anchor="middle">clist</text>
-<text x="480.4" y="1541.0" font-size="8" fill="#e8735f" text-anchor="middle">fsharp</text>
+<text x="480.4" y="1541.0" font-size="8" fill="#e8735f" text-anchor="middle">csharp</text>
+<text x="515.8" y="1541.0" font-size="8" fill="#e8735f" text-anchor="middle">fsharp</text>
 <text x="796.1" y="1541.0" font-size="8" fill="#e8735f" text-anchor="middle">agc_assembly</text>
 <text x="447.5" y="1565.0" font-size="8" fill="#9aa4ad" text-anchor="middle">db2_sql</text>
 <text x="475.5" y="1565.0" font-size="8" fill="#9aa4ad" text-anchor="middle">go</text>
@@ -706,29 +713,31 @@
 <text x="16" y="1590.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">popularity</text>
 <text x="272" y="1590.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">4 doc</text>
 <rect x="288" y="1579.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="1579.0" width="103.5" height="14" fill="#2f855a" rx="2"/>
-<rect x="391.5" y="1579.0" width="8.3" height="14" fill="#a3acb3"/>
-<rect x="399.8" y="1579.0" width="6.2" height="14" fill="#e05545"/>
-<text x="293.0" y="1590.0" font-size="10.5" font-weight="700" fill="#ffffff">95%</text>
-<text x="410" y="1590.0" font-size="9" font-weight="700" fill="#e8735f">3</text>
+<rect x="288" y="1579.0" width="101.4" height="14" fill="#2f855a" rx="2"/>
+<rect x="389.4" y="1579.0" width="8.3" height="14" fill="#a3acb3"/>
+<rect x="397.7" y="1579.0" width="8.3" height="14" fill="#e05545"/>
+<text x="293.0" y="1590.0" font-size="10.5" font-weight="700" fill="#ffffff">93%</text>
+<text x="410" y="1590.0" font-size="9" font-weight="700" fill="#e8735f">4</text>
 <rect x="422.0" y="1580.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="1580.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="1580.0" x2="574.7" y2="1592.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="1580.0" x2="829.3" y2="1592.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1578.0" x2="702.0" y2="1594.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="1586.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1588.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">50</text>
+<text x="702.0" y="1588.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">49</text>
 <circle cx="871.7" cy="1586.0" r="4.2" fill="#e05545" fill-opacity=".6"/>
-<circle cx="447.5" cy="1586.0" r="5.3" fill="#e05545" fill-opacity=".85"/>
-<text x="454.8" y="1588.5" font-size="6.5" font-weight="700" fill="#e05545" font-family="ui-monospace, Menlo, monospace">2</text>
+<circle cx="447.5" cy="1586.0" r="5.8" fill="#e05545" fill-opacity=".85"/>
+<text x="447.5" y="1588.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="447.5" cy="1586.0" r="5.8" fill="#a3acb3" fill-opacity=".85"/>
 <text x="447.5" y="1588.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="532.3" cy="1586.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="871.7" cy="1586.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
 <circle cx="447.5" cy="1586.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
-<text x="763.1" y="1590.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">50/57</text>
+<circle cx="447.5" cy="1586.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
+<text x="763.1" y="1590.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">49/57</text>
 <text x="447.5" y="1577.0" font-size="8" fill="#e8735f" text-anchor="middle">clist</text>
-<text x="480.4" y="1577.0" font-size="8" fill="#e8735f" text-anchor="middle">fsharp</text>
+<text x="480.4" y="1577.0" font-size="8" fill="#e8735f" text-anchor="middle">csharp</text>
+<text x="515.8" y="1577.0" font-size="8" fill="#e8735f" text-anchor="middle">fsharp</text>
 <text x="871.7" y="1577.0" font-size="8" fill="#e8735f" text-anchor="middle">agc_assembly</text>
 <text x="447.5" y="1601.0" font-size="8" fill="#9aa4ad" text-anchor="middle">db2_sql</text>
 <text x="475.5" y="1601.0" font-size="8" fill="#9aa4ad" text-anchor="middle">go</text>
@@ -737,31 +746,33 @@
 <text x="16" y="1626.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">betweenness_score</text>
 <text x="272" y="1626.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">7 doc</text>
 <rect x="288" y="1615.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="1615.0" width="97.3" height="14" fill="#2f855a" rx="2"/>
-<rect x="385.3" y="1615.0" width="14.5" height="14" fill="#a3acb3"/>
-<rect x="399.8" y="1615.0" width="6.2" height="14" fill="#e05545"/>
-<text x="293.0" y="1626.0" font-size="10.5" font-weight="700" fill="#ffffff">95%</text>
-<text x="410" y="1626.0" font-size="9" font-weight="700" fill="#e8735f">3</text>
+<rect x="288" y="1615.0" width="95.2" height="14" fill="#2f855a" rx="2"/>
+<rect x="383.2" y="1615.0" width="14.5" height="14" fill="#a3acb3"/>
+<rect x="397.7" y="1615.0" width="8.3" height="14" fill="#e05545"/>
+<text x="293.0" y="1626.0" font-size="10.5" font-weight="700" fill="#ffffff">93%</text>
+<text x="410" y="1626.0" font-size="9" font-weight="700" fill="#e8735f">4</text>
 <rect x="422.0" y="1616.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="1616.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="1616.0" x2="574.7" y2="1628.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="1616.0" x2="829.3" y2="1628.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1614.0" x2="702.0" y2="1630.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="1622.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1624.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">47</text>
+<text x="702.0" y="1624.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">46</text>
 <circle cx="511.1" cy="1622.0" r="4.2" fill="#e05545" fill-opacity=".6"/>
-<circle cx="447.5" cy="1622.0" r="5.3" fill="#e05545" fill-opacity=".85"/>
-<text x="454.8" y="1624.5" font-size="6.5" font-weight="700" fill="#e05545" font-family="ui-monospace, Menlo, monospace">2</text>
+<circle cx="447.5" cy="1622.0" r="5.8" fill="#e05545" fill-opacity=".85"/>
+<text x="447.5" y="1624.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="600.2" cy="1622.0" r="5.8" fill="#a3acb3" fill-opacity=".85"/>
 <text x="600.2" y="1624.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="447.5" cy="1622.0" r="6.1" fill="#a3acb3" fill-opacity=".85"/>
 <text x="447.5" y="1624.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">4</text>
 <circle cx="511.1" cy="1622.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
 <circle cx="447.5" cy="1622.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
-<text x="763.1" y="1626.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">47/57</text>
+<circle cx="447.5" cy="1622.0" r="7" fill="none" stroke="#e05545" stroke-width="1.6"/>
+<text x="763.1" y="1626.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">46/57</text>
 <text x="447.5" y="1613.0" font-size="8" fill="#e8735f" text-anchor="middle">clist</text>
-<text x="480.4" y="1613.0" font-size="8" fill="#e8735f" text-anchor="middle">fsharp</text>
-<text x="530.5" y="1613.0" font-size="8" fill="#e8735f" text-anchor="middle">agc_assembly</text>
+<text x="480.4" y="1613.0" font-size="8" fill="#e8735f" text-anchor="middle">csharp</text>
+<text x="515.8" y="1613.0" font-size="8" fill="#e8735f" text-anchor="middle">fsharp</text>
+<text x="565.9" y="1613.0" font-size="8" fill="#e8735f" text-anchor="middle">agc_assembly</text>
 <text x="447.5" y="1637.0" font-size="8" fill="#9aa4ad" text-anchor="middle">db2_sql</text>
 <text x="475.5" y="1637.0" font-size="8" fill="#9aa4ad" text-anchor="middle">go</text>
 <text x="496.2" y="1637.0" font-size="8" fill="#9aa4ad" text-anchor="middle">rust</text>
