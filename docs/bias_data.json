@@ -416,7 +416,7 @@
   "pagerank": {
    "abap": 0.223983,
    "acs": 0.223983,
-   "ada": 0.223983,
+   "ada": 0.2,
    "agc_assembly": 0.2220945,
    "apex": 0.223983,
    "assembly": 0.223983,
@@ -1832,7 +1832,7 @@
   "pagerank_score": {
    "abap": 0.223983,
    "acs": 0.223983,
-   "ada": 0.223983,
+   "ada": 0.2,
    "agc_assembly": 0.2220945,
    "apex": 0.223983,
    "assembly": 0.223983,
@@ -1891,7 +1891,7 @@
   "normalized_blast_radius": {
    "abap": 223.983,
    "acs": 223.983,
-   "ada": 223.983,
+   "ada": 200.0,
    "agc_assembly": 222.0945,
    "apex": 223.983,
    "assembly": 223.983,
@@ -1950,7 +1950,7 @@
   "betweenness_score": {
    "abap": 0.0833335,
    "acs": 0.0833335,
-   "ada": 0.0833335,
+   "ada": 0.0,
    "agc_assembly": 0.02083325,
    "apex": 0.0833335,
    "assembly": 0.0833335,
@@ -2009,7 +2009,7 @@
   "closeness_score": {
    "abap": 0.23958325,
    "acs": 0.23958325,
-   "ada": 0.23958325,
+   "ada": 0.0,
    "agc_assembly": 0.328125,
    "apex": 0.23958325,
    "assembly": 0.23958325,
@@ -2068,7 +2068,7 @@
   "producer_ratio": {
    "abap": 0.5,
    "acs": 0.5,
-   "ada": 0.5,
+   "ada": 0.0,
    "agc_assembly": 0.54175,
    "apex": 0.5,
    "assembly": 0.5,
@@ -2127,7 +2127,7 @@
   "popularity": {
    "abap": 0.75,
    "acs": 0.75,
-   "ada": 0.75,
+   "ada": 0,
    "agc_assembly": 1.25,
    "apex": 0.75,
    "assembly": 0.75,
@@ -2186,7 +2186,7 @@
   "dependency_density": {
    "abap": 0.015,
    "acs": 0.015,
-   "ada": 0.015,
+   "ada": 0.0,
    "agc_assembly": 0.025,
    "apex": 0.015,
    "assembly": 0.015,
@@ -5909,7 +5909,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "41b18289e6925a94e24e93b5e40c95ec1fe18f62",
+ "engine_commit": "753c29dec1040ec97e35da1e0dfa0d21a0d87cae",
  "context_metrics": [
   "total_loc",
   "coding_loc",
@@ -6116,6 +6116,7 @@
   "avg_func_complexity/html": "inherency",
   "avg_func_complexity/markdown": "inherency",
   "avg_func_complexity/sqlite": "inherency",
+  "betweenness_score/ada": "unexplained",
   "betweenness_score/agc_assembly": "unexplained",
   "betweenness_score/clist": "unexplained",
   "betweenness_score/crystal": "inherency",
@@ -6134,6 +6135,7 @@
   "class_start/jcl": "scoring",
   "class_start/kotlin": "inherency",
   "class_start/yaml": "scoring",
+  "closeness_score/ada": "unexplained",
   "closeness_score/agc_assembly": "unexplained",
   "closeness_score/clist": "unexplained",
   "closeness_score/csharp": "unexplained",
@@ -6170,6 +6172,7 @@
   "debug_prints/scheme": "inherency",
   "debug_prints/yaml": "inherency",
   "def_encapsulation/haskell": "inherency",
+  "dependency_density/ada": "unexplained",
   "dependency_density/agc_assembly": "unexplained",
   "dependency_density/clist": "unexplained",
   "dependency_density/csharp": "unexplained",
@@ -6217,6 +6220,7 @@
   "max_func_complexity/html": "inherency",
   "max_func_complexity/markdown": "inherency",
   "max_func_complexity/sqlite": "inherency",
+  "popularity/ada": "unexplained",
   "popularity/agc_assembly": "unexplained",
   "popularity/clist": "unexplained",
   "popularity/csharp": "unexplained",
@@ -6225,6 +6229,7 @@
   "popularity/go": "scoring",
   "popularity/rust": "scoring",
   "popularity/swift": "scoring",
+  "producer_ratio/ada": "unexplained",
   "producer_ratio/clist": "unexplained",
   "producer_ratio/csharp": "unexplained",
   "producer_ratio/db2_sql": "inherency",
@@ -6338,7 +6343,7 @@
    57
   ],
   "betweenness_score": [
-   4,
+   5,
    57
   ],
   "branch": [
@@ -6358,7 +6363,7 @@
    54
   ],
   "closeness_score": [
-   4,
+   5,
    57
   ],
   "cog_raw": [
@@ -6382,7 +6387,7 @@
    57
   ],
   "dependency_density": [
-   3,
+   4,
    57
   ],
   "dependency_links": [
@@ -6466,11 +6471,11 @@
    56
   ],
   "popularity": [
-   4,
+   5,
    57
   ],
   "producer_ratio": [
-   3,
+   4,
    57
   ],
   "raw_arch_api": [

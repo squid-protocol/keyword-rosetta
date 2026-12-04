@@ -10,7 +10,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 |---|---|---|---|---|---|
 | [abap](#abap) | 0 | 0 | 0 | 8 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
 | [acs](#acs) | 3 | 0 | 7 | 4 | #5782 |
-| [ada](#ada) | 0 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
+| [ada](#ada) | 5 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
 | [agc_assembly](#agc_assembly) | 4 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
 | [apex](#apex) | 2 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
 | [assembly](#assembly) | 0 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
@@ -117,7 +117,13 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## ada
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
+- 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
+- 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
+- 🔴 `popularity`: 0 vs median 0.75 (-100%)
+- 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
