@@ -105,9 +105,7 @@
   },
   "import": {
     "core": true,
-    "keywords": [
-      "@import"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "io": {
