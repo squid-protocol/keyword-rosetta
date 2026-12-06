@@ -2415,12 +2415,13 @@
       "signal": "dead_code|spec_exposure",
       "languages_seen": [
         "bms",
+        "csd",
         "hlasm",
         "rexx"
       ],
       "disposition": "intended-morphology",
       "status": "validated",
-      "verdict": "dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposure row says plant only if the language has a one-line idiomatic construct, and most languages' shells record expected 0, so the median sits at 0 and any planting language is out of band by construction. bms plants both as column-1 `*` comment forms (the #2505 landing: *FLDDEAD commented field, *[SPEC-2505] tag) and hlasm plants the same two shapes (#2503: *DEADLBL commented DC, *[SPEC-2503] tag); rexx plants the same two shapes as /* */ comment forms (#2504: a commented-out CALL, a [SPEC-2504] tag); jcl and yaml, the other two planting languages, read the identical 1 and are already covered by comment-stream-rules-missing-jcl-yaml's cross-product. The cell is evidence the planted rule fires exactly once, which is the assertion the manifest makes -- an under-median-by-omission reading would be the actual defect. Retire per-language only if the SPEC ever makes these two plants mandatory corpus-wide (the median would then move off 0 and the band would absorb the planting languages).",
+      "verdict": "dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposure row says plant only if the language has a one-line idiomatic construct, and most languages' shells record expected 0, so the median sits at 0 and any planting language is out of band by construction. bms plants both as column-1 `*` comment forms (the #2505 landing: *FLDDEAD commented field, *[SPEC-2505] tag) and hlasm plants the same two shapes (#2503: *DEADLBL commented DC, *[SPEC-2503] tag); rexx plants the same two shapes as /* */ comment forms (#2504: a commented-out CALL, a [SPEC-2504] tag); csd plants the same shapes as column-1 `*` comment forms (#3251, keyword-rosetta#139: a `* DEFINE TRANSACTION(FLDDEAD)` commented-out record, a [SPEC-3211] tag); jcl and yaml, the other two planting languages, read the identical 1 and are already covered by comment-stream-rules-missing-jcl-yaml's cross-product. The cell is evidence the planted rule fires exactly once, which is the assertion the manifest makes -- an under-median-by-omission reading would be the actual defect. Retire per-language only if the SPEC ever makes these two plants mandatory corpus-wide (the median would then move off 0 and the band would absorb the planting languages).",
       "upstream_issue": "squid-protocol/gitgalaxy#2503",
       "investigated_by": "claude-fable-5",
       "validated_at": "2026-09-16",
@@ -2713,7 +2714,7 @@
     },
     {
       "id": "csd-declarative-resource-morphology",
-      "signal": "branch|cleanup|concurrency|doc|encapsulation|globals|high_risk_execution|immutability_locks|io|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "signal": "branch|cleanup|concurrency|doc|globals|high_risk_execution|immutability_locks|io|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
       "languages_seen": [
         "csd"
       ],
@@ -2733,11 +2734,12 @@
       ],
       "disposition": "upstream-bug",
       "status": "validated",
-      "verdict": "csd measures avg_func_args 2.0 against the corpus median 1.0 while planting one attribute-bearing resource record per function (`args` 13 across 13 functions at the file level, every function node reading args 2). Traced to the `args` rule in languages/csd.py (`DEFINE <RES>(`): it has no capture group, so detector.py's arg_match.lastindex is None and args_str is arg_match.group(0), the matched header `DEFINE TRANSACTION(`. It has no comma, so it falls to _count_space_separated_args (detector.py:14096), which splits the header on whitespace into 2 tokens (`DEFINE`, `TRANSACTION(`) for every function whatever its attributes. Same shape as sql-procedure-header-unwrapped-args-split. Engine fix is a capture group around the parenthesised value, or counting the record's KEYWORD(value) attributes directly. Not worked around in the shell: any CSD record routes through the same header, so the probe cannot plant a different count.",
-      "upstream_issue": null,
+      "verdict": "RESOLVED by gitgalaxy#10327 (captures the declared value in the args rule so a record reads 1 arg; avg_func_args 1.0, in band). Finding as measured against 487ef444b4: csd measures avg_func_args 2.0 against the corpus median 1.0 while planting one attribute-bearing resource record per function (`args` 13 across 13 functions at the file level, every function node reading args 2). Traced to the `args` rule in languages/csd.py (`DEFINE <RES>(`): it has no capture group, so detector.py's arg_match.lastindex is None and args_str is arg_match.group(0), the matched header `DEFINE TRANSACTION(`. It has no comma, so it falls to _count_space_separated_args (detector.py:14096), which splits the header on whitespace into 2 tokens (`DEFINE`, `TRANSACTION(`) for every function whatever its attributes. Same shape as sql-procedure-header-unwrapped-args-split. Engine fix is a capture group around the parenthesised value, or counting the record's KEYWORD(value) attributes directly. Not worked around in the shell: any CSD record routes through the same header, so the probe cannot plant a different count.",
+      "upstream_issue": "squid-protocol/gitgalaxy#10245",
       "investigated_by": "claude-sonnet-5-5 (keyword-rosetta#139 csd corpus)",
       "validated_at": "2026-12-05",
-      "still_reproduces": true
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#10327"
     }
   ]
 }
