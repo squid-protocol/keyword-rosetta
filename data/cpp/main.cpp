@@ -12,6 +12,10 @@ int entry(int argv) {
     probe_branch(argv);
     probe_io(argv);
     probe_risk(argv);
+    // ghost_note_call(argv)
+    relay(courier, "ghost_string_call(argv)");
+    argv.pick().seal();
+    Gadget(argv, 0);
     return 0;
 }
 
