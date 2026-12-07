@@ -1,0 +1,168 @@
+{
+  "language": "batch",
+  "tier": 2,
+  "generator": "claude-sonnet-5.5",
+  "files": {
+    "main.bat": {
+      "branch": 0,
+      "io": 0,
+      "high_risk_execution": 0,
+      "globals": 0,
+      "test": 0,
+      "safety": 0,
+      "safety_bypasses": 0,
+      "telemetry": 0,
+      "state_mutation": 0,
+      "cleanup": 0,
+      "fragile_debt": 0,
+      "planned_debt": 0,
+      "class_start": 0,
+      "func_start": 4,
+      "args": 0,
+      "api": 0,
+      "api_orphan_credit": 0,
+      "doc": 0,
+      "ownership": 0,
+      "import": 0,
+      "dead_code": 0,
+      "spec_exposure": 0,
+      "ui_framework": 0,
+      "units_public": 0,
+      "units_documented": 0,
+      "expected_function_nodes": {
+        "dispatch": {
+          "calls_out_to": [
+            "probe_branch",
+            "probe_io",
+            "probe_risk"
+          ]
+        },
+        "probe_branch": {
+          "calls_out_to": []
+        },
+        "probe_io": {
+          "calls_out_to": []
+        },
+        "probe_risk": {
+          "calls_out_to": []
+        }
+      }
+    },
+    "a.bat": {
+      "branch": 0,
+      "io": 0,
+      "high_risk_execution": 0,
+      "globals": 0,
+      "test": 0,
+      "safety": 0,
+      "safety_bypasses": 0,
+      "telemetry": 0,
+      "state_mutation": 0,
+      "cleanup": 0,
+      "fragile_debt": 0,
+      "planned_debt": 0,
+      "class_start": 0,
+      "func_start": 3,
+      "args": 0,
+      "api": 0,
+      "api_orphan_credit": 0,
+      "doc": 0,
+      "ownership": 0,
+      "import": 0,
+      "dead_code": 0,
+      "spec_exposure": 0,
+      "ui_framework": 0,
+      "units_public": 0,
+      "units_documented": 0,
+      "expected_function_nodes": {
+        "probe_globals": {
+          "calls_out_to": []
+        },
+        "probe_test": {
+          "calls_out_to": []
+        },
+        "probe_safety": {
+          "calls_out_to": []
+        }
+      }
+    },
+    "b.bat": {
+      "branch": 0,
+      "io": 0,
+      "high_risk_execution": 0,
+      "globals": 0,
+      "test": 0,
+      "safety": 0,
+      "safety_bypasses": 0,
+      "telemetry": 0,
+      "state_mutation": 0,
+      "cleanup": 0,
+      "fragile_debt": 0,
+      "planned_debt": 0,
+      "class_start": 0,
+      "func_start": 3,
+      "args": 0,
+      "api": 0,
+      "api_orphan_credit": 0,
+      "doc": 0,
+      "ownership": 0,
+      "import": 0,
+      "dead_code": 0,
+      "spec_exposure": 0,
+      "ui_framework": 0,
+      "units_public": 0,
+      "units_documented": 0,
+      "expected_function_nodes": {
+        "probe_bypass": {
+          "calls_out_to": []
+        },
+        "probe_telemetry": {
+          "calls_out_to": []
+        },
+        "probe_state": {
+          "calls_out_to": []
+        }
+      }
+    },
+    "c.bat": {
+      "branch": 0,
+      "io": 0,
+      "high_risk_execution": 0,
+      "globals": 0,
+      "test": 0,
+      "safety": 0,
+      "safety_bypasses": 0,
+      "telemetry": 0,
+      "state_mutation": 0,
+      "cleanup": 0,
+      "fragile_debt": 0,
+      "planned_debt": 0,
+      "class_start": 0,
+      "func_start": 3,
+      "args": 0,
+      "api": 0,
+      "api_orphan_credit": 0,
+      "doc": 0,
+      "ownership": 0,
+      "import": 0,
+      "dead_code": 0,
+      "spec_exposure": 0,
+      "ui_framework": 0,
+      "units_public": 0,
+      "units_documented": 0,
+      "expected_function_nodes": {
+        "probe_cleanup": {
+          "calls_out_to": []
+        },
+        "probe_debt": {
+          "calls_out_to": []
+        },
+        "probe_todo": {
+          "calls_out_to": []
+        }
+      }
+    }
+  },
+  "decoys": [],
+  "notes": "x"
+}
