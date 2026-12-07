@@ -14,7 +14,11 @@ def entry(argv):
     stream = probe_io(argv)
     runner = probe_risk(argv)
     chain = a.probe_globals(argv)
-    return result, stream, runner, chain
+    # ghost_note_call(argv)
+    relay(courier, "ghost_string_call(argv)")
+    argv.pick().seal()
+    Gadget(argv)
+    return (result, stream, runner, chain)
 
 
 def probe_branch(flag):

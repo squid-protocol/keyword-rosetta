@@ -13,6 +13,10 @@ function entry(argv: number): number {
   const result = probeBranch(argv);
   const stream = probeIo(argv);
   const runner = probeRisk(argv);
+  // ghostNoteCall(argv)
+  relay(courier, "ghostStringCall(argv)");
+  argv.pick().seal();
+  new Gadget(argv);
   return result + stream + runner;
 }
 

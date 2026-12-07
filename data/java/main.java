@@ -12,6 +12,10 @@ static int entry(int argv) {
     probeBranch(argv);
     probeIo(argv);
     probeRisk(argv);
+    // ghostNoteCall(argv)
+    relay(courier, "ghostStringCall(argv)");
+    argv.pick().seal();
+    new Gadget(argv);
     return 0;
 }
 
