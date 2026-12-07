@@ -118,7 +118,7 @@
       "line_hint": "// func.call @phantom_decoy_call(%arg0) (inside @dispatch)",
       "surface": "comment",
       "signals": [],
-      "outcome": "Graph Single-Comment Cluster Decoy (Rule 5 exempt fallback: MLIR has no block comment). Also the designated comment decoy: with `//` removed the line fires calls_out once, mlir's only rule, so decoy_check's 2-keyword floor is structurally unreachable (as for batch and bms). It cannot be shown to leak while mlir extracts no function node."
+      "outcome": "Graph Single-Comment Cluster Decoy (Rule 5 exempt fallback: MLIR has no block comment). The designated comment decoy is the `// decoy: call @phantom_decoy_call` header line: with `//` removed it, like this one, fires calls_out once, mlir's only rule, so decoy_check's 2-keyword floor is structurally unreachable (as for batch and bms). It cannot be shown to leak while mlir extracts no function node."
     },
     {
       "file": "main.mlir",

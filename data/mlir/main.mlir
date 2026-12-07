@@ -1,6 +1,6 @@
 // keyword rosetta control shell: mlir / main
 // Author: keyword-rosetta generator
-// decoy: furniture line keeps the four files parallel
+// decoy: call @phantom_decoy_call stays in prose
 module {
   func.func private @probe_globals(i32) -> ()
 
