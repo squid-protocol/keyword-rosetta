@@ -1,6 +1,7 @@
 {
  "orphan_tokens": [
   "acs-sandboxed-vm-stated-absences/encapsulation",
+  "batch-profile-calls-and-labels-only/encapsulation",
   "batch4-dual-keyword-overlaps/globals",
   "batch4-dual-keyword-overlaps/safety_bypasses",
   "batch5-tier2-morphology-shapes/branch",
