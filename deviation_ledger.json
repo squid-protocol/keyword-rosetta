@@ -2721,6 +2721,20 @@
       "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
       "validated_at": "2026-12-07",
       "still_reproduces": true
+    },
+    {
+      "id": "batch-derived-metrics-from-unmodelled-rules",
+      "signal": "avg_func_args|avg_func_complexity|betweenness_score|closeness_score|encapsulation_ratio|func_complexity_gini|max_func_complexity|popularity|producer_ratio|raw_arch_api|raw_state_unreferenced",
+      "languages_seen": [
+        "batch"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "These eleven batch cells are downstream of the stated absences in batch-profile-calls-and-labels-only, not independent findings. avg_func_args reads 0 because batch has no args rule (a `%1` reference is not counted); avg_func_complexity, func_complexity_gini and max_func_complexity read 0 because no branch rule exists, so every unit's complexity is the 0 floor (the shell's 13 labels are real units, func_start 4/3/3/3); raw_arch_api and raw_state_unreferenced read 0 because batch has no api rule and its invocation census does not convert the called labels (each probe is reached by a real `call :label`, so none is unreferenced); betweenness_score, closeness_score, popularity and producer_ratio read 0 because batch has no import rule and no _dependency_capture, so the authored `call x.bat` chain adds no graph edge (the same fact as import 0 / api_orphan_credit 0 in the manifest); encapsulation_ratio reads 1 (the default of a ratio over an empty set) because neither api nor encapsulation has a rule. Each follows from reading the profile (languages/batch.py) and the report (verify_language.py batch --report), 2026-12-07; none says CMD cannot express the construct, and the unmodelled-family sibling gap is carried on gitgalaxy#10245.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-07",
+      "still_reproduces": true
     }
   ]
 }
