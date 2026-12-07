@@ -163,6 +163,30 @@
       }
     }
   },
-  "decoys": [],
-  "notes": "x"
+  "decoys": [
+    {
+      "file": "main.bat",
+      "line_hint": "rem call :phantom_decoy_call (inside :dispatch)",
+      "surface": "comment",
+      "signals": [],
+      "outcome": "Graph Single-Comment Cluster Decoy (Rule 5 exempt fallback: batch has no block comment, `rem` lines are the comment surface). Asserts the phantom call contributes 0 to dispatch's calls_out_to; placed inside a function body because a file-level call belongs to no function node and could not leak into one. Also the designated comment decoy: with `rem ` removed the line is `call :phantom_decoy_call`, which fires calls_out once (the language has only two code-stream rules, calls_out and func_start, and func_start needs a `:label` in line-start position, so the 2-keyword floor of decoy_check is structurally unreachable, same as bms)."
+    },
+    {
+      "file": "main.bat",
+      "line_hint": "echo call :phantom_decoy_call (probe_io)",
+      "surface": "string",
+      "signals": [],
+      "outcome": "contributes 0: calls_out is anchored to line-start `call`, so a `call` inside an echo argument cannot match. Batch has no quoted-literal masker involvement and no high_risk_execution rule to receive a +1, so SPEC's string decoy is asked of the calls_out rule instead (the only rule a keyword in a literal could strike)."
+    },
+    {
+      "file": "main.bat",
+      "line_hint": "set HACK_LEVEL=%1 (probe_risk)",
+      "surface": "code",
+      "signals": [
+        "fragile_debt"
+      ],
+      "outcome": "contributes 0: batch has no fragile_debt rule (stated absence, ledger batch-profile-calls-and-labels-only); the identifier is the reverse decoy and asserts nothing the engine could count."
+    }
+  ],
+  "notes": "Batch (gitgalaxy#3264 Phase 3, languages/batch.py) carries exactly two code-stream rules: calls_out (line-start `call [:]name`) and func_start (`:label`, kept only when the label is the target of a `call :label` in the same file, #3338). So the shell plants structure, not tokens: 13 subroutine labels (12 probes + `dispatch`), each reached by a real `call :label %1` (one argument, %1, per probe; batch has no args rule so args is 0). Labels called only from file level (a/b/c probes) are func_start units but the call sites themselves belong to no function node, so only main's `dispatch` carries calls_out_to (probe_branch, probe_io, probe_risk); the cross-file `call a.bat` / `call b.bat` / `call c.bat` chain lines are file-level and unrecorded (calls_out_truth known_gaps). batch has no import rule and no _dependency_capture, so the main->a->b->c chain is not a graph edge (import 0, api_orphan_credit 0); it is authored as real `call x.bat` statements for shape parity. Every token signal is a stated absence for this profile (ledger batch-profile-calls-and-labels-only), so the twelve probe bodies are intentionally near-empty (`exit /b 0`); probe_debt/probe_todo carry `rem HACK:` / `rem TODO:` comments the profile does not read (fragile_debt, planned_debt 0). The engine-lens secret plant sits on c.bat as a `rem` comment (sec_hardcoded_secrets 1, report-confirmed). Locked 2026-12-07 against gitgalaxy origin/main a44b2a212a: verify_language.py batch --report, no unexplained delta (main.bat also reads core_var_decl 1 / design_upper_case 1 from the HACK_LEVEL `set`, neither a manifest key)."
 }
