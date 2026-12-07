@@ -2714,7 +2714,7 @@
     },
     {
       "id": "csd-declarative-resource-morphology",
-      "signal": "branch|cleanup|concurrency|doc|globals|high_risk_execution|immutability_locks|io|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "signal": "branch|cleanup|concurrency|doc|encapsulation|globals|high_risk_execution|immutability_locks|io|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
       "languages_seen": [
         "csd"
       ],
