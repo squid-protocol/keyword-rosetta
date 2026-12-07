@@ -2352,6 +2352,20 @@
       "still_reproduces": true
     },
     {
+      "id": "mlir-profile-calls-out-only",
+      "signal": "_dependency_capture|api|args|branch|class_start|cleanup|concurrency|dead_code|doc|encapsulation|fragile_debt|func_start|globals|high_risk_execution|immutability_locks|import|io|ownership|planned_debt|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "languages_seen": [
+        "mlir"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "languages/mlir.py (gitgalaxy#3264 Phase 3) declares exactly one rule, calls_out (`call @name`), and analysis_lens.py lists mlir among STRUCTURAL_ASSETS with no strictness row. Every token listed here is therefore a stated absence of the PROFILE, not a finding about MLIR: some have no plain construct to count, others do exist in the language (func.func definitions and their arguments, scf / cf branching, `//` debt comments) and are simply not modelled by the engine. This entry does not claim the second group is intended: it accounts the cells so the new folder can land, and the unmodelled families are listed as a sibling gap on gitgalaxy#10245. Without func_start there is no unit, so calls_out has nothing to attach to and calls_out_to is empty corpus-wide. verify_language.py mlir --report (2026-12-07) reads only indent_spaces and the planted sec_hardcoded_secrets 1.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-07",
+      "still_reproduces": true
+    },
+    {
       "id": "bms-maps-have-no-invocation-by-name",
       "signal": "raw_state_unreferenced|risk_documentation",
       "languages_seen": [

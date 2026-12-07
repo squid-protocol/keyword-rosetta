@@ -879,6 +879,16 @@
       "indexing": "array indexing x(3) is syntactically identical to a call; an inherent, documented precision limit of the paren paradigm in matlab"
     }
   },
+  "mlir": {
+    "expect_empty": true,
+    "forbidden_everywhere": [
+      "HACK_LEVEL"
+    ],
+    "known_gaps": {
+      "no_function_nodes": "mlir has a calls_out rule and no func_start, so no unit carries calls_out_to. Hand-read edges in the sample: main.mlir @dispatch -> probe_branch, probe_io, probe_risk, probe_globals; a.mlir @probe_globals -> probe_bypass; b.mlir @probe_bypass -> probe_cleanup. When mlir gains func_start, replace expect_empty with entry_node dispatch and these callees.",
+      "decoys": "the commented-out `func.call @phantom_decoy_call` in @dispatch and the same name inside a string attribute in @probe_io are never calls."
+    }
+  },
   "objective-c": {
     "entry_file": "main.mm",
     "entry_node": "entry",
