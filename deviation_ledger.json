@@ -1235,6 +1235,7 @@
       "languages_seen": [
         "bms",
         "cobol",
+        "csd",
         "html",
         "javascript",
         "jcl",
@@ -1242,7 +1243,7 @@
       ],
       "disposition": "engine-semantic",
       "status": "validated",
-      "verdict": "signal_processor.py L515-L522: encapsulation_ratio = 1 - globals / (core_var_decl + globals), and 1.0 by definition when both are zero. `globals` is planted (2 in a.*); `core_var_decl` is NOT in the probe table, so the metric is a ratio of one controlled quantity to one uncontrolled one and moves with how many local declarations a language's syntax requires. Measured per file: html / jcl / markdown 1.0 in every file because they define no globals rule at all (n/a), so the numerator is structurally zero whatever the local count; cobol a.cpy var_decl 0 / globals 2 -> 0.0 and main.cbl 0 / 1 -> 0.0, mean 0.50, because COBOL declares its state in WORKING-STORAGE and has no local declarations to balance it (the same language fact the engine's LANGUAGE_STRICTNESS table records as no_implicit_globals: False); javascript a.js var_decl 7 / globals 2 -> 0.778, mean 0.9445, because its probe declares seven locals where the median language declares fewer. The whole corpus spread comes from the single file per language that plants globals. Deliberate formula reading an unplanted input -- the same disposition F.3 gave the risk formulas' unplanted inputs, kept as a ledger entry here because encapsulation_ratio is a measured column rather than a risk composite. 2026-09-16 (gitgalaxy#2505/#3078): bms joins on identical terms to html/markdown -- its globals rule is None (a declarative screen has no program-scope binding, reviewed in bms-declarative-screen-morphology), so the numerator is structurally zero and the ratio is 1.0 in every file whatever core_var_decl reads (28, the generic NAME=value operand heuristic firing on every DFHMDF POS=... line). gitgalaxy#3078 asks whether the engine should emit NULL here for a globals-less language rather than a pinned 1.0; until it decides, this cell is engine-semantic, not a bms deviation.",
+      "verdict": "signal_processor.py L515-L522: encapsulation_ratio = 1 - globals / (core_var_decl + globals), and 1.0 by definition when both are zero. `globals` is planted (2 in a.*); `core_var_decl` is NOT in the probe table, so the metric is a ratio of one controlled quantity to one uncontrolled one and moves with how many local declarations a language's syntax requires. Measured per file: html / jcl / markdown 1.0 in every file because they define no globals rule at all (n/a), so the numerator is structurally zero whatever the local count; cobol a.cpy var_decl 0 / globals 2 -> 0.0 and main.cbl 0 / 1 -> 0.0, mean 0.50, because COBOL declares its state in WORKING-STORAGE and has no local declarations to balance it (the same language fact the engine's LANGUAGE_STRICTNESS table records as no_implicit_globals: False); javascript a.js var_decl 7 / globals 2 -> 0.778, mean 0.9445, because its probe declares seven locals where the median language declares fewer. The whole corpus spread comes from the single file per language that plants globals. Deliberate formula reading an unplanted input -- the same disposition F.3 gave the risk formulas' unplanted inputs, kept as a ledger entry here because encapsulation_ratio is a measured column rather than a risk composite. 2026-09-16 (gitgalaxy#2505/#3078): bms joins on identical terms to html/markdown -- its globals rule is None (a declarative screen has no program-scope binding, reviewed in bms-declarative-screen-morphology), so the numerator is structurally zero and the ratio is 1.0 in every file whatever core_var_decl reads (28, the generic NAME=value operand heuristic firing on every DFHMDF POS=... line). gitgalaxy#3078 asks whether the engine should emit NULL here for a globals-less language rather than a pinned 1.0; until it decides, this cell is engine-semantic, not a bms deviation. 2026-12-05 (keyword-rosetta#139): csd joins on the same terms as bms -- its globals rule is None (a resource definition binds nothing at program scope), so the numerator is structurally zero and the ratio is 1.0 in every file whatever core_var_decl reads.",
       "investigated_by": "claude-opus-5 (gitgalaxy#2669 F.4 orphan/api census)",
       "validated_at": "2026-09-04",
       "still_reproduces": true
@@ -2355,28 +2356,30 @@
       "id": "bms-maps-have-no-invocation-by-name",
       "signal": "raw_state_unreferenced|risk_documentation",
       "languages_seen": [
-        "bms"
+        "bms",
+        "csd"
       ],
       "disposition": "engine-semantic",
       "status": "validated",
-      "verdict": "bms records raw_state_unreferenced n/a via the census-skip mechanism, and that is UNANSWERABLE, not clean -- the same fact as jcl-steps-have-no-invocation-by-name. The census asks whether anything outside a callable unit's own definition names it. A BMS map's callable units are its named DFHMDI maps (func_start), and a map is never reached from inside a BMS source: EXEC CICS SEND MAP('m') MAPSET('s') lives in the hosting COBOL/PL/I program (a different file), and the macros otherwise assemble top to bottom in written order. gitgalaxy#2505 declares invocation_model: \"positional\" at the top level of bms.py (the jcl #2806 shape), so detector.py does not compute the census for bms at all -- the value is absent, not maximal. Confirmed by test_bms_invocation_model_is_top_level_and_not_a_rule and the #2806 contract test's POSITIONAL_LANGUAGES pin, which bms joins. risk_documentation inherits the same absence (its per-unit coverage inputs read against a unit set the census cannot characterise), pinned at 0 with no bms deviation of its own -- jcl carries the identical inheritance. The import chain, not the census, is what asserts main->a->b->c resolved (each file's import cell = 1). Verified 2026-09-16 against gitgalaxy#3079's engine (functions_found 13 restored, units_public 4/3/3/3): verify_language.py bms PASS, 100 assertions.",
+      "verdict": "bms records raw_state_unreferenced n/a via the census-skip mechanism, and that is UNANSWERABLE, not clean -- the same fact as jcl-steps-have-no-invocation-by-name. The census asks whether anything outside a callable unit's own definition names it. A BMS map's callable units are its named DFHMDI maps (func_start), and a map is never reached from inside a BMS source: EXEC CICS SEND MAP('m') MAPSET('s') lives in the hosting COBOL/PL/I program (a different file), and the macros otherwise assemble top to bottom in written order. gitgalaxy#2505 declares invocation_model: \"positional\" at the top level of bms.py (the jcl #2806 shape), so detector.py does not compute the census for bms at all -- the value is absent, not maximal. Confirmed by test_bms_invocation_model_is_top_level_and_not_a_rule and the #2806 contract test's POSITIONAL_LANGUAGES pin, which bms joins. risk_documentation inherits the same absence (its per-unit coverage inputs read against a unit set the census cannot characterise), pinned at 0 with no bms deviation of its own -- jcl carries the identical inheritance. The import chain, not the census, is what asserts main->a->b->c resolved (each file's import cell = 1). Verified 2026-09-16 against gitgalaxy#3079's engine (functions_found 13 restored, units_public 4/3/3/3): verify_language.py bms PASS, 100 assertions. csd (2026-12-05, keyword-rosetta#139) is the same shape: languages/csd.py declares invocation_model: \"positional\" at the top level (a transaction is reached by a terminal user or an EXEC CICS TRANSID in a hosting program, never by name from inside a CSD deck), so detector.py does not compute the census and raw_state_unreferenced is n/a, risk_documentation inheriting the absence. The PROGRAM(...) import chain, not the census, asserts main->a->b->c resolved.",
       "upstream_issue": "squid-protocol/gitgalaxy#2505",
       "investigated_by": "claude-fable-5 (gitgalaxy#2505 bias-report follow-up)",
-      "validated_at": "2026-09-16",
+      "validated_at": "2026-12-05",
       "still_reproduces": true
     },
     {
       "id": "bms-maps-have-zero-cyclomatic-complexity",
       "signal": "avg_func_complexity|max_func_complexity|func_complexity_gini",
       "languages_seen": [
-        "bms"
+        "bms",
+        "csd"
       ],
       "disposition": "intended-morphology",
       "status": "validated",
-      "verdict": "Surfaced the moment gitgalaxy#3077 routed bms through Mode A: once the 13 named DFHMDI maps extract as function-units (functions_found 0 -> 13), their per-function complexity descriptors stop rendering `undefined` (no population) and read a genuine 0 against positive medians (avg 0.1875, max 0.75). This is correct, not bias: cyclomatic complexity is a count of branch points, and bms's `branch` rule is None -- a declarative 3270 screen definition has no control flow whatever (reviewed in bms-declarative-screen-morphology). Every one of the 13 maps is a straight-line list of DFHMDF field macros, so each unit's complexity is exactly 0, the mean and max are 0, and func_complexity_gini is 0 because a set of identical (zero) values has no inequality to measure. bms is the only corpus language with functions_found > 0 AND avg_func_complexity == 0 (every other function-bearing language has at least one branch keyword its rule matches), which is exactly why no prior entry covers this shape. The derived cog_raw and func_internal_density cells inherit their deviation from program length (total_loc/coding_loc/avg_func_loc), a separate accounted path, and are unaffected by this entry. gitgalaxy#3078's encapsulation_ratio question is the sibling shape (a metric pinned by a None rule); this one needs no engine change because a zero complexity for a branchless unit is the true measurement, not a formula artifact. Verified 2026-09-16 against gitgalaxy#3079's engine: verify_language.py bms PASS (100 assertions), functions_found 13, language_deviations.py bms clean.",
+      "verdict": "Surfaced the moment gitgalaxy#3077 routed bms through Mode A: once the 13 named DFHMDI maps extract as function-units (functions_found 0 -> 13), their per-function complexity descriptors stop rendering `undefined` (no population) and read a genuine 0 against positive medians (avg 0.1875, max 0.75). This is correct, not bias: cyclomatic complexity is a count of branch points, and bms's `branch` rule is None -- a declarative 3270 screen definition has no control flow whatever (reviewed in bms-declarative-screen-morphology). Every one of the 13 maps is a straight-line list of DFHMDF field macros, so each unit's complexity is exactly 0, the mean and max are 0, and func_complexity_gini is 0 because a set of identical (zero) values has no inequality to measure. bms is the only corpus language with functions_found > 0 AND avg_func_complexity == 0 (every other function-bearing language has at least one branch keyword its rule matches), which is exactly why no prior entry covers this shape. The derived cog_raw and func_internal_density cells inherit their deviation from program length (total_loc/coding_loc/avg_func_loc), a separate accounted path, and are unaffected by this entry. gitgalaxy#3078's encapsulation_ratio question is the sibling shape (a metric pinned by a None rule); this one needs no engine change because a zero complexity for a branchless unit is the true measurement, not a formula artifact. Verified 2026-09-16 against gitgalaxy#3079's engine: verify_language.py bms PASS (100 assertions), functions_found 13, language_deviations.py bms clean. csd (2026-12-05, keyword-rosetta#139) is the same shape: the 13 DEFINE TRANSACTION records extract as function-units (functions_found 13) with branch None, so each unit's complexity is exactly 0 and avg/max/gini read 0 against positive medians -- the true measurement for a branchless record, no engine change needed.",
       "upstream_issue": "squid-protocol/gitgalaxy#3077",
       "investigated_by": "claude-fable-5 (gitgalaxy#3077 rebless)",
-      "validated_at": "2026-09-16",
+      "validated_at": "2026-12-05",
       "still_reproduces": true
     },
     {
@@ -2412,12 +2415,13 @@
       "signal": "dead_code|spec_exposure",
       "languages_seen": [
         "bms",
+        "csd",
         "hlasm",
         "rexx"
       ],
       "disposition": "intended-morphology",
       "status": "validated",
-      "verdict": "dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposure row says plant only if the language has a one-line idiomatic construct, and most languages' shells record expected 0, so the median sits at 0 and any planting language is out of band by construction. bms plants both as column-1 `*` comment forms (the #2505 landing: *FLDDEAD commented field, *[SPEC-2505] tag) and hlasm plants the same two shapes (#2503: *DEADLBL commented DC, *[SPEC-2503] tag); rexx plants the same two shapes as /* */ comment forms (#2504: a commented-out CALL, a [SPEC-2504] tag); jcl and yaml, the other two planting languages, read the identical 1 and are already covered by comment-stream-rules-missing-jcl-yaml's cross-product. The cell is evidence the planted rule fires exactly once, which is the assertion the manifest makes -- an under-median-by-omission reading would be the actual defect. Retire per-language only if the SPEC ever makes these two plants mandatory corpus-wide (the median would then move off 0 and the band would absorb the planting languages).",
+      "verdict": "dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposure row says plant only if the language has a one-line idiomatic construct, and most languages' shells record expected 0, so the median sits at 0 and any planting language is out of band by construction. bms plants both as column-1 `*` comment forms (the #2505 landing: *FLDDEAD commented field, *[SPEC-2505] tag) and hlasm plants the same two shapes (#2503: *DEADLBL commented DC, *[SPEC-2503] tag); rexx plants the same two shapes as /* */ comment forms (#2504: a commented-out CALL, a [SPEC-2504] tag); csd plants the same shapes as column-1 `*` comment forms (#3251, keyword-rosetta#139: a `* DEFINE TRANSACTION(FLDDEAD)` commented-out record, a [SPEC-3211] tag); jcl and yaml, the other two planting languages, read the identical 1 and are already covered by comment-stream-rules-missing-jcl-yaml's cross-product. The cell is evidence the planted rule fires exactly once, which is the assertion the manifest makes -- an under-median-by-omission reading would be the actual defect. Retire per-language only if the SPEC ever makes these two plants mandatory corpus-wide (the median would then move off 0 and the band would absorb the planting languages).",
       "upstream_issue": "squid-protocol/gitgalaxy#2503",
       "investigated_by": "claude-fable-5",
       "validated_at": "2026-09-16",
@@ -2707,6 +2711,35 @@
       "investigated_by": "claude-sonnet-5.5 (keyword-rosetta go doc re-plant)",
       "validated_at": "2026-12-01",
       "still_reproduces": false
+    },
+    {
+      "id": "csd-declarative-resource-morphology",
+      "signal": "branch|cleanup|concurrency|doc|encapsulation|globals|high_risk_execution|immutability_locks|io|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "languages_seen": [
+        "csd"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "verdict": "CSD (gitgalaxy#3251, languages/csd.py) is the CICS resource-definition language: a deck of DEFINE TRANSACTION / DEFINE PROGRAM / DEFINE FILE ... records that DFHCSDUP or CEDA installs into the CICS system definition file. Reviewed rule by rule against the profile: a record makes no runtime choice (branch, short_circuit), performs no I/O of its own (the file or queue a FILE/TDQUEUE record names is opened by the hosting program, which counts it), executes nothing (high_risk_execution, safety, safety_bypasses -- the profile states each None), binds and assigns nothing and has no error channel (globals, state_mutation, telemetry, cleanup), carries no test framework or generator-read doc convention (test, doc), no threads or shared resource (concurrency, sync_locks), no visibility marker that could hide a name from the public surface -- every named transaction IS the surface, which is api's row (encapsulation), no binding a marker could lock (immutability_locks) and no runtime structure to inspect or rewrite (reflection_metaprogramming). The absences are the language, not extraction gaps: csd's live surface (func_start/args/api as planted, the PROGRAM(...) import chain, the *-comment debt/dead_code/spec_exposure/ownership family, and system_config_mutation, the signal DFHCSDUP exists for) lands exactly as planted (verify_language.py csd PASS, 100 assertions, 2026-12-05, gitgalaxy origin/main 487ef444b4). The SPEC string decoy is structurally unaskable here, as in bms: high_risk_execution is None and every code-stream rule is statement-anchored, so no mid-line literal can strike a rule. class_start is planted 0 (SPEC rule 2): the profile's DEFINE PROGRAM container is not authored, since it would raise args above the function count.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3251",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#139 csd corpus folder)",
+      "validated_at": "2026-12-05",
+      "still_reproduces": true
+    },
+    {
+      "id": "csd-args-rule-has-no-capture-group-header-split",
+      "signal": "avg_func_args",
+      "languages_seen": [
+        "csd"
+      ],
+      "disposition": "upstream-bug",
+      "status": "validated",
+      "verdict": "RESOLVED by gitgalaxy#10327 (captures the declared value in the args rule so a record reads 1 arg; avg_func_args 1.0, in band). Finding as measured against 487ef444b4: csd measures avg_func_args 2.0 against the corpus median 1.0 while planting one attribute-bearing resource record per function (`args` 13 across 13 functions at the file level, every function node reading args 2). Traced to the `args` rule in languages/csd.py (`DEFINE <RES>(`): it has no capture group, so detector.py's arg_match.lastindex is None and args_str is arg_match.group(0), the matched header `DEFINE TRANSACTION(`. It has no comma, so it falls to _count_space_separated_args (detector.py:14096), which splits the header on whitespace into 2 tokens (`DEFINE`, `TRANSACTION(`) for every function whatever its attributes. Same shape as sql-procedure-header-unwrapped-args-split. Engine fix is a capture group around the parenthesised value, or counting the record's KEYWORD(value) attributes directly. Not worked around in the shell: any CSD record routes through the same header, so the probe cannot plant a different count.",
+      "upstream_issue": "squid-protocol/gitgalaxy#10245",
+      "investigated_by": "claude-sonnet-5-5 (keyword-rosetta#139 csd corpus)",
+      "validated_at": "2026-12-05",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#10327"
     }
   ]
 }
