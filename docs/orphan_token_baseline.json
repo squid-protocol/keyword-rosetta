@@ -15,6 +15,7 @@
   "haskell-caf-bindings-count-as-functions/args",
   "haskell-caf-bindings-count-as-functions/func_start",
   "hlasm-stated-absences/encapsulation",
+  "hlo-profile-calls-out-only/encapsulation",
   "jcl-steps-have-no-invocation-by-name/risk_documentation",
   "kotlin-object-dual-globals-classstart/globals",
   "markdown-prose-nonplanted-inputs/encapsulation",

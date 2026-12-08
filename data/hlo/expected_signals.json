@@ -137,5 +137,5 @@
       "outcome": "contributes 0: hlo has no fragile_debt rule (stated absence, ledger hlo-profile-calls-out-only)."
     }
   ],
-  "notes": "PENDING"
+  "notes": "HLO (languages/hlo.py, gitgalaxy#3264) declares one rule, calls_out (`calls=` / `to_apply=`), and no func_start, so the engine extracts no unit and records no calls_out_to anywhere (calls_out_truth: expect_empty). The shell still plants real structure for the day it does: 13 computations (12 probes + %dispatch), one s32[] parameter each, %dispatch calling its three local probes through `call .. to_apply=` and `fusion .. calls=`, and the main->a->b->c chain as `custom-call` with custom_call_target (an HLO module is self-contained: it has no import and cannot name another module's computation). Probe bodies are intentionally near-empty; probe_debt / probe_todo carry `// HACK:` / `// TODO:` comments the profile does not read. The engine-lens secret plant sits on c.hlo (sec_hardcoded_secrets 1, report-confirmed). Locked 2026-12-08 against gitgalaxy origin/main 585bc5d05b: verify_language.py hlo --report shows only indent_spaces and sec_hardcoded_secrets."
 }
