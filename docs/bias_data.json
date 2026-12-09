@@ -4013,7 +4013,7 @@
    "pli": 187.5,
    "postgresql": 198.75,
    "powershell": 155.5,
-   "python": 139.5,
+   "python": 139.75,
    "rexx": 129,
    "ruby": 146.25,
    "rust": 159.25,
@@ -6277,7 +6277,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "741c435f361c706df11a687b75fd5b574ce54cb9",
+ "engine_commit": "89a7ccb1c474a6335018b7ff59d3d24bf03863fd",
  "context_metrics": [
   "total_loc",
   "coding_loc",
