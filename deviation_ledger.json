@@ -2501,11 +2501,12 @@
       ],
       "disposition": "upstream-bug",
       "status": "validated",
-      "verdict": "F# applies a function by juxtaposition (`probeBranch argv`); the shared C-style calls_out rule needs `name(` or `name (`. In `probeRisk (probeIo (probeBranch argv))` the engine records probeRisk and probeIo but not the innermost probeBranch, so entry's calls_out_to is [probeRisk, probeIo] and probeBranch reads unreferenced_by_name 1 in main.fs. Baked as the current behaviour; the plant is left idiomatic rather than rewritten as `probeBranch(argv)`.",
+      "verdict": "F# applies a function by juxtaposition (`probeBranch argv`); the shared C-style calls_out rule needs `name(` or `name (`. In `probeRisk (probeIo (probeBranch argv))` the engine records probeRisk and probeIo but not the innermost probeBranch, so entry's calls_out_to is [probeRisk, probeIo] and probeBranch reads unreferenced_by_name 1 in main.fs. Baked as the current behaviour; the plant is left idiomatic rather than rewritten as `probeBranch(argv)`. RETIRED 2026-12-09: gitgalaxy#10578 reads juxtaposed application; entry records probeBranch. The same change adds exit, testCase, incr, decr, get and ILogger to other probes. ILogger (b.fs `ILogger LogInformation`, a keyword plant that is not a real function application) is doubtful and recorded as observed.",
       "upstream_issue": "squid-protocol/gitgalaxy#5780 (sibling gap; the orchestrator files the issue)",
       "investigated_by": "claude-sonnet-5-5",
       "validated_at": "2026-10-25",
-      "still_reproduces": true
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#10578"
     },
     {
       "id": "fsharp-open-module-not-resolved-to-file",
