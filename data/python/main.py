@@ -22,7 +22,7 @@ def entry(argv):
 
 
 def probe_branch(flag):
-    if flag:
+    if (flag):
         marker = 1
     elif flag == 0:
         marker = 2
