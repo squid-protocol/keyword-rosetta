@@ -567,6 +567,17 @@
       "macros": "system macros (OPEN/GET/PUT/ABEND/ESTAEX/SNAPX/FREEMAIN/...) sit in the operation column and are not extracted; only =V(NAME) external linkage constants are calls. ROSMAC is defined but never invoked."
     }
   },
+  "hlo": {
+    "expect_empty": true,
+    "forbidden_everywhere": [
+      "HACK_LEVEL"
+    ],
+    "known_gaps": {
+      "no_function_nodes": "hlo has a calls_out rule and no func_start, so no unit carries calls_out_to. Hand-read edges in the sample: main.hlo %dispatch -> probe_branch, probe_io, probe_risk (to_apply= / calls=). The custom_call_target strings (probe_globals, probe_bypass, probe_cleanup) name external symbols the rule does not read. When hlo gains func_start, replace expect_empty with entry_node dispatch and these callees.",
+      "unread_attributes": "the rule reads only calls= and to_apply=: condition=, body=, true_computation=, false_computation=, branch_computations=, called_computations=, select=, scatter=, and every name after the first in a {...} list, are not captured.",
+      "decoys": "`to_apply=%phantom_decoy_call` in the block comment of %dispatch and inside the op_name string of %probe_io is never a call."
+    }
+  },
   "html": {
     "expect_empty": true,
     "note": "pure markup; onclick/srcdoc attribute strings and prose sendBeacon/clearInterval mentions are inert lures",

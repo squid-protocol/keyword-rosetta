@@ -1,0 +1,19 @@
+// keyword rosetta control shell: hlo / b
+// decoy: furniture line keeps the four files parallel
+HloModule rosetta_b
+
+%probe_telemetry (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  ROOT %probe_telemetry_out = s32[] copy(%arg0)
+}
+
+%probe_state (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  ROOT %probe_state_out = s32[] copy(%arg0)
+}
+
+ENTRY %probe_bypass (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  %probe_cleanup_ref = s32[] custom-call(%arg0), custom_call_target="probe_cleanup"
+  ROOT %probe_bypass_out = s32[] copy(%arg0)
+}

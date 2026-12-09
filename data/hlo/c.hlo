@@ -1,0 +1,21 @@
+// keyword rosetta control shell: hlo / c
+// api_key = "R0SETTA-PLANT-SECRET-2026"
+// decoy: furniture line keeps the four files parallel
+HloModule rosetta_c
+
+%probe_debt (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  // HACK: shortcut, see rosetta spec
+  ROOT %probe_debt_out = s32[] copy(%arg0)
+}
+
+%probe_todo (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  // TODO: revisit, see rosetta spec
+  ROOT %probe_todo_out = s32[] copy(%arg0)
+}
+
+ENTRY %probe_cleanup (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  ROOT %probe_cleanup_out = s32[] copy(%arg0)
+}

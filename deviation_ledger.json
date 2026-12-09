@@ -827,6 +827,34 @@
       "still_reproduces": false
     },
     {
+      "id": "hlo-profile-calls-out-only",
+      "signal": "_dependency_capture|api|args|branch|class_start|cleanup|concurrency|dead_code|doc|encapsulation|fragile_debt|func_start|globals|high_risk_execution|immutability_locks|import|io|ownership|planned_debt|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "languages_seen": [
+        "hlo"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "languages/hlo.py (gitgalaxy#3264) declares exactly one rule, calls_out (`calls=` / `to_apply=`), and analysis_lens.py lists hlo among STRUCTURAL_ASSETS with no strictness row. Every token listed here is therefore a stated absence of the PROFILE, not a finding about HLO: some have no plain construct to count, others do exist in the language (computation definitions and their parameters, conditional / while branching, infeed / outfeed io, `//` debt comments) and are simply not modelled by the engine. This entry does not claim the second group is intended: it accounts the cells so the new folder can land, and the unmodelled families are listed as a sibling gap on gitgalaxy#10245. Without func_start there is no unit, so calls_out has nothing to attach to and calls_out_to is empty corpus-wide. verify_language.py hlo --report (2026-12-08) reads only indent_spaces and the planted sec_hardcoded_secrets 1. The `encapsulation` token is kept on purpose though the derived def_encapsulation cell reads in band: it is what accounts the encapsulation rule's n/a cell (na_check), and it is recorded in docs/orphan_token_baseline.json.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-08",
+      "still_reproduces": true
+    },
+    {
+      "id": "hlo-derived-metrics-from-unmodelled-rules",
+      "signal": "betweenness_score|closeness_score|encapsulation_ratio|popularity|producer_ratio|raw_arch_api|risk_tech_debt",
+      "languages_seen": [
+        "hlo"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "These seven hlo cells are downstream of the stated absences in hlo-profile-calls-out-only, not independent findings. betweenness_score, closeness_score, popularity and producer_ratio read 0 because hlo has no import rule and no _dependency_capture, so the authored main->a->b->c chain (`custom-call` targets; an HLO module has no import) adds no graph edge. raw_arch_api reads 0 because hlo has no api rule. encapsulation_ratio reads 1 (the default of a ratio over an empty set) because neither api nor encapsulation has a rule. risk_tech_debt reads 0 because hlo has neither debt rule, so the `// HACK:` / `// TODO:` plants are not read. Each follows from the profile (languages/hlo.py) and tools/bias_report.py + language_deviations.py hlo, 2026-12-08; the unmodelled-family sibling gap is carried on gitgalaxy#10245.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-08",
+      "still_reproduces": true
+    },
+    {
       "id": "yaml-cleanup-embedded-teardown-gap",
       "signal": "cleanup",
       "languages_seen": [
