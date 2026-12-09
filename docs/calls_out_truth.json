@@ -1625,5 +1625,23 @@
     "known_gaps": {
       "decoys": "'/* call old_probe 1 */' (c.clist) is a commented-out call decoy and the main.clist decoy prose names goto and exit; neither reaches calls_out. The members are not linked by import (clist has no import form), so no cross-file edge is planted."
     }
+  },
+  "batch": {
+    "entry_file": "main.bat",
+    "entry_node": "dispatch",
+    "entry_required": [
+      "probe_branch",
+      "probe_io",
+      "probe_risk"
+    ],
+    "periphery": {},
+    "forbidden_everywhere": [
+      "HACK_LEVEL",
+      "goto"
+    ],
+    "known_gaps": {
+      "file_level_calls": "a.bat/b.bat/c.bat call their probes (`call :probe_x %1`) and the next file (`call b.bat %1`) at file level, outside any `:label` body, so no function node carries them; only main.bat's dispatch records calls_out_to",
+      "cross_file_calls": "`call a.bat` names a file, not a label: the rule captures `a.bat` as a callee name but there is no unit by that name, so the chain adds no edge (batch has no import rule)"
+    }
   }
 }

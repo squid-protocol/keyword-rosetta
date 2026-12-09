@@ -2708,6 +2708,34 @@
       "investigated_by": "claude-sonnet-5.5 (keyword-rosetta go doc re-plant)",
       "validated_at": "2026-12-01",
       "still_reproduces": false
+    },
+    {
+      "id": "batch-profile-calls-and-labels-only",
+      "signal": "_dependency_capture|api|args|branch|class_start|cleanup|concurrency|dead_code|doc|encapsulation|fragile_debt|globals|high_risk_execution|immutability_locks|import|io|ownership|planned_debt|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "languages_seen": [
+        "batch"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "languages/batch.py (gitgalaxy#3264 Phase 3, #3338) declares two code-stream rules, calls_out (line-start `call [:]name`) and func_start (a `:label` that is the target of a `call :label` in the same file); its comment records that the profile's rules dict was otherwise empty and the file-selection lock rests on `internal_discriminator`. Every token listed here is therefore a stated absence of the PROFILE, not a finding about CMD: some have no construct to count (class_start, concurrency, encapsulation, immutability_locks, reflection_metaprogramming, sync_locks, import / _dependency_capture -- `call x.bat` is an invocation by file name, not a binding, and the shell's chain is authored as `call` statements for parity only), others do exist in CMD (`if` / `for` branching, `echo` and `type` output, `start` / `powershell` execution, `set` assignment, `rem HACK:` comments) and are simply not modelled by the engine yet. This entry does not claim the second group is intended: it accounts the cells so the new folder can land, and the unmodelled families are listed as a sibling gap on gitgalaxy#10245. The shell's live surface (func_start 4/3/3/3, calls_out_to on dispatch, the phantom comment and echo decoys inert, sec_hardcoded_secrets 1) lands exactly as planted (verify_language.py batch PASS, 2026-12-07). The `encapsulation` token is kept on purpose though batch's derived def_encapsulation cell reads in band: it is what accounts the encapsulation rule's n/a cell (na_check), and it is recorded in docs/orphan_token_baseline.json.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-07",
+      "still_reproduces": true
+    },
+    {
+      "id": "batch-derived-metrics-from-unmodelled-rules",
+      "signal": "avg_func_args|avg_func_complexity|betweenness_score|closeness_score|encapsulation_ratio|func_complexity_gini|max_func_complexity|popularity|producer_ratio|raw_arch_api|raw_state_unreferenced",
+      "languages_seen": [
+        "batch"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "These eleven batch cells are downstream of the stated absences in batch-profile-calls-and-labels-only, not independent findings. avg_func_args reads 0 because batch has no args rule (a `%1` reference is not counted); avg_func_complexity, func_complexity_gini and max_func_complexity read 0 because no branch rule exists, so every unit's complexity is the 0 floor (the shell's 13 labels are real units, func_start 4/3/3/3); raw_arch_api and raw_state_unreferenced read 0 because batch has no api rule and its invocation census does not convert the called labels (each probe is reached by a real `call :label`, so none is unreferenced); betweenness_score, closeness_score, popularity and producer_ratio read 0 because batch has no import rule and no _dependency_capture, so the authored `call x.bat` chain adds no graph edge (the same fact as import 0 / api_orphan_credit 0 in the manifest); encapsulation_ratio reads 1 (the default of a ratio over an empty set) because neither api nor encapsulation has a rule. Each follows from reading the profile (languages/batch.py) and the report (verify_language.py batch --report), 2026-12-07; none says CMD cannot express the construct, and the unmodelled-family sibling gap is carried on gitgalaxy#10245.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-07",
+      "still_reproduces": true
     }
   ]
 }
