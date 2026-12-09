@@ -218,7 +218,7 @@
       "while",
       "return"
     ],
-    "note": "the phantom_decoy_call comment sits INSIDE entry's body (unlike most languages) -- the strongest decoy tripwire in the corpus. keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain are required. if/switch/while/return are forbidden: probe_branch writes `if (` and `switch (` before a parenthesis. No `while (` loop is planted, since it would move the planted branch count. C has no constructor case."
+    "note": "the phantom_decoy_call comment sits INSIDE entry's body (unlike most languages) -- the strongest decoy tripwire in the corpus. keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain are required. if/switch/while/return are forbidden: probe_branch writes `if (` and `while (` before a parenthesis. C has no constructor case."
   },
   "cobol": {
     "entry_file": "main.cbl",
@@ -278,7 +278,7 @@
       "while",
       "return"
     ],
-    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: probe_branch writes `if (` and `switch (` before a parenthesis. No `while (` loop is planted, since it would move the planted branch count. The constructor takes two arguments because `Gadget(argv);` would declare a variable named argv, not construct."
+    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: probe_branch writes `if (` and `while (` before a parenthesis. The constructor takes two arguments because `Gadget(argv);` would declare a variable named argv, not construct."
   },
   "csharp": {
     "entry_file": "main.cs",

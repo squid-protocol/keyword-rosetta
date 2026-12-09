@@ -25,7 +25,7 @@ export int probe_branch(int flag) {
     } else {
         return 2;
     }
-    switch (flag) {}
+    while (flag) {}
 }
 
 export int probe_io(int path) {

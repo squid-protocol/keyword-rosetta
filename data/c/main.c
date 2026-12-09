@@ -24,7 +24,7 @@ int probe_branch(int flag) {
     } else {
         return 2;
     }
-    switch (flag) {}
+    while (flag) {}
 }
 
 int probe_io(int path) {
