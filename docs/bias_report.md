@@ -63,7 +63,7 @@ Metrics carrying the most open defect, by share of their comparable cells:
 - `high_risk_execution` — 4 of 53 (8%)
 - `producer_ratio` — 4 of 57 (7%)
 
-Ledger entries that currently explain **no** out-of-band cell (validated, still reproducing, but their signal x language cross-product lands entirely in band — keyword-rosetta#75's decay check): `api-contextual-baseline-fix`, `asm-single-letter-mnemonic-in-path`, `haskell-caf-bindings-count-as-functions`, `batch4-dual-keyword-overlaps`, `comment-lines-manifest-doc-classification`, `string-decoy-unplantable-no-literal-surface`, `units-public-main-outside-api-contract`, `secrets-lens-inert-formats`, `risk-safety-score-decoy-file-shortcircuit`, `fsharp-juxtaposed-call-invisible`. Narrow or retire them.
+Ledger entries that currently explain **no** out-of-band cell (validated, still reproducing, but their signal x language cross-product lands entirely in band — keyword-rosetta#75's decay check): `api-contextual-baseline-fix`, `asm-single-letter-mnemonic-in-path`, `haskell-caf-bindings-count-as-functions`, `batch4-dual-keyword-overlaps`, `comment-lines-manifest-doc-classification`, `string-decoy-unplantable-no-literal-surface`, `units-public-main-outside-api-contract`, `secrets-lens-inert-formats`, `risk-safety-score-decoy-file-shortcircuit`. Narrow or retire them.
 
 ## The language-level risk constant is design; the report bands within it
 
