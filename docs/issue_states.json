@@ -324,6 +324,10 @@
    "state": "CLOSED",
    "title": "bms falls through to Mode_B_Braces: functions_found 0 on the rosetta shell (13 raw DFHMDI matches, none reach function_data)"
   },
+  "squid-protocol/gitgalaxy#3264": {
+   "state": "CLOSED",
+   "title": "Epic: Refactor `calls_out_to` extraction to support non-C language paradigms"
+  },
   "squid-protocol/gitgalaxy#5780": {
    "state": "CLOSED",
    "title": "keyword-rosetta: F# (fsharp) has no control folder; author data/fsharp/ and backfill its cost record"
