@@ -25,7 +25,7 @@ public static int probeBranch(int flag) {
     } else {
         return 2;
     }
-    switch (flag) {}
+    while (flag) {}
 }
 
 public static int probeIo(int route) {
