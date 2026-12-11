@@ -474,7 +474,7 @@
    "matlab": 0.223983,
    "mlir": 0.2,
    "objective-c": 0.223983,
-   "perl": 0.223983,
+   "perl": 0.2,
    "php": 0.223983,
    "pli": 0.223983,
    "postgresql": 0.223983,
@@ -1962,7 +1962,7 @@
    "matlab": 0.223983,
    "mlir": 0.2,
    "objective-c": 0.223983,
-   "perl": 0.223983,
+   "perl": 0.2,
    "php": 0.223983,
    "pli": 0.223983,
    "postgresql": 0.223983,
@@ -2024,7 +2024,7 @@
    "matlab": 223.983,
    "mlir": 200.0,
    "objective-c": 223.983,
-   "perl": 223.983,
+   "perl": 200.0,
    "php": 223.983,
    "pli": 223.983,
    "postgresql": 223.983,
@@ -2086,7 +2086,7 @@
    "matlab": 0.0833335,
    "mlir": 0.0,
    "objective-c": 0.0833335,
-   "perl": 0.0833335,
+   "perl": 0.0,
    "php": 0.0833335,
    "pli": 0.0833335,
    "postgresql": 0.0833335,
@@ -2148,7 +2148,7 @@
    "matlab": 0.23958325,
    "mlir": 0.0,
    "objective-c": 0.23958325,
-   "perl": 0.23958325,
+   "perl": 0.0,
    "php": 0.23958325,
    "pli": 0.23958325,
    "postgresql": 0.23958325,
@@ -2210,7 +2210,7 @@
    "matlab": 0.5,
    "mlir": 0.0,
    "objective-c": 0.5,
-   "perl": 0.5,
+   "perl": 0.0,
    "php": 0.5,
    "pli": 0.5,
    "postgresql": 0.5,
@@ -2272,7 +2272,7 @@
    "matlab": 0.75,
    "mlir": 0,
    "objective-c": 0.75,
-   "perl": 0.75,
+   "perl": 0,
    "php": 0.75,
    "pli": 0.75,
    "postgresql": 0.75,
@@ -2334,7 +2334,7 @@
    "matlab": 0.015,
    "mlir": 0.0,
    "objective-c": 0.015,
-   "perl": 0.015,
+   "perl": 0.0,
    "php": 0.015,
    "pli": 0.015,
    "postgresql": 0.015,
@@ -4039,7 +4039,7 @@
    "assembly": 159,
    "batch": 16,
    "bms": 147,
-   "c": 135,
+   "c": 134,
    "clist": 145,
    "cobol": 205,
    "cpp": 149,
@@ -5031,7 +5031,7 @@
    "assembly": 0,
    "batch": 0,
    "bms": 0,
-   "c": 1,
+   "c": 0,
    "clist": 0,
    "cobol": 2,
    "cpp": 0,
@@ -6277,7 +6277,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "929158cf000791fc4f59b6838b691f782b12b926",
+ "engine_commit": "f23f35ab85a6333d513c86084ae28f1723f162b1",
  "context_metrics": [
   "total_loc",
   "coding_loc",
@@ -6505,6 +6505,7 @@
   "betweenness_score/hlo": "scoring",
   "betweenness_score/javascript": "inherency",
   "betweenness_score/mlir": "scoring",
+  "betweenness_score/perl": "unexplained",
   "betweenness_score/python": "inherency",
   "betweenness_score/rust": "scoring",
   "betweenness_score/swift": "scoring",
@@ -6525,6 +6526,7 @@
   "closeness_score/go": "scoring",
   "closeness_score/hlo": "scoring",
   "closeness_score/mlir": "scoring",
+  "closeness_score/perl": "unexplained",
   "closeness_score/rust": "scoring",
   "closeness_score/swift": "scoring",
   "cog_raw/acs": "echo",
@@ -6568,6 +6570,7 @@
   "dependency_density/go": "scoring",
   "dependency_density/hlo": "echo",
   "dependency_density/mlir": "echo",
+  "dependency_density/perl": "unexplained",
   "dependency_density/rust": "scoring",
   "dependency_density/swift": "scoring",
   "dependency_links/embedded_python": "echo",
@@ -6631,6 +6634,7 @@
   "popularity/go": "scoring",
   "popularity/hlo": "scoring",
   "popularity/mlir": "scoring",
+  "popularity/perl": "unexplained",
   "popularity/rust": "scoring",
   "popularity/swift": "scoring",
   "producer_ratio/ada": "unexplained",
@@ -6642,6 +6646,7 @@
   "producer_ratio/go": "scoring",
   "producer_ratio/hlo": "scoring",
   "producer_ratio/mlir": "scoring",
+  "producer_ratio/perl": "unexplained",
   "producer_ratio/rust": "scoring",
   "producer_ratio/swift": "scoring",
   "raw_arch_api/agc_assembly": "scoring",
@@ -6757,7 +6762,7 @@
    60
   ],
   "betweenness_score": [
-   5,
+   6,
    60
   ],
   "branch": [
@@ -6777,7 +6782,7 @@
    54
   ],
   "closeness_score": [
-   5,
+   6,
    60
   ],
   "cog_raw": [
@@ -6801,7 +6806,7 @@
    60
   ],
   "dependency_density": [
-   4,
+   5,
    60
   ],
   "dependency_links": [
@@ -6885,11 +6890,11 @@
    56
   ],
   "popularity": [
-   5,
+   6,
    60
   ],
   "producer_ratio": [
-   4,
+   5,
    60
   ],
   "raw_arch_api": [

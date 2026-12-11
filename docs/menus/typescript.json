@@ -290,11 +290,8 @@
   "listeners": {
     "core": false,
     "keywords": [
-      "on",
       "addEventListener",
-      "subscribe",
-      "watch",
-      "effect"
+      "subscribe"
     ],
     "pattern_defined": true
   },
