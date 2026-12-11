@@ -489,7 +489,7 @@
       "while",
       "return"
     ],
-    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (flag > 0)` is a keyword written before a parenthesis. No `while (` loop is planted, since it would move the planted branch count."
+    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (flag > 0)` is a keyword written before a parenthesis. Go has no `while`, so no `while (` look-alike exists for it."
   },
   "groovy": {
     "entry_file": "main.groovy",
@@ -626,7 +626,7 @@
       "while",
       "return"
     ],
-    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `switch (` in the branch probe are keywords written before a parenthesis. No `while (` loop is planted, since it would move the planted branch count."
+    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `while (` in the branch probe are keywords written before a parenthesis."
   },
   "javascript": {
     "entry_file": "main.js",
@@ -666,7 +666,7 @@
       "while",
       "return"
     ],
-    "note": "entry's a.probeGlobals(...) is one of the corpus's three real cross-file call edges keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `switch (` in the branch probe are keywords written before a parenthesis. No `while (` loop is planted, since it would move the planted branch count."
+    "note": "entry's a.probeGlobals(...) is one of the corpus's three real cross-file call edges keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `while (` in the branch probe are keywords written before a parenthesis."
   },
   "jcl": {
     "entry_file": "main.jcl",
@@ -1190,7 +1190,7 @@
       "while",
       "return"
     ],
-    "note": "open/pathlib/socket/unittest/pytest appear ONLY as bare name references (no parens) -- if any shows up in calls_out_to the extractor started capturing references. entry's a.probe_globals(...) is a real cross-file edge. keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `return (...)` is a keyword written before a parenthesis. No `while (` loop is planted, since it would move the planted branch count."
+    "note": "open/pathlib/socket/unittest/pytest appear ONLY as bare name references (no parens) -- if any shows up in calls_out_to the extractor started capturing references. entry's a.probe_globals(...) is a real cross-file edge. keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: the branch probe writes `if (` and `while (`, and `return (...)`, keywords before a parenthesis."
   },
   "rexx": {
     "entry_file": "main.rexx",
@@ -1531,7 +1531,7 @@
       "while",
       "return"
     ],
-    "note": "fetch/axios/fs appear only as bare references (no parens); their presence in calls_out_to means reference-capture regression keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `switch (` in the branch probe are keywords written before a parenthesis. No `while (` loop is planted, since it would move the planted branch count."
+    "note": "fetch/axios/fs appear only as bare references (no parens); their presence in calls_out_to means reference-capture regression keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `while (` in the branch probe are keywords written before a parenthesis."
   },
   "yacc": {
     "entry_file": "main.y",
