@@ -12,6 +12,9 @@ int entry(int argv) {
     probe_branch(argv);
     probe_io(argv);
     probe_risk(argv);
+    // ghost_note_call(argv)
+    relay(courier, "ghost_string_call(argv)");
+    argv.pick().seal();
     return 0;
 }
 
@@ -21,7 +24,7 @@ int probe_branch(int flag) {
     } else {
         return 2;
     }
-    switch (flag) {}
+    while (flag) {}
 }
 
 int probe_io(int path) {
