@@ -1945,7 +1945,7 @@
 <circle cx="765.2" cy="2792.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="619.5" cy="2792.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="554.5" cy="2792.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<circle cx="754.7" cy="2792.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
+<circle cx="752.9" cy="2792.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="768.7" cy="2792.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="547.5" cy="2792.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <text x="763.1" y="2796.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">41/60</text>
@@ -2183,60 +2183,59 @@
 <text x="526.7" y="3257.0" font-size="8" fill="#9aa4ad" text-anchor="middle">markdown</text>
 <text x="562.1" y="3257.0" font-size="8" fill="#9aa4ad" text-anchor="middle">mlir</text>
 <text x="964.9" y="3257.0" font-size="8" fill="#9aa4ad" text-anchor="middle">haskell</text>
-<text x="16" y="3282.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">fam_events</text>
+<text x="16" y="3282.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">fam_memory</text>
+<text x="272" y="3282.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">exact</text>
 <text x="406" y="3282.0" font-size="10" fill="#8f8e86" text-anchor="end">not gated*</text>
 <rect x="422.0" y="3272.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="3272.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="3272.0" x2="574.7" y2="3284.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="3272.0" x2="829.3" y2="3284.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="3270.0" x2="702.0" y2="3286.0" stroke="#8f8e86"/>
+<circle cx="956.5" cy="3278.0" r="7.0" fill="#a3acb3" fill-opacity=".85"/>
+<text x="956.5" y="3280.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">12</text>
 <circle cx="702.0" cy="3278.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="3280.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">47</text>
-<circle cx="447.5" cy="3278.0" r="7.0" fill="#a3acb3" fill-opacity=".85"/>
-<text x="447.5" y="3280.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">8</text>
-<circle cx="829.3" cy="3278.0" r="5.3" fill="#a3acb3" fill-opacity=".85"/>
-<text x="836.6" y="3280.5" font-size="6.5" font-weight="700" fill="#a3acb3" font-family="ui-monospace, Menlo, monospace">2</text>
-<circle cx="982.0" cy="3278.0" r="5.3" fill="#a3acb3" fill-opacity=".85"/>
-<text x="989.3" y="3280.5" font-size="6.5" font-weight="700" fill="#a3acb3" font-family="ui-monospace, Menlo, monospace">2</text>
-<circle cx="956.5" cy="3278.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<text x="763.1" y="3282.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">47/60</text>
-<text x="447.5" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">acs</text>
-<text x="473.1" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">batch</text>
-<text x="498.7" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">bms</text>
-<text x="519.4" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">css</text>
-<text x="540.1" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">hlo</text>
-<text x="573.0" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">markdown</text>
-<text x="608.4" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">mlir</text>
-<text x="641.4" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">zscript</text>
-<text x="872.0" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">html</text>
-<text x="912.3" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">dockerfile</text>
-<text x="962.4" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">livecode</text>
-<text x="16" y="3318.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">fam_memory</text>
-<text x="272" y="3318.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">exact</text>
+<text x="702.0" y="3280.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">48</text>
+<text x="763.1" y="3282.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">48/60</text>
+<text x="568.1" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">abap</text>
+<text x="613.3" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">agc_assembly</text>
+<text x="661.0" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">cobol</text>
+<text x="696.4" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">crystal</text>
+<text x="736.7" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">fortran</text>
+<text x="772.1" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">hlasm</text>
+<text x="805.0" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">kotlin</text>
+<text x="833.1" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">lua</text>
+<text x="873.4" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">objective-c</text>
+<text x="916.1" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">perl</text>
+<text x="944.2" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">scala</text>
+<text x="972.2" y="3293.0" font-size="8" fill="#9aa4ad" text-anchor="middle">yacc</text>
+<text x="16" y="3318.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">fam_events</text>
 <text x="406" y="3318.0" font-size="10" fill="#8f8e86" text-anchor="end">not gated*</text>
 <rect x="422.0" y="3308.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="3308.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="3308.0" x2="574.7" y2="3320.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="3308.0" x2="829.3" y2="3320.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="3306.0" x2="702.0" y2="3322.0" stroke="#8f8e86"/>
-<circle cx="956.5" cy="3314.0" r="7.0" fill="#a3acb3" fill-opacity=".85"/>
-<text x="956.5" y="3316.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">13</text>
 <circle cx="702.0" cy="3314.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
 <text x="702.0" y="3316.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">47</text>
+<circle cx="447.5" cy="3314.0" r="7.0" fill="#a3acb3" fill-opacity=".85"/>
+<text x="447.5" y="3316.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">8</text>
+<circle cx="829.3" cy="3314.0" r="5.3" fill="#a3acb3" fill-opacity=".85"/>
+<text x="836.6" y="3316.5" font-size="6.5" font-weight="700" fill="#a3acb3" font-family="ui-monospace, Menlo, monospace">2</text>
+<circle cx="982.0" cy="3314.0" r="5.3" fill="#a3acb3" fill-opacity=".85"/>
+<text x="989.3" y="3316.5" font-size="6.5" font-weight="700" fill="#a3acb3" font-family="ui-monospace, Menlo, monospace">2</text>
+<circle cx="956.5" cy="3314.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <text x="763.1" y="3318.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">47/60</text>
-<text x="537.6" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">abap</text>
-<text x="582.8" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">agc_assembly</text>
-<text x="630.5" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">cobol</text>
-<text x="665.9" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">crystal</text>
-<text x="706.2" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">fortran</text>
-<text x="741.6" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">hlasm</text>
-<text x="774.5" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">kotlin</text>
-<text x="802.6" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">lua</text>
-<text x="842.9" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">objective-c</text>
-<text x="885.6" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">perl</text>
-<text x="913.7" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">scala</text>
-<text x="944.2" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">swift</text>
-<text x="972.2" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">yacc</text>
+<text x="447.5" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">acs</text>
+<text x="473.1" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">batch</text>
+<text x="498.7" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">bms</text>
+<text x="519.4" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">css</text>
+<text x="540.1" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">hlo</text>
+<text x="573.0" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">markdown</text>
+<text x="608.4" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">mlir</text>
+<text x="641.4" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">zscript</text>
+<text x="872.0" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">html</text>
+<text x="912.3" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">dockerfile</text>
+<text x="962.4" y="3329.0" font-size="8" fill="#9aa4ad" text-anchor="middle">livecode</text>
 <text x="16" y="3354.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">fam_connectivity</text>
 <text x="406" y="3354.0" font-size="10" fill="#8f8e86" text-anchor="end">not gated*</text>
 <rect x="422.0" y="3344.0" width="560" height="12" fill="#171a22" rx="3"/>

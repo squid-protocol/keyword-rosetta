@@ -283,8 +283,7 @@
     "core": false,
     "keywords": [
       "on_event",
-      "add_listener",
-      "subscribe"
+      "add_listener"
     ],
     "pattern_defined": true
   },
