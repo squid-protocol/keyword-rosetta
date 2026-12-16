@@ -61,6 +61,7 @@
       "thrd_join",
       "mtx_lock",
       "pthread_create",
+      "pthread_join",
       "pthread_mutex_lock",
       "atomic_int",
       "_Atomic",
@@ -91,10 +92,7 @@
   },
   "dependency_injection": {
     "core": false,
-    "keywords": [
-      "plugin_register",
-      "vtable"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "doc": {
@@ -121,8 +119,6 @@
       "epoll_ctl",
       "kqueue",
       "kevent",
-      "select",
-      "poll",
       "libev",
       "libuv"
     ],

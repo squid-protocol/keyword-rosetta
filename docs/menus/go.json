@@ -110,9 +110,7 @@
     "core": false,
     "keywords": [
       "EventBus",
-      "Publish",
       "Subscribe",
-      "Emit",
       "OnEvent"
     ],
     "pattern_defined": true

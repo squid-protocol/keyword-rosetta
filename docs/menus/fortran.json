@@ -245,10 +245,8 @@
     "core": false,
     "keywords": [
       "ALLOCATE",
-      "DEALLOCATE",
       "MOVE_ALLOC",
-      "MALLOC",
-      "FREE"
+      "MALLOC"
     ],
     "pattern_defined": true
   },
