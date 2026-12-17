@@ -490,7 +490,10 @@
   },
   "test": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "jest",
+      "vitest"
+    ],
     "pattern_defined": true
   },
   "test_skip": {
