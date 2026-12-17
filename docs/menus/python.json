@@ -95,12 +95,7 @@
   "dependency_injection": {
     "core": false,
     "keywords": [
-      "Depends",
-      "Provide",
-      "Inject",
-      "Container",
-      "dependency_injector",
-      "fastapi.Depends"
+      "Inject"
     ],
     "pattern_defined": true
   },
@@ -127,7 +122,6 @@
       "post_save",
       "pre_save",
       "blinker",
-      "send",
       "emit",
       "asyncio.Event",
       "EventDispatcher"
@@ -283,8 +277,7 @@
     "core": false,
     "keywords": [
       "on_event",
-      "add_listener",
-      "subscribe"
+      "add_listener"
     ],
     "pattern_defined": true
   },

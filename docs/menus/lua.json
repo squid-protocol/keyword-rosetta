@@ -241,7 +241,6 @@
     "core": false,
     "keywords": [
       "ffi.C.malloc",
-      "ffi.C.free",
       "ffi.C.calloc",
       "ffi.C.realloc",
       "collectgarbage"

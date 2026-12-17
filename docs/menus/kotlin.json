@@ -247,8 +247,7 @@
       "memScoped",
       "alloc",
       "allocArray",
-      "nativeHeap.alloc",
-      "nativeHeap.free"
+      "nativeHeap.alloc"
     ],
     "pattern_defined": true
   },

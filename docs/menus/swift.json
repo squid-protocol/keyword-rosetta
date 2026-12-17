@@ -271,7 +271,6 @@
     "keywords": [
       "malloc",
       "calloc",
-      "free",
       "ManagedBuffer"
     ],
     "pattern_defined": true

@@ -243,9 +243,7 @@
   "listeners": {
     "core": false,
     "keywords": [
-      "on",
       "addEventListener",
-      "subscribe",
       "EventHandler"
     ],
     "pattern_defined": true

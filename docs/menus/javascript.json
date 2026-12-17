@@ -100,12 +100,8 @@
   "dependency_injection": {
     "core": false,
     "keywords": [
-      "Inject",
-      "Injectable",
-      "Container",
-      "resolve",
-      "register",
-      "inversify"
+      "inversify",
+      "tsyringe"
     ],
     "pattern_defined": true
   },

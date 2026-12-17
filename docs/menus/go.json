@@ -110,9 +110,7 @@
     "core": false,
     "keywords": [
       "EventBus",
-      "Publish",
       "Subscribe",
-      "Emit",
       "OnEvent"
     ],
     "pattern_defined": true
@@ -252,7 +250,9 @@
     "core": false,
     "keywords": [
       "panic",
-      "os.Exit"
+      "os.Exit",
+      "require.Fail",
+      "assert.FailNowf"
     ],
     "pattern_defined": true
   },

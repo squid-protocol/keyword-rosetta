@@ -47,7 +47,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [matlab](#matlab) | 0 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
 | [mlir](#mlir) | 13 | 1 | 29 | 3 | #3264 |
 | [objective-c](#objective-c) | 0 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
-| [perl](#perl) | 0 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
+| [perl](#perl) | 5 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
 | [php](#php) | 0 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
 | [pli](#pli) | 0 | 0 | 0 | 3 | #9659 |
 | [postgresql](#postgresql) | 4 | 1 | 1 | 7 | #2655 #2730 #2866 #9659 |
@@ -1366,6 +1366,11 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
+- 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
+- 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
+- 🔴 `popularity`: 0 vs median 0.75 (-100%)
+- 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
