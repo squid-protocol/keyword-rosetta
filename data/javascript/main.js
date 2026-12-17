@@ -27,7 +27,7 @@ export function probeBranch(flag) {
   } else {
     return 2;
   }
-  switch (flag) {}
+  while (flag) {}
 }
 
 export function probeIo(path) {

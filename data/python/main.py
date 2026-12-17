@@ -24,7 +24,7 @@ def entry(argv):
 def probe_branch(flag):
     if (flag):
         marker = 1
-    elif flag == 0:
+    while (flag):
         marker = 2
     else:
         marker = 3
