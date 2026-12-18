@@ -443,13 +443,7 @@
   },
   "test": {
     "core": true,
-    "keywords": [
-      "TEST",
-      "TEST_F",
-      "TEST_CASE",
-      "CU_ASSERT",
-      "RUN_TEST"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test_skip": {

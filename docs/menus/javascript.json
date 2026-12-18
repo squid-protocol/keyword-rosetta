@@ -443,6 +443,7 @@
       "jest",
       "mocha",
       "vitest",
+      "QUnit",
       "beforeEach",
       "afterEach",
       "beforeAll",

@@ -499,7 +499,12 @@
       "XCTestCase",
       "XCTAssert",
       "setUp",
-      "tearDown"
+      "tearDown",
+      "setUpWithError",
+      "tearDownWithError",
+      "waitForExpectations",
+      "addTeardownBlock",
+      "withKnownIssue"
     ],
     "pattern_defined": true
   },

@@ -413,6 +413,15 @@
   "test": {
     "core": true,
     "keywords": [
+      "fail",
+      "startSkipping",
+      "endSkipping",
+      "suite_addTest",
+      "run",
+      "load",
+      "skip",
+      "assert",
+      "refute",
       "assertTrue",
       "assertFalse",
       "bats",
@@ -427,7 +436,9 @@
       "test.skip",
       "bats_skip",
       "mock",
-      "stub"
+      "stub",
+      "startSkipping",
+      "skip"
     ],
     "pattern_defined": true
   },
