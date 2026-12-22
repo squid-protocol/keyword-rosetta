@@ -331,10 +331,10 @@
       "requireNotNull",
       "check",
       "checkNotNull",
-      "is",
       "onSuccess",
       "onFailure",
-      "runCatching"
+      "runCatching",
+      "is"
     ],
     "pattern_defined": true
   },

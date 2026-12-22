@@ -353,7 +353,6 @@
   "safety_bypasses": {
     "core": true,
     "keywords": [
-      "null",
       "return null",
       "@SuppressWarnings",
       "@SneakyThrows"
