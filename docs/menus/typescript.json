@@ -381,11 +381,10 @@
   "safety": {
     "core": true,
     "keywords": [
-      "try",
-      "catch",
-      "finally",
       "satisfies",
-      "Object.freeze"
+      "Object.freeze",
+      "Array.isArray",
+      "Object.hasOwn"
     ],
     "pattern_defined": true
   },

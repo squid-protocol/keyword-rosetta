@@ -4086,7 +4086,7 @@
    "sqlite": 74,
    "swift": 174,
    "tcl": 133,
-   "typescript": 183,
+   "typescript": 184,
    "yacc": 57,
    "yaml": 151,
    "zig": 167,
@@ -5078,7 +5078,7 @@
    "sqlite": 0,
    "swift": 0,
    "tcl": 0,
-   "typescript": 0,
+   "typescript": 1,
    "yacc": 2,
    "yaml": 0,
    "zig": 0,
@@ -6277,7 +6277,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "46f646d85ee6dcf3ebe305d369359abff25e0fe5",
+ "engine_commit": "61e27b5ecadf7c3eaf238a23253bdd4c66b487af",
  "context_metrics": [
   "total_loc",
   "coding_loc",
