@@ -359,9 +359,7 @@
     "core": false,
     "keywords": [
       "uintptr_t",
-      "intptr_t",
-      "ptrdiff_t",
-      "size_t"
+      "intptr_t"
     ],
     "pattern_defined": true
   },
