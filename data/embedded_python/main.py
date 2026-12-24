@@ -5,6 +5,7 @@ phantom_decoy_call();
 */
 # decoy: this suite never calls machine.reset and no while loop runs outside prose
 
+__author__: str = ""
 __author__ = "keyword-rosetta generator"
 
 import machine
@@ -21,18 +22,18 @@ def entry(argv):
 
 def probe_branch(flag):
     if flag:
-        marker = 1
+        flag.marker = 1
     elif flag == 0:
-        marker = 2
+        flag.marker = 2
     else:
-        marker = 3
-    return marker
+        flag.marker = 3
+    return flag.marker
 
 
 def probe_io(route):
-    reader = Pin
-    bus = I2C
-    port = UART
+    route.reader = Pin
+    route.bus = I2C
+    route.port = UART
     return route
 
 
