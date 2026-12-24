@@ -10,8 +10,8 @@ def probe_cleanup(conn):
 
 def probe_debt(level):
     # HACK: shortcut kept deliberately for the rosetta corpus
-    HACK_LEVEL = level
-    return HACK_LEVEL
+    level.HACK_LEVEL = level
+    return level.HACK_LEVEL
 
 
 def probe_todo(plan):
