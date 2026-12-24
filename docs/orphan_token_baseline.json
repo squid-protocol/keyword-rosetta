@@ -10,6 +10,7 @@
   "bms-maps-have-no-invocation-by-name/risk_documentation",
   "clist-stated-absences/encapsulation",
   "encapsulation-no-visibility-construct/encapsulation",
+  "encapsulation-ratio-tracks-unplanted-local-declarations/encapsulation_ratio",
   "encapsulation-scope-is-not-visibility/encapsulation",
   "fortran-common-globals-safety-dual-classification/globals",
   "function-body-length-morphology/func_internal_density",

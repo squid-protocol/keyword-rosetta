@@ -23,7 +23,7 @@ An out-of-band cell is not automatically a defect. Three mechanisms account for 
 | verdict | cells | meaning |
 |---|---|---|
 | undefined | 25 | a per-function descriptor for a language with no functions -- the quotient has no value, it is not a deviation |
-| ledgered | 173 | a validated deviation-ledger entry names this language and this metric |
+| ledgered | 167 | a validated deviation-ledger entry names this language and this metric |
 | derived | 53 | a composite whose deviation entered through an input that is itself out of band, so it is the same finding counted twice |
 | **unexplained** | **31** | **survived all three -- the real work remaining** |
 
@@ -44,14 +44,14 @@ Unexplained cells, by metric:
 
 A verdict says a cell is accounted for; it does not say what the cell *is*, and the consistency badges above paint a validated "this language cannot express that" the same red as an open engine defect. Folding each ledgered cell's dispositions into one cause (most severe first where an entry list mixes them) gives the split that the badge cannot: how much of the red is a finding somebody still owes. The **open-defect share** counts `unexplained`, `extraction` and `correlation` cells over every comparable cell of the gated metrics; scoring choices are ledgered design, inherency and echo are not findings at all. Cause categories, the roadmap they come from and what each one's right response is: gitgalaxy `docs/contract_roadmap.md`.
 
-**Open-defect share: 40 of 3285 comparable cells (1.2%)** across 59 gated metrics; 40 of the 282 out-of-band cells are open defects.
+**Open-defect share: 40 of 3279 comparable cells (1.2%)** across 59 gated metrics; 40 of the 276 out-of-band cells are open defects.
 
 | cause | cells | what it is |
 |---|---|---|
 | **unexplained** | 31 | survived every mechanism -- the gate fails on these |
 | **extraction** | 9 | a rule matches the wrong construct, or two rules claim one token (upstream-bug, upstream-question, engine-defect, keyword-overlap) |
 | **correlation** | 0 | a proximity pair in spatial_correlation.py used to edit the recorded count (the x3 cascading flux, the silencer dampener); since gitgalaxy#2815 (Phase 2) they are tallies applied only in the score layer's weighted view |
-| scoring | 100 | a deliberate engine choice in a formula or a path modifier (engine-semantic) |
+| scoring | 94 | a deliberate engine choice in a formula or a path modifier (engine-semantic) |
 | inherency | 89 | the best the language can do: intended-morphology, or a per-function descriptor where the language has no functions |
 | echo | 53 | derived -- an upstream deviation counted again downstream |
 
@@ -63,7 +63,7 @@ Metrics carrying the most open defect, by share of their comparable cells:
 - `producer_ratio` — 5 of 60 (8%)
 - `dependency_density` — 5 of 60 (8%)
 
-Ledger entries that currently explain **no** out-of-band cell (validated, still reproducing, but their signal x language cross-product lands entirely in band — keyword-rosetta#75's decay check): `api-contextual-baseline-fix`, `asm-single-letter-mnemonic-in-path`, `haskell-caf-bindings-count-as-functions`, `batch4-dual-keyword-overlaps`, `comment-lines-manifest-doc-classification`, `string-decoy-unplantable-no-literal-surface`, `units-public-main-outside-api-contract`, `secrets-lens-inert-formats`, `risk-safety-score-decoy-file-shortcircuit`. Narrow or retire them.
+Ledger entries that currently explain **no** out-of-band cell (validated, still reproducing, but their signal x language cross-product lands entirely in band — keyword-rosetta#75's decay check): `api-contextual-baseline-fix`, `asm-single-letter-mnemonic-in-path`, `haskell-caf-bindings-count-as-functions`, `batch4-dual-keyword-overlaps`, `comment-lines-manifest-doc-classification`, `encapsulation-ratio-tracks-unplanted-local-declarations`, `string-decoy-unplantable-no-literal-surface`, `units-public-main-outside-api-contract`, `secrets-lens-inert-formats`, `risk-safety-score-decoy-file-shortcircuit`. Narrow or retire them.
 
 ## The language-level risk constant is design; the report bands within it
 
@@ -142,7 +142,7 @@ n/a = no rule defined for this language (incomparable, excluded from bands and m
 | functions_found | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 14 | 13 | 13 | 17 | 13 | 13 | 13 | 13 | 13 | 13 | 14 | n/a | 0 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 14 | n/a | 13 | n/a | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | n/a | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
 | classes_found | 0 | n/a | 0 | n/a | 0 | 0 | n/a | 1 | 0 | n/a | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | n/a | 0 | 0 | 0 | 1 | — | 0 | 0 | n/a | n/a | n/a | 0 | n/a | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | n/a | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | dependency_links | 3 | 3 | 3 | 3 | 3 | 3 | n/a | 3 | 3 | n/a | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 7 | 3 | 3 | 3 | 3 | 3 | 3 | n/a | 3 | 3 | 3 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | n/a | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
-| keyword_hits | 178 | 120 | 144 | 154 | 133 | 159 | 16 | 147 | 136 | 145 | 205 | 152 | 136 | 153 | 69 | 139 | 136 | 82 | 168 | 157 | 141 | 151 | 155 | 118 | 145 | 35 | 87 | 147 | 185 | 101 | 167 | 132 | 150 | 77 | 87 | 31 | 151 | 51 | 159 | 160 | 142 | 154 | 187 | 131 | 170 | 127 | 155 | 168 | 160 | 98 | 144 | 160 | 74 | 174 | 133 | 184 | 57 | 151 | 167 | 120 |
+| keyword_hits | 178 | 120 | 144 | 154 | 133 | 159 | 16 | 147 | 136 | 145 | 205 | 152 | 136 | 153 | 69 | 139 | 136 | 82 | 168 | 157 | 141 | 152 | 155 | 118 | 145 | 35 | 87 | 147 | 185 | 101 | 167 | 132 | 150 | 77 | 87 | 31 | 151 | 51 | 159 | 160 | 142 | 154 | 187 | 131 | 170 | 127 | 155 | 168 | 160 | 98 | 144 | 160 | 74 | 174 | 133 | 184 | 57 | 151 | 167 | 120 |
 | comment_lines | 13 | 20 | 13 | 15 | 17 | 15 | 15 | 16 | 18 | 18 | 18 | 18 | 14 | 17 | 17 | 17 | 17 | 12 | 12 | 14 | 16 | 18 | 17 | 17 | 13 | 17 | 15 | 18 | 18 | 16 | 17 | 17 | 17 | 13 | 15 | 39 | 13 | 15 | 17 | 14 | 17 | 19 | 17 | 12 | 15 | 19 | 17 | 17 | 17 | 13 | 16 | 21 | 17 | 17 | 13 | 18 | 17 | 14 | 13 | 16 |
 | pagerank | 0.2240 | 0.2240 | 0.2000 | 0.2221 | 0.2240 | 0.2240 | 0.2000 | 0.2240 | 0.2240 | 0.2000 | 0.2240 | 0.2240 | 0.2029 | 0.2000 | 0.2240 | 0.2240 | 0.2000 | 0.2240 | 0.2240 | 0.2240 | 0.2000 | 0.2000 | 0.2240 | 0.2240 | 0.2240 | 0.2000 | 0.2240 | 0.2240 | 0.2029 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2000 | 0.2240 | 0.2000 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2029 | 0.2240 | 0.2240 | 0.2073 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2000 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2240 | 0.2240 |
 
@@ -222,7 +222,7 @@ Derived descriptions of the same program — topology, size, shape, complexity. 
 | func_complexity_gini | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0 | 0 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1 | 0.1875 | 0.1875 | 0.2 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0 | 0 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0 | 0.1875 | 0 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 | 0.1875 |
 | func_internal_density | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0 | 0 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.0125 | 0.01562 | 0.01562 | 0.0125 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0 | 0 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0 | 0.01562 | 0 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 | 0.01562 |
 | dependency_density | 0.015 | 0.015 | 0 | 0.025 | 0.015 | 0.015 | 0 | 0.015 | 0.015 | 0 | 0.015 | 0.015 | 0.015 | 0 | 0.015 | 0.015 | 0 | 0.015 | 0.015 | 0.015 | 0 | 0 | 0.015 | 0.015 | 0.015 | 0 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0 | 0.015 | 0 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.005 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 | 0.015 |
-| encapsulation_ratio | 0.8333 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 1 | 1 | 0.875 | 0.75 | 0.75 | 0.75 | 0.875 | 0.9167 | 0.75 | 0.75 | 0.8333 | 0.875 | 0.75 | 0.75 | 0.9285 | 0.75 | 0.8333 | 0.9285 | 0.75 | 1 | 1 | 0.8333 | 0.9285 | 0.9 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 1 | 0.9375 | 1 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.875 | 0.9167 | 0.9 | 0.75 | 0.75 | 0.75 | 0.75 | 0.9 | 0.75 | 0.9167 | 0.75 | 0.75 | 0.9285 | 0.875 |
+| encapsulation_ratio | 0.8333 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | — | — | 0.875 | 0.75 | 0.75 | 0.75 | 0.875 | 0.9167 | 0.75 | 0.75 | 0.8333 | 0.875 | 0.75 | 0.75 | 0.9285 | 0.75 | 0.8333 | 0.9285 | 0.75 | — | — | 0.8333 | 0.9285 | 0.9 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | — | 0.9375 | — | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.875 | 0.9167 | 0.9 | 0.75 | 0.75 | 0.75 | 0.75 | 0.9 | 0.75 | 0.9167 | 0.75 | 0.75 | 0.9285 | 0.875 |
 | popularity | 0.75 | 0.75 | 0 | 1.25 | 0.75 | 0.75 | 0 | 0.75 | 0.75 | 0 | 0.75 | 0.75 | 0.75 | 0 | 0.75 | 0.75 | 0 | 0.75 | 0.75 | 0.75 | 0 | 0 | 0.75 | 0.75 | 0.75 | 0 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0 | 0.75 | 0 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.25 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 | 0.75 |
 | cog_raw | 0.0205 | 0.0825 | 0.0205 | 0.0205 | 0.055 | 0.0205 | 0 | 0 | 0.0205 | 0.0345 | 0.0205 | 0.0205 | 0.06175 | 0.0205 | 0.015 | 0.0205 | 0.0205 | 0.021 | 0.1995 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0 | 0.015 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.055 | 0 | 0.0205 | 0 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.055 | 0.2545 | 0.0205 | 0.06175 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.0205 | 0.015 | 0.0205 | 0.0205 | 0.0205 | 0.055 | 0.0205 | 0.0205 | 0.0205 |
 | raw_arch_api | 3.25 | 3.25 | 3.25 | 1 | 3 | 3 | 0 | 3.5 | 3.25 | 0 | 2.5 | 3 | 0 | 3 | 1 | 3.25 | 0 | 1 | 3.25 | 3.25 | 0 | 3 | 3 | 1 | 3.25 | 0 | 1.25 | 3 | 3 | 0.25 | 3 | 3.25 | 3.25 | 3 | 3.25 | 0 | 3.25 | 0 | 3.25 | 3.25 | 3 | 3.25 | 0 | 3 | 3.25 | 0 | 3 | 3 | 3.25 | 3 | 3 | 3 | 0 | 3 | 3 | 3 | 1 | 1 | 3 | 3.25 |

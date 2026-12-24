@@ -6,7 +6,7 @@
 <text x="16" y="84" fill="#c3c2b7">or a scoring weight sitting inside a count — the work left. <tspan font-weight="600" fill="#9aa4ad">Grey</tspan> is a documented variation: the language cannot express the construct,</text>
 <text x="16" y="100" fill="#c3c2b7">a deliberate scoring choice, or an echo of another row. Each row's bar: in band (±25% of the median) · documented · open defect; the badge prints the accounted share — everything that is not an open defect.</text>
 <text x="16" y="134" font-size="22" font-weight="700" fill="#e8735f">1.2%</text>
-<text x="16" y="150" font-size="10.5" fill="#c3c2b7">open-defect share · 40 of 3285 cells</text>
+<text x="16" y="150" font-size="10.5" fill="#c3c2b7">open-defect share · 40 of 3279 cells</text>
 <text x="258" y="134" font-size="22" font-weight="700" fill="#f0efec">91%</text>
 <text x="258" y="150" font-size="10.5" fill="#c3c2b7">average share in band, 54 gated metrics</text>
 <text x="499" y="134" font-size="22" font-weight="700" fill="#f0efec">31</text>
@@ -818,7 +818,7 @@
 <line x1="16" y1="1650" x2="982" y2="1650" stroke="#3c3d46"/>
 <text x="16" y="1668" font-size="13" font-weight="700" fill="#f0efec" letter-spacing=".6">INTERNAL FUNCTION METRICS</text>
 <text x="241" y="1668" font-size="11.5" fill="#c3c2b7">per-function and census measures derived from the signals</text>
-<text x="982" y="1668" font-size="11.5" font-weight="700" fill="#f0efec" text-anchor="end">group: 85% in band · <tspan fill="#e8735f">4 open defects (1%)</tspan></text>
+<text x="982" y="1668" font-size="11.5" font-weight="700" fill="#f0efec" text-anchor="end">group: 86% in band · <tspan fill="#e8735f">4 open defects (1%)</tspan></text>
 <text x="447.5" y="1688" font-size="8.5" fill="#8f8e86" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">−100%</text>
 <text x="574.7" y="1688" font-size="8.5" fill="#8f8e86" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">−50%</text>
 <text x="638.4" y="1688" font-size="8.5" fill="#8f8e86" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">−25%</text>
@@ -830,27 +830,34 @@
 <line x1="638.4" y1="1692" x2="638.4" y2="2052" stroke="#3c3d46" stroke-dasharray="1,3"/>
 <line x1="765.6" y1="1692" x2="765.6" y2="2052" stroke="#3c3d46" stroke-dasharray="1,3"/>
 <line x1="829.3" y1="1692" x2="829.3" y2="2052" stroke="#3c3d46" stroke-dasharray="1,3"/>
-<text x="16" y="1716.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">def_encapsulation</text>
-<text x="272" y="1716.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">exact · 1 doc</text>
+<text x="16" y="1716.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">encapsulation_ratio</text>
 <rect x="288" y="1705.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="1705.0" width="116.0" height="14" fill="#2f855a" rx="2"/>
-<rect x="404.0" y="1705.0" width="2.0" height="14" fill="#a3acb3"/>
+<rect x="288" y="1705.0" width="118.0" height="14" fill="#2f855a" rx="2"/>
 <text x="293.0" y="1716.0" font-size="10.5" font-weight="700" fill="#ffffff">100%</text>
 <rect x="422.0" y="1706.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="1706.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="1706.0" x2="574.7" y2="1718.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="1706.0" x2="829.3" y2="1718.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1704.0" x2="702.0" y2="1720.0" stroke="#8f8e86"/>
+<circle cx="730.3" cy="1712.0" r="6.1" fill="#2f855a" fill-opacity=".85"/>
+<text x="730.3" y="1714.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">4</text>
 <circle cx="702.0" cy="1712.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1714.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">59</text>
-<circle cx="956.5" cy="1712.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<text x="763.1" y="1716.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">59/60</text>
-<text x="956.5" y="1727.0" font-size="8" fill="#9aa4ad" text-anchor="middle">haskell</text>
-<text x="16" y="1752.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">raw_state_unreferenced</text>
-<text x="272" y="1752.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">n/a 11 · 1 doc</text>
+<text x="702.0" y="1714.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">34</text>
+<circle cx="744.4" cy="1712.0" r="6.4" fill="#2f855a" fill-opacity=".85"/>
+<text x="744.4" y="1714.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">5</text>
+<circle cx="758.6" cy="1712.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
+<text x="758.6" y="1714.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
+<circle cx="762.6" cy="1712.0" r="6.1" fill="#2f855a" fill-opacity=".85"/>
+<text x="762.6" y="1714.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">4</text>
+<circle cx="752.9" cy="1712.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
+<text x="752.9" y="1714.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
+<circle cx="765.6" cy="1712.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
+<text x="763.1" y="1716.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">54/54</text>
+<text x="16" y="1752.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">def_encapsulation</text>
+<text x="272" y="1752.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">exact · 1 doc</text>
 <rect x="288" y="1741.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="1741.0" width="115.6" height="14" fill="#2f855a" rx="2"/>
-<rect x="403.6" y="1741.0" width="2.4" height="14" fill="#a3acb3"/>
+<rect x="288" y="1741.0" width="116.0" height="14" fill="#2f855a" rx="2"/>
+<rect x="404.0" y="1741.0" width="2.0" height="14" fill="#a3acb3"/>
 <text x="293.0" y="1752.0" font-size="10.5" font-weight="700" fill="#ffffff">100%</text>
 <rect x="422.0" y="1742.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="1742.0" width="127.3" height="12" fill="#1c3527"/>
@@ -858,46 +865,29 @@
 <line x1="829.3" y1="1742.0" x2="829.3" y2="1754.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1740.0" x2="702.0" y2="1756.0" stroke="#8f8e86"/>
 <circle cx="702.0" cy="1748.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1750.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">45</text>
-<circle cx="447.5" cy="1748.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<circle cx="676.5" cy="1748.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<circle cx="727.5" cy="1748.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
-<text x="734.8" y="1750.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
-<text x="763.1" y="1752.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">48/49</text>
-<text x="447.5" y="1763.0" font-size="8" fill="#9aa4ad" text-anchor="middle">batch</text>
-<text x="16" y="1788.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">encapsulation_ratio</text>
-<text x="272" y="1788.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">6 doc</text>
+<text x="702.0" y="1750.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">59</text>
+<circle cx="956.5" cy="1748.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
+<text x="763.1" y="1752.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">59/60</text>
+<text x="956.5" y="1763.0" font-size="8" fill="#9aa4ad" text-anchor="middle">haskell</text>
+<text x="16" y="1788.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">raw_state_unreferenced</text>
+<text x="272" y="1788.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">n/a 11 · 1 doc</text>
 <rect x="288" y="1777.0" width="118" height="14" fill="#22252e" rx="2"/>
-<rect x="288" y="1777.0" width="106.2" height="14" fill="#2f855a" rx="2"/>
-<rect x="394.2" y="1777.0" width="11.8" height="14" fill="#a3acb3"/>
+<rect x="288" y="1777.0" width="115.6" height="14" fill="#2f855a" rx="2"/>
+<rect x="403.6" y="1777.0" width="2.4" height="14" fill="#a3acb3"/>
 <text x="293.0" y="1788.0" font-size="10.5" font-weight="700" fill="#ffffff">100%</text>
 <rect x="422.0" y="1778.0" width="560" height="12" fill="#171a22" rx="3"/>
 <rect x="638.4" y="1778.0" width="127.3" height="12" fill="#1c3527"/>
 <line x1="574.7" y1="1778.0" x2="574.7" y2="1790.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="829.3" y1="1778.0" x2="829.3" y2="1790.0" stroke="#3c3d46" stroke-dasharray="2,2"/>
 <line x1="702.0" y1="1776.0" x2="702.0" y2="1792.0" stroke="#8f8e86"/>
-<circle cx="730.3" cy="1784.0" r="6.1" fill="#2f855a" fill-opacity=".85"/>
-<text x="730.3" y="1786.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">4</text>
 <circle cx="702.0" cy="1784.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="1786.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">34</text>
-<circle cx="786.8" cy="1784.0" r="6.7" fill="#a3acb3" fill-opacity=".85"/>
-<text x="786.8" y="1786.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">6</text>
-<circle cx="744.4" cy="1784.0" r="6.4" fill="#2f855a" fill-opacity=".85"/>
-<text x="744.4" y="1786.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">5</text>
-<circle cx="758.6" cy="1784.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
-<text x="758.6" y="1786.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
-<circle cx="762.6" cy="1784.0" r="6.1" fill="#2f855a" fill-opacity=".85"/>
-<text x="762.6" y="1786.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">4</text>
-<circle cx="752.9" cy="1784.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
-<text x="752.9" y="1786.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
-<circle cx="765.6" cy="1784.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<text x="763.1" y="1788.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">54/60</text>
-<text x="786.8" y="1799.0" font-size="8" fill="#9aa4ad" text-anchor="middle">batch</text>
-<text x="812.4" y="1799.0" font-size="8" fill="#9aa4ad" text-anchor="middle">bms</text>
-<text x="833.1" y="1799.0" font-size="8" fill="#9aa4ad" text-anchor="middle">hlo</text>
-<text x="856.3" y="1799.0" font-size="8" fill="#9aa4ad" text-anchor="middle">html</text>
-<text x="891.7" y="1799.0" font-size="8" fill="#9aa4ad" text-anchor="middle">markdown</text>
-<text x="927.1" y="1799.0" font-size="8" fill="#9aa4ad" text-anchor="middle">mlir</text>
+<text x="702.0" y="1786.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">45</text>
+<circle cx="447.5" cy="1784.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
+<circle cx="676.5" cy="1784.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
+<circle cx="727.5" cy="1784.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
+<text x="734.8" y="1786.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
+<text x="763.1" y="1788.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">48/49</text>
+<text x="447.5" y="1799.0" font-size="8" fill="#9aa4ad" text-anchor="middle">batch</text>
 <text x="16" y="1824.0" fill="#f0efec" font-size="12" font-family="ui-monospace, Menlo, monospace">avg_func_complexity</text>
 <text x="272" y="1824.0" fill="#8f8e86" font-size="9" text-anchor="end" font-family="ui-monospace, Menlo, monospace">7 doc</text>
 <rect x="288" y="1813.0" width="118" height="14" fill="#22252e" rx="2"/>
@@ -1762,7 +1752,8 @@
 <circle cx="702.0" cy="2720.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
 <text x="709.3" y="2722.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="807.3" cy="2720.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
-<circle cx="714.3" cy="2720.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
+<circle cx="714.3" cy="2720.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
+<text x="721.6" y="2722.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="716.0" cy="2720.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="568.6" cy="2720.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="691.5" cy="2720.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
@@ -1771,8 +1762,6 @@
 <text x="749.7" y="2722.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="723.1" cy="2720.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="695.0" cy="2720.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
-<circle cx="712.5" cy="2720.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
-<text x="712.5" y="2722.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="719.6" cy="2720.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
 <text x="726.9" y="2722.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="654.6" cy="2720.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
@@ -1787,6 +1776,8 @@
 <circle cx="710.8" cy="2720.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="582.6" cy="2720.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="501.9" cy="2720.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
+<circle cx="712.5" cy="2720.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
+<text x="719.8" y="2722.5" font-size="6.5" font-weight="700" fill="#2f855a" font-family="ui-monospace, Menlo, monospace">2</text>
 <circle cx="537.0" cy="2720.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="728.3" cy="2720.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
 <text x="728.3" y="2722.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
