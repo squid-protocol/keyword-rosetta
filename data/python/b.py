@@ -5,9 +5,9 @@ import c
 
 
 def probe_bypass(shape: Any) -> Any:
-    loose = shape
-    coerce = loose
-    return loose, coerce
+    shape.loose = shape
+    shape.coerce = shape.loose
+    return shape.loose, shape.coerce
 
 
 def probe_telemetry(msg):

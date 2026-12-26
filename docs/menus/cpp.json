@@ -359,9 +359,7 @@
     "core": false,
     "keywords": [
       "uintptr_t",
-      "intptr_t",
-      "ptrdiff_t",
-      "size_t"
+      "intptr_t"
     ],
     "pattern_defined": true
   },
@@ -515,11 +513,13 @@
     "core": true,
     "keywords": [
       "TEST",
-      "TEST_F",
+      "TYPED_TEST",
       "TEST_CASE",
-      "SECTION",
-      "REQUIRE",
       "CHECK",
+      "REQUIRE",
+      "ADD_FAILURE",
+      "ON_CALL",
+      "SECTION",
       "GTest"
     ],
     "pattern_defined": true

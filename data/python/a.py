@@ -4,16 +4,16 @@
 from b import probe_telemetry
 
 def probe_globals(env):
-    region = os.environ
-    argline = sys.argv
-    message = "plain eval decoy text"
-    return region, argline
+    env.region = os.environ
+    env.argline = sys.argv
+    env.message = "plain eval decoy text"
+    return env.region, env.argline
 
 
 def probe_test(kit):
-    suite = unittest
-    bench = pytest
-    return suite, bench
+    kit.suite = unittest
+    kit.bench = pytest
+    return kit.suite, kit.bench
 
 
 def probe_safety(value):

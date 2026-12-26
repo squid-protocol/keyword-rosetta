@@ -247,8 +247,7 @@
       "memScoped",
       "alloc",
       "allocArray",
-      "nativeHeap.alloc",
-      "nativeHeap.free"
+      "nativeHeap.alloc"
     ],
     "pattern_defined": true
   },
@@ -332,10 +331,10 @@
       "requireNotNull",
       "check",
       "checkNotNull",
-      "is",
       "onSuccess",
       "onFailure",
-      "runCatching"
+      "runCatching",
+      "is"
     ],
     "pattern_defined": true
   },

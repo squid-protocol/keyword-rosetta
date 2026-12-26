@@ -102,13 +102,8 @@
   "dependency_injection": {
     "core": false,
     "keywords": [
-      "Inject",
-      "Injectable",
-      "Container",
-      "resolve",
-      "register",
-      "tsyringe",
-      "inversify"
+      "inversify",
+      "tsyringe"
     ],
     "pattern_defined": true
   },
@@ -290,11 +285,8 @@
   "listeners": {
     "core": false,
     "keywords": [
-      "on",
       "addEventListener",
-      "subscribe",
-      "watch",
-      "effect"
+      "subscribe"
     ],
     "pattern_defined": true
   },
@@ -389,11 +381,10 @@
   "safety": {
     "core": true,
     "keywords": [
-      "try",
-      "catch",
-      "finally",
       "satisfies",
-      "Object.freeze"
+      "Object.freeze",
+      "Array.isArray",
+      "Object.hasOwn"
     ],
     "pattern_defined": true
   },
@@ -498,7 +489,10 @@
   },
   "test": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "jest",
+      "vitest"
+    ],
     "pattern_defined": true
   },
   "test_skip": {

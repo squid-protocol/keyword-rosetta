@@ -329,7 +329,8 @@
     "keywords": [
       "if let",
       "while let",
-      "let else",
+      "catch_unwind",
+      "set_hook",
       "unwrap_or",
       "unwrap_or_else",
       "unwrap_or_default",
@@ -439,7 +440,10 @@
   },
   "test": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "tokio_test",
+      "serde_test"
+    ],
     "pattern_defined": true
   },
   "test_skip": {

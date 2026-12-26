@@ -177,7 +177,10 @@
     "entry_required": [
       "probe_branch",
       "probe_io",
-      "probe_risk"
+      "probe_risk",
+      "relay",
+      "pick",
+      "seal"
     ],
     "periphery": {
       "probe_io": [
@@ -206,8 +209,16 @@
         "close"
       ]
     },
-    "forbidden_everywhere": [],
-    "note": "the phantom_decoy_call comment sits INSIDE entry's body (unlike most languages) -- the strongest decoy tripwire in the corpus"
+    "forbidden_everywhere": [
+      "courier",
+      "ghost_string_call",
+      "ghost_note_call",
+      "if",
+      "switch",
+      "while",
+      "return"
+    ],
+    "note": "the phantom_decoy_call comment sits INSIDE entry's body (unlike most languages) -- the strongest decoy tripwire in the corpus. keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain are required. if/switch/while/return are forbidden: probe_branch writes `if (` and `while (` before a parenthesis. C has no constructor case."
   },
   "cobol": {
     "entry_file": "main.cbl",
@@ -234,7 +245,11 @@
     "entry_required": [
       "probe_branch",
       "probe_io",
-      "probe_risk"
+      "probe_risk",
+      "relay",
+      "pick",
+      "seal",
+      "Gadget"
     ],
     "periphery": {
       "probe_risk": [
@@ -254,7 +269,16 @@
         "free"
       ]
     },
-    "forbidden_everywhere": []
+    "forbidden_everywhere": [
+      "courier",
+      "ghost_string_call",
+      "ghost_note_call",
+      "if",
+      "switch",
+      "while",
+      "return"
+    ],
+    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: probe_branch writes `if (` and `while (` before a parenthesis. The constructor takes two arguments because `Gadget(argv);` would declare a variable named argv, not construct."
   },
   "csharp": {
     "entry_file": "main.cs",
@@ -445,7 +469,11 @@
     "entry_required": [
       "ProbeBranch",
       "ProbeIo",
-      "ProbeRisk"
+      "ProbeRisk",
+      "relay",
+      "Pick",
+      "Seal",
+      "NewGadget"
     ],
     "periphery": {
       "ProbeIo": [
@@ -476,7 +504,16 @@
         "Stop"
       ]
     },
-    "forbidden_everywhere": []
+    "forbidden_everywhere": [
+      "courier",
+      "ghostStringCall",
+      "ghostNoteCall",
+      "if",
+      "switch",
+      "while",
+      "return"
+    ],
+    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (flag > 0)` is a keyword written before a parenthesis. Go has no `while`, so no `while (` look-alike exists for it."
   },
   "groovy": {
     "entry_file": "main.groovy",
@@ -554,6 +591,17 @@
       "macros": "system macros (OPEN/GET/PUT/ABEND/ESTAEX/SNAPX/FREEMAIN/...) sit in the operation column and are not extracted; only =V(NAME) external linkage constants are calls. ROSMAC is defined but never invoked."
     }
   },
+  "hlo": {
+    "expect_empty": true,
+    "forbidden_everywhere": [
+      "HACK_LEVEL"
+    ],
+    "known_gaps": {
+      "no_function_nodes": "hlo has a calls_out rule and no func_start, so no unit carries calls_out_to. Hand-read edges in the sample: main.hlo %dispatch -> probe_branch, probe_io, probe_risk (to_apply= / calls=). The custom_call_target strings (probe_globals, probe_bypass, probe_cleanup) name external symbols the rule does not read. When hlo gains func_start, replace expect_empty with entry_node dispatch and these callees.",
+      "unread_attributes": "the rule reads only calls= and to_apply=: condition=, body=, true_computation=, false_computation=, branch_computations=, called_computations=, select=, scatter=, and every name after the first in a {...} list, are not captured.",
+      "decoys": "`to_apply=%phantom_decoy_call` in the block comment of %dispatch and inside the op_name string of %probe_io is never a call."
+    }
+  },
   "html": {
     "expect_empty": true,
     "note": "pure markup; onclick/srcdoc attribute strings and prose sendBeacon/clearInterval mentions are inert lures",
@@ -570,7 +618,11 @@
     "entry_required": [
       "probeBranch",
       "probeIo",
-      "probeRisk"
+      "probeRisk",
+      "relay",
+      "pick",
+      "seal",
+      "Gadget"
     ],
     "periphery": {
       "probeRisk": [
@@ -589,8 +641,16 @@
       ]
     },
     "forbidden_everywhere": [
-      "SuppressWarnings"
-    ]
+      "SuppressWarnings",
+      "courier",
+      "ghostStringCall",
+      "ghostNoteCall",
+      "if",
+      "switch",
+      "while",
+      "return"
+    ],
+    "note": "keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `while (` in the branch probe are keywords written before a parenthesis."
   },
   "javascript": {
     "entry_file": "main.js",
@@ -599,7 +659,11 @@
       "probeBranch",
       "probeIo",
       "probeRisk",
-      "probeGlobals"
+      "probeGlobals",
+      "relay",
+      "pick",
+      "seal",
+      "Gadget"
     ],
     "periphery": {
       "probeRisk": [
@@ -617,8 +681,16 @@
         "dispose"
       ]
     },
-    "forbidden_everywhere": [],
-    "note": "entry's a.probeGlobals(...) is one of the corpus's three real cross-file call edges"
+    "forbidden_everywhere": [
+      "courier",
+      "ghostStringCall",
+      "ghostNoteCall",
+      "if",
+      "switch",
+      "while",
+      "return"
+    ],
+    "note": "entry's a.probeGlobals(...) is one of the corpus's three real cross-file call edges keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `while (` in the branch probe are keywords written before a parenthesis."
   },
   "jcl": {
     "entry_file": "main.jcl",
@@ -879,6 +951,16 @@
       "indexing": "array indexing x(3) is syntactically identical to a call; an inherent, documented precision limit of the paren paradigm in matlab"
     }
   },
+  "mlir": {
+    "expect_empty": true,
+    "forbidden_everywhere": [
+      "HACK_LEVEL"
+    ],
+    "known_gaps": {
+      "no_function_nodes": "mlir has a calls_out rule and no func_start, so no unit carries calls_out_to. Hand-read edges in the sample: main.mlir @dispatch -> probe_branch, probe_io, probe_risk, probe_globals; a.mlir @probe_globals -> probe_bypass; b.mlir @probe_bypass -> probe_cleanup. When mlir gains func_start, replace expect_empty with entry_node dispatch and these callees.",
+      "decoys": "the commented-out `func.call @phantom_decoy_call` in @dispatch and the same name inside a string attribute in @probe_io are never calls."
+    }
+  },
   "objective-c": {
     "entry_file": "main.mm",
     "entry_node": "entry",
@@ -1094,7 +1176,11 @@
       "probe_branch",
       "probe_io",
       "probe_risk",
-      "probe_globals"
+      "probe_globals",
+      "relay",
+      "pick",
+      "seal",
+      "Gadget"
     ],
     "periphery": {
       "probe_risk": [
@@ -1119,9 +1205,16 @@
       "pathlib",
       "socket",
       "unittest",
-      "pytest"
+      "pytest",
+      "courier",
+      "ghost_string_call",
+      "ghost_note_call",
+      "if",
+      "switch",
+      "while",
+      "return"
     ],
-    "note": "open/pathlib/socket/unittest/pytest appear ONLY as bare name references (no parens) -- if any shows up in calls_out_to the extractor started capturing references. entry's a.probe_globals(...) is a real cross-file edge."
+    "note": "open/pathlib/socket/unittest/pytest appear ONLY as bare name references (no parens) -- if any shows up in calls_out_to the extractor started capturing references. entry's a.probe_globals(...) is a real cross-file edge. keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: the branch probe writes `if (` and `while (`, and `return (...)`, keywords before a parenthesis."
   },
   "rexx": {
     "entry_file": "main.rexx",
@@ -1428,7 +1521,11 @@
     "entry_required": [
       "probeBranch",
       "probeIo",
-      "probeRisk"
+      "probeRisk",
+      "relay",
+      "pick",
+      "seal",
+      "Gadget"
     ],
     "periphery": {
       "probeRisk": [
@@ -1449,9 +1546,16 @@
     "forbidden_everywhere": [
       "fetch",
       "axios",
-      "fs"
+      "fs",
+      "courier",
+      "ghostStringCall",
+      "ghostNoteCall",
+      "if",
+      "switch",
+      "while",
+      "return"
     ],
-    "note": "fetch/axios/fs appear only as bare references (no parens); their presence in calls_out_to means reference-capture regression"
+    "note": "fetch/axios/fs appear only as bare references (no parens); their presence in calls_out_to means reference-capture regression keyword-rosetta#153 plants in entry: relay(courier, \"...\") passes courier by name (relay is a call, courier is not); the call text inside that string and in the ghost note comment must not count; both links of the chain and the constructor are required. if/switch/while/return are forbidden: `if (` and `while (` in the branch probe are keywords written before a parenthesis."
   },
   "yacc": {
     "entry_file": "main.y",
@@ -1565,6 +1669,24 @@
     ],
     "known_gaps": {
       "decoys": "'/* call old_probe 1 */' (c.clist) is a commented-out call decoy and the main.clist decoy prose names goto and exit; neither reaches calls_out. The members are not linked by import (clist has no import form), so no cross-file edge is planted."
+    }
+  },
+  "batch": {
+    "entry_file": "main.bat",
+    "entry_node": "dispatch",
+    "entry_required": [
+      "probe_branch",
+      "probe_io",
+      "probe_risk"
+    ],
+    "periphery": {},
+    "forbidden_everywhere": [
+      "HACK_LEVEL",
+      "goto"
+    ],
+    "known_gaps": {
+      "file_level_calls": "a.bat/b.bat/c.bat call their probes (`call :probe_x %1`) and the next file (`call b.bat %1`) at file level, outside any `:label` body, so no function node carries them; only main.bat's dispatch records calls_out_to",
+      "cross_file_calls": "`call a.bat` names a file, not a label: the rule captures `a.bat` as a callee name but there is no unit by that name, so the chain adds no edge (batch has no import rule)"
     }
   }
 }

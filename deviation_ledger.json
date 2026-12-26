@@ -827,6 +827,34 @@
       "still_reproduces": false
     },
     {
+      "id": "hlo-profile-calls-out-only",
+      "signal": "_dependency_capture|api|args|branch|class_start|cleanup|concurrency|dead_code|doc|encapsulation|fragile_debt|func_start|globals|high_risk_execution|immutability_locks|import|io|ownership|planned_debt|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "languages_seen": [
+        "hlo"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "languages/hlo.py (gitgalaxy#3264) declares exactly one rule, calls_out (`calls=` / `to_apply=`), and analysis_lens.py lists hlo among STRUCTURAL_ASSETS with no strictness row. Every token listed here is therefore a stated absence of the PROFILE, not a finding about HLO: some have no plain construct to count, others do exist in the language (computation definitions and their parameters, conditional / while branching, infeed / outfeed io, `//` debt comments) and are simply not modelled by the engine. This entry does not claim the second group is intended: it accounts the cells so the new folder can land, and the unmodelled families are listed as a sibling gap on gitgalaxy#10245. Without func_start there is no unit, so calls_out has nothing to attach to and calls_out_to is empty corpus-wide. verify_language.py hlo --report (2026-12-08) reads only indent_spaces and the planted sec_hardcoded_secrets 1. The `encapsulation` token is kept on purpose though the derived def_encapsulation cell reads in band: it is what accounts the encapsulation rule's n/a cell (na_check), and it is recorded in docs/orphan_token_baseline.json.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-08",
+      "still_reproduces": true
+    },
+    {
+      "id": "hlo-derived-metrics-from-unmodelled-rules",
+      "signal": "betweenness_score|closeness_score|encapsulation_ratio|popularity|producer_ratio|raw_arch_api|risk_tech_debt",
+      "languages_seen": [
+        "hlo"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "These seven hlo cells are downstream of the stated absences in hlo-profile-calls-out-only, not independent findings. betweenness_score, closeness_score, popularity and producer_ratio read 0 because hlo has no import rule and no _dependency_capture, so the authored main->a->b->c chain (`custom-call` targets; an HLO module has no import) adds no graph edge. raw_arch_api reads 0 because hlo has no api rule. encapsulation_ratio reads 1 (the default of a ratio over an empty set) because neither api nor encapsulation has a rule. risk_tech_debt reads 0 because hlo has neither debt rule, so the `// HACK:` / `// TODO:` plants are not read. Each follows from the profile (languages/hlo.py) and tools/bias_report.py + language_deviations.py hlo, 2026-12-08; the unmodelled-family sibling gap is carried on gitgalaxy#10245.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-08",
+      "still_reproduces": true
+    },
+    {
       "id": "yaml-cleanup-embedded-teardown-gap",
       "signal": "cleanup",
       "languages_seen": [
@@ -2209,13 +2237,14 @@
       "id": "immutability-locks-contract-2772",
       "signal": "immutability_locks",
       "languages_seen": [
+        "crystal",
         "haskell",
         "swift",
         "zig"
       ],
       "disposition": "intended-morphology",
       "status": "validated",
-      "verdict": "Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record. The immutability_locks rule half of gitgalaxy#2772, recorded as a workflow/classification fact (the input is unplanted and ungated, so this entry excuses no cell; its effect shows in risk_state_flux, whose formula half stays open for Phase 4). The old rules rewarded a notation: rust's immutable-by-default `let` was invisible while swift's `let` -- the same guarantee -- scored 11, and the corpus's risk_state_flux low tail (swift -62%, kotlin/scala/typescript -46%, on identical planted mutations) was entirely this. The stated contract (docs/immutability_locks_rule_contract.md): one hit is an ADDED marker or lock call -- a modifier/qualifier on an otherwise-mutable declaration, a restricted constant form distinct from the general-purpose binding, a runtime lock call, or an immutable reference pin; the ordinary binding keyword (swift let, kotlin/scala val, js/ts/zig const, dart final) is a binding choice, not a lock. 16 rules edited; haskell (whose rule counted monadic `return`), swift and zig are now None with this contract-level absence: their immutability is ambient (default or the binding form itself), there is no site to count, and _calc_state_flux treats the missing signal as 0 -- exactly how rust always read. Corpus idiomatic residue after the edits: js 17->0, ts 14->0, swift 11->n/a, kotlin 6->0, scala 3->0, zig 3->n/a, dart 2->0, abap 1->0; the surviving 1s (c/cpp const decoy line, fortran PARAMETER, html readonly, php readonly, ruby freeze) are genuine added locks. The mitigation subtrahend is now ~uniform, so the state-flux low tail collapses toward the median with no formula change.",
+      "verdict": "Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record. The immutability_locks rule half of gitgalaxy#2772, recorded as a workflow/classification fact (the input is unplanted and ungated, so this entry excuses no cell; its effect shows in risk_state_flux, whose formula half stays open for Phase 4). The old rules rewarded a notation: rust's immutable-by-default `let` was invisible while swift's `let` -- the same guarantee -- scored 11, and the corpus's risk_state_flux low tail (swift -62%, kotlin/scala/typescript -46%, on identical planted mutations) was entirely this. The stated contract (docs/immutability_locks_rule_contract.md): one hit is an ADDED marker or lock call -- a modifier/qualifier on an otherwise-mutable declaration, a restricted constant form distinct from the general-purpose binding, a runtime lock call, or an immutable reference pin; the ordinary binding keyword (swift let, kotlin/scala val, js/ts/zig const, dart final) is a binding choice, not a lock. 16 rules edited; haskell (whose rule counted monadic `return`), swift and zig are now None with this contract-level absence: their immutability is ambient (default or the binding form itself), there is no site to count, and _calc_state_flux treats the missing signal as 0 -- exactly how rust always read. Corpus idiomatic residue after the edits: js 17->0, ts 14->0, swift 11->n/a, kotlin 6->0, scala 3->0, zig 3->n/a, dart 2->0, abap 1->0; the surviving 1s (c/cpp const decoy line, fortran PARAMETER, html readonly, php readonly, ruby freeze) are genuine added locks. The mitigation subtrahend is now ~uniform, so the state-flux low tail collapses toward the median with no formula change. gitgalaxy#11125 adds crystal: its immutability_locks rule counted `.freeze` and the `record` macro. `record` declares an immutable-by-default struct (corollary C4: the default is not an added lock), and no other added marker remains in the language, so the rule is None and the cell is a stated absence.",
       "upstream_issue": "squid-protocol/gitgalaxy#2772",
       "investigated_by": "claude-fable-5 (gitgalaxy#2772 contract audit, rule half)",
       "validated_at": "2026-09-08",
@@ -2353,6 +2382,34 @@
       "still_reproduces": true
     },
     {
+      "id": "mlir-profile-calls-out-only",
+      "signal": "_dependency_capture|api|args|branch|class_start|cleanup|concurrency|dead_code|doc|encapsulation|fragile_debt|func_start|globals|high_risk_execution|immutability_locks|import|io|ownership|planned_debt|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "languages_seen": [
+        "mlir"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "languages/mlir.py (gitgalaxy#3264 Phase 3) declares exactly one rule, calls_out (`call @name`), and analysis_lens.py lists mlir among STRUCTURAL_ASSETS with no strictness row. Every token listed here is therefore a stated absence of the PROFILE, not a finding about MLIR: some have no plain construct to count, others do exist in the language (func.func definitions and their arguments, scf / cf branching, `//` debt comments) and are simply not modelled by the engine. This entry does not claim the second group is intended: it accounts the cells so the new folder can land, and the unmodelled families are listed as a sibling gap on gitgalaxy#10245. Without func_start there is no unit, so calls_out has nothing to attach to and calls_out_to is empty corpus-wide. verify_language.py mlir --report (2026-12-07) reads only indent_spaces and the planted sec_hardcoded_secrets 1. The `encapsulation` token is kept on purpose though the derived def_encapsulation cell reads in band: it is what accounts the encapsulation rule's n/a cell (na_check), and it is recorded in docs/orphan_token_baseline.json.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-07",
+      "still_reproduces": true
+    },
+    {
+      "id": "mlir-derived-metrics-from-unmodelled-rules",
+      "signal": "betweenness_score|closeness_score|encapsulation_ratio|popularity|producer_ratio|raw_arch_api|risk_tech_debt",
+      "languages_seen": [
+        "mlir"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "These seven mlir cells are downstream of the stated absences in mlir-profile-calls-out-only, not independent findings. betweenness_score, closeness_score, popularity and producer_ratio read 0 because mlir has no import rule and no _dependency_capture, so the authored main->a->b->c chain (a `func.func private` declaration plus `func.call`) adds no graph edge. raw_arch_api reads 0 because mlir has no api rule. encapsulation_ratio reads 1 (the default of a ratio over an empty set) because neither api nor encapsulation has a rule. risk_tech_debt reads 0 because mlir has neither debt rule, so the `// HACK:` / `// TODO:` plants are not read. Each follows from the profile (languages/mlir.py) and tools/bias_report.py + language_deviations.py mlir, 2026-12-07; the unmodelled-family sibling gap is carried on gitgalaxy#10245.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-07",
+      "still_reproduces": true
+    },
+    {
       "id": "bms-maps-have-no-invocation-by-name",
       "signal": "raw_state_unreferenced|risk_documentation",
       "languages_seen": [
@@ -2456,6 +2513,20 @@
       "still_reproduces": true
     },
     {
+      "id": "livecode-sync-locks-stated-absence-12095",
+      "signal": "sync_locks",
+      "languages_seen": [
+        "livecode"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "verdict": "livecode.py sets sync_locks to None by real morphology, not engine gap (gitgalaxy#12095). The old rule matched `lock screen`, `lock messages` and `lock errordialogs`. Those suspend screen redraws, system messages and error dialogs; none of them guards shared data between threads. LiveCode scripts run on one message-driven thread and the language has no mutex, semaphore or atomic form, so there is no construct to count. The signal is unplanted, so no manifest number changes.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12095",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-26",
+      "still_reproduces": true
+    },
+    {
       "id": "acs-sandboxed-vm-stated-absences",
       "signal": "class_start|doc|encapsulation|high_risk_execution|immutability_locks|safety_bypasses|sync_locks|telemetry|test",
       "languages_seen": [
@@ -2505,11 +2576,12 @@
       ],
       "disposition": "upstream-bug",
       "status": "validated",
-      "verdict": "F# applies a function by juxtaposition (`probeBranch argv`); the shared C-style calls_out rule needs `name(` or `name (`. In `probeRisk (probeIo (probeBranch argv))` the engine records probeRisk and probeIo but not the innermost probeBranch, so entry's calls_out_to is [probeRisk, probeIo] and probeBranch reads unreferenced_by_name 1 in main.fs. Baked as the current behaviour; the plant is left idiomatic rather than rewritten as `probeBranch(argv)`.",
+      "verdict": "F# applies a function by juxtaposition (`probeBranch argv`); the shared C-style calls_out rule needs `name(` or `name (`. In `probeRisk (probeIo (probeBranch argv))` the engine records probeRisk and probeIo but not the innermost probeBranch, so entry's calls_out_to is [probeRisk, probeIo] and probeBranch reads unreferenced_by_name 1 in main.fs. Baked as the current behaviour; the plant is left idiomatic rather than rewritten as `probeBranch(argv)`. RETIRED 2026-12-09: gitgalaxy#10578 reads juxtaposed application; entry records probeBranch. The same change adds exit, testCase, incr, decr, get and ILogger to other probes. ILogger (b.fs `ILogger LogInformation`, a keyword plant that is not a real function application) is doubtful and recorded as observed.",
       "upstream_issue": "squid-protocol/gitgalaxy#5780 (sibling gap; the orchestrator files the issue)",
       "investigated_by": "claude-sonnet-5-5",
       "validated_at": "2026-10-25",
-      "still_reproduces": true
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#10578"
     },
     {
       "id": "fsharp-open-module-not-resolved-to-file",
@@ -2711,6 +2783,34 @@
       "investigated_by": "claude-sonnet-5.5 (keyword-rosetta go doc re-plant)",
       "validated_at": "2026-12-01",
       "still_reproduces": false
+    },
+    {
+      "id": "batch-profile-calls-and-labels-only",
+      "signal": "_dependency_capture|api|args|branch|class_start|cleanup|concurrency|dead_code|doc|encapsulation|fragile_debt|globals|high_risk_execution|immutability_locks|import|io|ownership|planned_debt|reflection_metaprogramming|safety|safety_bypasses|short_circuit|state_mutation|sync_locks|telemetry|test",
+      "languages_seen": [
+        "batch"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "languages/batch.py (gitgalaxy#3264 Phase 3, #3338) declares two code-stream rules, calls_out (line-start `call [:]name`) and func_start (a `:label` that is the target of a `call :label` in the same file); its comment records that the profile's rules dict was otherwise empty and the file-selection lock rests on `internal_discriminator`. Every token listed here is therefore a stated absence of the PROFILE, not a finding about CMD: some have no construct to count (class_start, concurrency, encapsulation, immutability_locks, reflection_metaprogramming, sync_locks, import / _dependency_capture -- `call x.bat` is an invocation by file name, not a binding, and the shell's chain is authored as `call` statements for parity only), others do exist in CMD (`if` / `for` branching, `echo` and `type` output, `start` / `powershell` execution, `set` assignment, `rem HACK:` comments) and are simply not modelled by the engine yet. This entry does not claim the second group is intended: it accounts the cells so the new folder can land, and the unmodelled families are listed as a sibling gap on gitgalaxy#10245. The shell's live surface (func_start 4/3/3/3, calls_out_to on dispatch, the phantom comment and echo decoys inert, sec_hardcoded_secrets 1) lands exactly as planted (verify_language.py batch PASS, 2026-12-07). The `encapsulation` token is kept on purpose though batch's derived def_encapsulation cell reads in band: it is what accounts the encapsulation rule's n/a cell (na_check), and it is recorded in docs/orphan_token_baseline.json.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-07",
+      "still_reproduces": true
+    },
+    {
+      "id": "batch-derived-metrics-from-unmodelled-rules",
+      "signal": "avg_func_args|avg_func_complexity|betweenness_score|closeness_score|encapsulation_ratio|func_complexity_gini|max_func_complexity|popularity|producer_ratio|raw_arch_api|raw_state_unreferenced",
+      "languages_seen": [
+        "batch"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "These eleven batch cells are downstream of the stated absences in batch-profile-calls-and-labels-only, not independent findings. avg_func_args reads 0 because batch has no args rule (a `%1` reference is not counted); avg_func_complexity, func_complexity_gini and max_func_complexity read 0 because no branch rule exists, so every unit's complexity is the 0 floor (the shell's 13 labels are real units, func_start 4/3/3/3); raw_arch_api and raw_state_unreferenced read 0 because batch has no api rule and its invocation census does not convert the called labels (each probe is reached by a real `call :label`, so none is unreferenced); betweenness_score, closeness_score, popularity and producer_ratio read 0 because batch has no import rule and no _dependency_capture, so the authored `call x.bat` chain adds no graph edge (the same fact as import 0 / api_orphan_credit 0 in the manifest); encapsulation_ratio reads 1 (the default of a ratio over an empty set) because neither api nor encapsulation has a rule. Each follows from reading the profile (languages/batch.py) and the report (verify_language.py batch --report), 2026-12-07; none says CMD cannot express the construct, and the unmodelled-family sibling gap is carried on gitgalaxy#10245.",
+      "upstream_issue": "squid-protocol/gitgalaxy#3264",
+      "investigated_by": "claude-sonnet-5.5 (keyword-rosetta#150)",
+      "validated_at": "2026-12-07",
+      "still_reproduces": true
     },
     {
       "id": "csd-declarative-resource-morphology",

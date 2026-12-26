@@ -39,7 +39,9 @@
   },
   "calls_out": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "new"
+    ],
     "pattern_defined": true
   },
   "class_start": {
@@ -490,7 +492,11 @@
       "xdescribe",
       "mock",
       "stub",
-      "double"
+      "double",
+      "xcontext",
+      "xspecify",
+      "xscenario",
+      "xfeature"
     ],
     "pattern_defined": true
   },

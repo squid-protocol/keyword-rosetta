@@ -6,14 +6,14 @@ from b import probe_telemetry
 
 
 def probe_globals(env):
-    region = sys.path
-    home = os.environ
+    env.region = sys.path
+    env.home = os.environ
     return env
 
 
 def probe_test(kit):
-    suite = unittest
-    bench = pytest
+    kit.suite = unittest
+    kit.bench = pytest
     return kit
 
 

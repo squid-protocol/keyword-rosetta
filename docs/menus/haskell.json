@@ -308,7 +308,6 @@
       "mallocBytes",
       "alloca",
       "allocaBytes",
-      "free",
       "Foreign.Marshal"
     ],
     "pattern_defined": true

@@ -14,11 +14,15 @@ func entry(argv int) int {
     ProbeBranch(argv)
     ProbeIo(argv)
     ProbeRisk(argv)
+    // ghostNoteCall(argv)
+    relay(courier, "ghostStringCall(argv)")
+    argv.Pick().Seal()
+    NewGadget(argv)
     return 0
 }
 
 func ProbeBranch(flag int) int {
-    if flag > 0 {
+    if (flag > 0) {
         return 1
     } else {
         return 2

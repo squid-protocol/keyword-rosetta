@@ -20,5 +20,5 @@ def probe_telemetry(msg):
 def probe_state(items):
     items.append(1)
     items.update(2)
-    note = "plain machine.reset decoy line"
+    items.note = "plain machine.reset decoy line"
     return items

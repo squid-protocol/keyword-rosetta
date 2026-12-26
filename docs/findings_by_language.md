@@ -14,7 +14,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [agc_assembly](#agc_assembly) | 4 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
 | [apex](#apex) | 2 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
 | [assembly](#assembly) | 0 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
-| [bms](#bms) | 5 | 1 | 16 | 7 | #2503 #2505 #3077 |
+| [batch](#batch) | 14 | 0 | 25 | 3 | #3264 |
+| [bms](#bms) | 5 | 0 | 16 | 7 | #2503 #2505 #3077 |
 | [c](#c) | 0 | 1 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
 | [clist](#clist) | 9 | 2 | 7 | 2 | — |
 | [cobol](#cobol) | 0 | 1 | 0 | 22 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
@@ -32,7 +33,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [groovy](#groovy) | 0 | 1 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
 | [haskell](#haskell) | 3 | 1 | 0 | 16 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
 | [hlasm](#hlasm) | 2 | 0 | 1 | 5 | #2503 #9659 |
-| [html](#html) | 9 | 5 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
+| [hlo](#hlo) | 13 | 0 | 29 | 3 | #3264 |
+| [html](#html) | 9 | 4 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
 | [java](#java) | 0 | 0 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
 | [javascript](#javascript) | 0 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
 | [jcl](#jcl) | 2 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
@@ -41,10 +43,11 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [lua](#lua) | 0 | 0 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
 | [m4](#m4) | 1 | 1 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
 | [makefile](#makefile) | 4 | 0 | 2 | 20 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
-| [markdown](#markdown) | 8 | 1 | 29 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
+| [markdown](#markdown) | 8 | 0 | 29 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
 | [matlab](#matlab) | 0 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
+| [mlir](#mlir) | 13 | 0 | 29 | 3 | #3264 |
 | [objective-c](#objective-c) | 0 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
-| [perl](#perl) | 0 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
+| [perl](#perl) | 5 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
 | [php](#php) | 0 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
 | [pli](#pli) | 0 | 0 | 0 | 3 | #9659 |
 | [postgresql](#postgresql) | 4 | 1 | 1 | 7 | #2655 #2730 #2866 #9659 |
@@ -232,6 +235,41 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 </details>
 
+## batch
+
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `avg_func_args`: 0 vs median 1 (-100%)
+- 🔴 `avg_func_complexity`: 0 vs median 0.1875 (-100%)
+- 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
+- 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
+- 🔴 `cog_raw`: 0 vs median 0.0205 (-100%)
+- 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
+- 🔴 `func_complexity_gini`: 0 vs median 0.1875 (-100%)
+- 🔴 `func_internal_density`: 0 vs median 0.015625 (-100%)
+- 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
+- 🔴 `popularity`: 0 vs median 0.75 (-100%)
+- 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
+- 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🔴 `raw_state_unreferenced`: 0 vs median 2.5 (-100%)
+- 🔴 `risk_tech_debt`: 0 vs median 29.8779 (-100%)
+
+**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_dead_code`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
+
+| defect | type | issue | evidence in this folder | summary |
+|---|---|---|---|---|
+| `batch-derived-metrics-from-unmodelled-rules` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | — | These eleven batch cells are downstream of the stated absences in batch-profile-calls-and-labels-only, not independent findings |
+| `batch-profile-calls-and-labels-only` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | main.bat | languages/batch.py (gitgalaxy#3264 Phase 3, #3338) declares two code-stream rules, calls_out (line-start `call [:]name`) and func_start (a `:label` that is the target of… |
+| `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+
+<details><summary>Decoy outcomes (file-level evidence)</summary>
+
+- **main.bat** · `rem call :phantom_decoy_call (inside :dispatch)` (comment): Graph Single-Comment Cluster Decoy (Rule 5 exempt fallback: batch has no block comment, `rem` lines are the comment surface). Asserts the phantom call contributes 0 to dispatch's calls_out_to; placed inside a function body because a file-level call belongs to no function node and could not leak into one. Also the designated comment decoy: with `rem ` removed the line is `call :phantom_decoy_call`, which fires calls_out once (the language has only two code-stream rules, calls_out and func_start, and func_start needs a `:label` in line-start position, so the 2-keyword floor of decoy_check is structurally unreachable, same as bms).
+- **main.bat** · `echo call :phantom_decoy_call (probe_io)` (string): contributes 0: calls_out is anchored to line-start `call`, so a `call` inside an echo argument cannot match. Batch has no quoted-literal masker involvement and no high_risk_execution rule to receive a +1, so SPEC's string decoy is asked of the calls_out rule instead (the only rule a keyword in a literal could strike).
+- **main.bat** · `set HACK_LEVEL=%1 (probe_risk)` (code): contributes 0: batch has no fragile_debt rule (stated absence, ledger batch-profile-calls-and-labels-only); the identifier is the reverse decoy and asserts nothing the engine could count.
+
+</details>
+
 ## bms
 
 **Out-of-band metrics** (vs the cross-language median):
@@ -241,7 +279,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `func_complexity_gini`: 0 vs median 0.1875 (-100%)
 - 🔴 `func_internal_density`: 0 vs median 0.015625 (-100%)
 - 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
-- 🟡 `encapsulation_ratio`: 1 vs median 0.75 (+33%)
 
 **Not expressible as measured (n/a):** `branch`, `cleanup`, `doc`, `globals`, `high_risk_execution`, `io`, `raw_state_unreferenced`, `risk_cognitive_load`†, `risk_concurrency`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
 
@@ -848,6 +885,40 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 </details>
 
+## hlo
+
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `avg_func_args`: 0 vs median 1 (-100%)
+- 🔴 `avg_func_complexity`: 0 vs median 0.1875 (-100%)
+- 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
+- 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
+- 🔴 `cog_raw`: 0 vs median 0.0205 (-100%)
+- 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
+- 🔴 `func_complexity_gini`: 0 vs median 0.1875 (-100%)
+- 🔴 `func_internal_density`: 0 vs median 0.015625 (-100%)
+- 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
+- 🔴 `popularity`: 0 vs median 0.75 (-100%)
+- 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
+- 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🔴 `risk_tech_debt`: 0 vs median 20.4394 (-100%)
+
+**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_dead_code`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
+
+| defect | type | issue | evidence in this folder | summary |
+|---|---|---|---|---|
+| `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `hlo-derived-metrics-from-unmodelled-rules` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | — | These seven hlo cells are downstream of the stated absences in hlo-profile-calls-out-only, not independent findings |
+| `hlo-profile-calls-out-only` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | main.hlo | languages/hlo.py (gitgalaxy#3264) declares exactly one rule, calls_out (`calls=` / `to_apply=`), and analysis_lens.py lists hlo among STRUCTURAL_ASSETS with no strictnes… |
+
+<details><summary>Decoy outcomes (file-level evidence)</summary>
+
+- **main.hlo** · `/* ... to_apply=%phantom_decoy_call ... */ (inside ENTRY %dispatch)` (comment): Graph Block-Comment Decoy. The designated comment decoy is the `// decoy: to_apply=%phantom_decoy_call` header line: with the marker removed it, like this one, fires calls_out once, hlo's only rule, so decoy_check's 2-keyword floor is structurally unreachable (as for batch and bms). It cannot be shown to leak while hlo extracts no function node.
+- **main.hlo** · `metadata={op_name="to_apply=%phantom_decoy_call"} (probe_io)` (string): contributes 0 to every manifest key: hlo has no high_risk_execution rule to receive SPEC's string decoy, so the question is asked of calls_out, and with no function node nothing can record the callee. Not evidence that hlo masks string literals.
+- **main.hlo** · `%HACK_LEVEL (probe_risk)` (code): contributes 0: hlo has no fragile_debt rule (stated absence, ledger hlo-profile-calls-out-only).
+
+</details>
+
 ## html
 
 **Out-of-band metrics** (vs the cross-language median):
@@ -862,7 +933,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `raw_arch_api`: 1.25 vs median 3 (-58%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
 - 🟡 `cog_raw`: 0.015 vs median 0.0205 (-27%)
-- 🟡 `encapsulation_ratio`: 1 vs median 0.75 (+33%)
 - 🟡 `func_start`: 9 vs median 13 (-31%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `risk_api_exposure`: 16.4519 vs median 31.8725 (-48%)
@@ -1185,7 +1255,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_tech_debt`: 0 vs median 20.4394 (-100%)
-- 🟡 `encapsulation_ratio`: 1 vs median 0.75 (+33%)
 
 **Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`†, `risk_concurrency`, `risk_dead_code`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `risk_verification`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
 
@@ -1230,6 +1299,40 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 </details>
 
+## mlir
+
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `avg_func_args`: 0 vs median 1 (-100%)
+- 🔴 `avg_func_complexity`: 0 vs median 0.1875 (-100%)
+- 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
+- 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
+- 🔴 `cog_raw`: 0 vs median 0.0205 (-100%)
+- 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
+- 🔴 `func_complexity_gini`: 0 vs median 0.1875 (-100%)
+- 🔴 `func_internal_density`: 0 vs median 0.015625 (-100%)
+- 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
+- 🔴 `popularity`: 0 vs median 0.75 (-100%)
+- 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
+- 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🔴 `risk_tech_debt`: 0 vs median 20.4394 (-100%)
+
+**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_dead_code`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
+
+| defect | type | issue | evidence in this folder | summary |
+|---|---|---|---|---|
+| `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `mlir-derived-metrics-from-unmodelled-rules` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | — | These seven mlir cells are downstream of the stated absences in mlir-profile-calls-out-only, not independent findings |
+| `mlir-profile-calls-out-only` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | main.mlir | languages/mlir.py (gitgalaxy#3264 Phase 3) declares exactly one rule, calls_out (`call @name`), and analysis_lens.py lists mlir among STRUCTURAL_ASSETS with no strictnes… |
+
+<details><summary>Decoy outcomes (file-level evidence)</summary>
+
+- **main.mlir** · `// func.call @phantom_decoy_call(%arg0) (inside @dispatch)` (comment): Graph Single-Comment Cluster Decoy (Rule 5 exempt fallback: MLIR has no block comment). The designated comment decoy is the `// decoy: call @phantom_decoy_call` header line: with `//` removed it, like this one, fires calls_out once, mlir's only rule, so decoy_check's 2-keyword floor is structurally unreachable (as for batch and bms). It cannot be shown to leak while mlir extracts no function node.
+- **main.mlir** · `{text = "call @phantom_decoy_call"} (probe_io)` (string): contributes 0 to every manifest key: mlir has no high_risk_execution rule to receive SPEC's string decoy, so the question is asked of calls_out, and with no function node nothing can record the callee. Not evidence that mlir masks string literals.
+- **main.mlir** · `%HACK_LEVEL (probe_risk)` (code): contributes 0: mlir has no fragile_debt rule (stated absence, ledger mlir-profile-calls-out-only).
+
+</details>
+
 ## objective-c
 
 **In band on every metric.**
@@ -1257,6 +1360,11 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
+- 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
+- 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
+- 🔴 `popularity`: 0 vs median 0.75 (-100%)
+- 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |

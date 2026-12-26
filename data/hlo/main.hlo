@@ -1,0 +1,35 @@
+// keyword rosetta control shell: hlo / main
+// Author: keyword-rosetta generator
+// decoy: to_apply=%phantom_decoy_call stays in prose
+HloModule rosetta_main
+
+%probe_branch (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  ROOT %probe_branch_out = s32[] copy(%arg0)
+}
+
+%probe_io (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  %note = s32[] negate(%arg0), metadata={op_name="to_apply=%phantom_decoy_call"}
+  ROOT %probe_io_out = s32[] copy(%arg0)
+}
+
+%probe_risk (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  %HACK_LEVEL = s32[] add(%arg0, %arg0)
+  ROOT %probe_risk_out = s32[] copy(%arg0)
+}
+
+// Entry: dispatches the probes held in this file.
+ENTRY %dispatch (arg0: s32[]) -> s32[] {
+  %arg0 = s32[] parameter(0)
+  /*
+  Graph Decoy: this block comment contains a fake computation call.
+  %fake = s32[] call(%arg0), to_apply=%phantom_decoy_call
+  */
+  %r_branch = s32[] call(%arg0), to_apply=%probe_branch
+  %r_io = s32[] fusion(%arg0), kind=kLoop, calls=%probe_io
+  %r_risk = s32[] call(%arg0), to_apply=%probe_risk
+  %probe_globals_ref = s32[] custom-call(%arg0), custom_call_target="probe_globals"
+  ROOT %dispatch_out = s32[] copy(%arg0)
+}
