@@ -43,9 +43,11 @@ def apply_engine(worktree):
     os.environ["GITGALAXY_PATH"] = worktree
     os.environ["PYTHONPATH"] = worktree + os.pathsep + os.environ.get("PYTHONPATH", "")
     GITGALAXY_PATH = worktree
-    venv_bin = path / ".venv" / "bin" / "galaxyscope"
-    if venv_bin.exists():
-        os.environ.setdefault("GALAXYSCOPE_BIN", str(venv_bin))
+    for name in ("galaxyscope", "gitgalaxy"):  # gitgalaxy#12084: an engine after it installs only `gitgalaxy`
+        venv_bin = path / ".venv" / "bin" / name
+        if venv_bin.exists():
+            os.environ.setdefault("GALAXYSCOPE_BIN", str(venv_bin))
+            break
     return worktree
 
 
