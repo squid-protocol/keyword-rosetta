@@ -10,7 +10,8 @@ Usage:
     python tools/verify_language.py python --engine <gitgalaxy-worktree>   # measure against a branch
 
 Environment:
-    GALAXYSCOPE_BIN  path to the galaxyscope binary (default: "galaxyscope" on PATH)
+    GALAXYSCOPE_BIN  path to the engine's `gitgalaxy`, or to `galaxyscope` in an engine from
+                     before gitgalaxy#12084 (default: whichever is on PATH)
     GITGALAXY_PATH   gitgalaxy checkout, for the SHORT_KEY_MAP schema (see _registry.py)
 
 `--engine <worktree>` sets all three (GALAXYSCOPE_BIN, GITGALAXY_PATH, PYTHONPATH) the
@@ -31,6 +32,7 @@ What a manifest key asserts (gitgalaxy#2729):
 import json
 import os
 import pathlib
+import shutil
 import sqlite3
 import subprocess
 import sys
@@ -43,7 +45,16 @@ sys.argv[1:] = _registry.consume_engine_arg(sys.argv[1:])
 from _registry import GITGALAXY_PATH
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
-GALAXYSCOPE_BIN = os.environ.get("GALAXYSCOPE_BIN", "galaxyscope")
+
+
+def scan_command(binary):
+    """The argv that starts a scan. gitgalaxy#12084 made the scan `gitgalaxy scan`; an engine from before it
+    installs `galaxyscope`. Both are accepted, so this repo works on either side of that merge."""
+    return [binary, "scan"] if pathlib.Path(binary).stem == "gitgalaxy" else [binary]
+
+
+# An old engine installs a `gitgalaxy` too, one with no `scan`, so its `galaxyscope` is looked for first.
+GALAXYSCOPE_BIN = os.environ.get("GALAXYSCOPE_BIN") or shutil.which("galaxyscope") or "gitgalaxy"
 
 
 # Signals whose manifest key reads the recorder's RAW (pre-adjustment) column rather
@@ -92,7 +103,7 @@ def scan(language_dir, out_dir):
     """Run galaxyscope --db-only and return the produced sqlite path."""
     before = set(out_dir.glob("*"))
     result = subprocess.run(
-        [GALAXYSCOPE_BIN, str(language_dir), "--db-only"],
+        [*scan_command(GALAXYSCOPE_BIN), str(language_dir), "--db-only"],
         cwd=out_dir,
         capture_output=True,
         text=True,
