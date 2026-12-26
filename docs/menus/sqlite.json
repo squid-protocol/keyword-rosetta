@@ -82,16 +82,6 @@
     ],
     "pattern_defined": true
   },
-  "decorators": {
-    "core": false,
-    "keywords": [
-      "INDEXED BY",
-      "NOT INDEXED",
-      "MATERIALIZED",
-      "NOT MATERIALIZED"
-    ],
-    "pattern_defined": true
-  },
   "dependency_injection": {
     "core": false,
     "keywords": [
@@ -180,11 +170,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "generics": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "globals": {
     "core": true,
     "keywords": [
@@ -237,14 +222,6 @@
     "core": false,
     "keywords": [
       "INSTEAD OF"
-    ],
-    "pattern_defined": true
-  },
-  "macros": {
-    "core": false,
-    "keywords": [
-      "PRAGMA compile_options",
-      "sqlite_compileoption_used"
     ],
     "pattern_defined": true
   },

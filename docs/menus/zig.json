@@ -285,11 +285,6 @@
     ],
     "pattern_defined": true
   },
-  "regex_execution": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "safety": {
     "core": true,
     "keywords": [

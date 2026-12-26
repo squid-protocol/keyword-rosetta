@@ -89,21 +89,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "decorators": {
-    "core": false,
-    "keywords": [
-      "before_action",
-      "after_action",
-      "around_action",
-      "before_save",
-      "after_commit",
-      "validates",
-      "has_many",
-      "belongs_to",
-      "has_one"
-    ],
-    "pattern_defined": true
-  },
   "dependency_injection": {
     "core": false,
     "keywords": [
@@ -190,11 +175,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "generics": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "globals": {
     "core": true,
     "keywords": [
@@ -257,17 +237,6 @@
   "listeners": {
     "core": false,
     "keywords": [],
-    "pattern_defined": true
-  },
-  "macros": {
-    "core": false,
-    "keywords": [
-      "attr_accessor",
-      "attr_reader",
-      "attr_writer",
-      "scope",
-      "delegate"
-    ],
     "pattern_defined": true
   },
   "memory_alloc": {

@@ -275,11 +275,7 @@
   },
   "immutability_locks": {
     "core": false,
-    "keywords": [
-      "let",
-      "const",
-      "func"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "import": {

@@ -286,11 +286,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "generics": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "globals": {
     "core": true,
     "keywords": [

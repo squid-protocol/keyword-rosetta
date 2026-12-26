@@ -20,7 +20,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [clist](#clist) | 9 | 2 | 7 | 2 | — |
 | [cobol](#cobol) | 0 | 1 | 0 | 22 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
 | [cpp](#cpp) | 0 | 1 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
-| [crystal](#crystal) | 6 | 1 | 0 | 5 | #2817 #9659 |
+| [crystal](#crystal) | 6 | 1 | 0 | 6 | #2772 #2817 #9659 |
+| [csd](#csd) | 5 | 0 | 16 | 7 | #10245 #2503 #2505 #3077 #3251 |
 | [csharp](#csharp) | 5 | 0 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
 | [css](#css) | 4 | 3 | 5 | 21 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 #9659 |
 | [dart](#dart) | 0 | 0 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
@@ -39,7 +40,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [javascript](#javascript) | 0 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
 | [jcl](#jcl) | 2 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
 | [kotlin](#kotlin) | 0 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
-| [livecode](#livecode) | 0 | 0 | 0 | 13 | #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
+| [livecode](#livecode) | 0 | 0 | 0 | 14 | #12095 #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
 | [lua](#lua) | 0 | 0 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
 | [m4](#m4) | 1 | 1 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
 | [makefile](#makefile) | 4 | 0 | 2 | 20 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
@@ -451,6 +452,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `state-mutation-2817-plain-reassignment` | engine-semantic | [#2817](https://github.com/squid-protocol/gitgalaxy/issues/2817) | (notes) | gitgalaxy#2817 (deferred from #2765): state_mutation now counts a plain assignment statement -- `x = v`, `obj.attr = v`, `d[k] = v` -- in python, embedded_python and rub… |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
 | `package-manifest-adds-a-graph-node` | intended-morphology | — | (notes) | betweenness_score javascript and python 0.05 against a median of 0.0833335, with identical dependency_links (3) and popularity (0.75) -- so the DAG's edges are right and… |
 | `crystal-api-rule-top-level-def` | upstream-question | — | (notes) | crystal's api rule matches only a column-0 `fun` (a C-callable export) and the web frameworks' `get|post|put|patch|delete "/path"` route macros |
 
@@ -460,6 +462,35 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - **b.cr** · `note = "plain system decoy text" (probe_state)` (string): INERT as designed since gitgalaxy#9709 (2026-12-01): string literals are masked, so this literal now contributes 0 (expected 1 -> 0); the text below is the pre-mask history. danger-only decoy (#17): "system" COUNTS from inside the literal (+1), undampened -- probe_state carries no safety keyword. Also one plain-assignment state_mutation (note = ...). Ledger: string-literal-selective-shielding, state-flux-branch-weighting
 - **c.cr** · `hack_level = level` (code): inert (underscore + lowercase)
 - **main.cr** · `phantom_decoy_call` (comment): Graph block-comment decoy: a run of `#` lines (Crystal has no block comment) wrapping a fake call. The phantom call contributes 0 to the calls_out_to topology (entry calls only the three probes).
+
+</details>
+
+## csd
+
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `avg_func_complexity`: 0 vs median 0.1875 (-100%)
+- 🔴 `cog_raw`: 0 vs median 0.0205 (-100%)
+- 🔴 `func_complexity_gini`: 0 vs median 0.1875 (-100%)
+- 🔴 `func_internal_density`: 0 vs median 0.015625 (-100%)
+- 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
+
+**Not expressible as measured (n/a):** `branch`, `cleanup`, `doc`, `globals`, `high_risk_execution`, `io`, `raw_state_unreferenced`, `risk_cognitive_load`, `risk_concurrency`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
+
+| defect | type | issue | evidence in this folder | summary |
+|---|---|---|---|---|
+| `bms-maps-have-no-invocation-by-name` | engine-semantic | [#2505](https://github.com/squid-protocol/gitgalaxy/issues/2505) | — | bms records raw_state_unreferenced n/a via the census-skip mechanism, and that is UNANSWERABLE, not clean -- the same fact as jcl-steps-have-no-invocation-by-name |
+| `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `encapsulation-ratio-tracks-unplanted-local-declarations` | engine-semantic | — | — | signal_processor.py L515-L522: encapsulation_ratio = 1 - globals / (core_var_decl + globals), and 1.0 by definition when both are zero |
+| `bms-maps-have-zero-cyclomatic-complexity` | intended-morphology | [#3077](https://github.com/squid-protocol/gitgalaxy/issues/3077) | — | Surfaced the moment gitgalaxy#3077 routed bms through Mode A: once the 13 named DFHMDI maps extract as function-units (functions_found 0 -> 13), their per-function compl… |
+| `csd-declarative-resource-morphology` | intended-morphology | [#3251](https://github.com/squid-protocol/gitgalaxy/issues/3251) | (notes) | CSD (gitgalaxy#3251, languages/csd.py) is the CICS resource-definition language: a deck of DEFINE TRANSACTION / DEFINE PROGRAM / DEFINE FILE .. |
+| `planted-comment-tags-exceed-zero-median` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposur… |
+| `csd-args-rule-has-no-capture-group-header-split` | upstream-bug | [#10245](https://github.com/squid-protocol/gitgalaxy/issues/10245) | (notes) | RESOLVED by gitgalaxy#10327 (captures the declared value in the args rule so a record reads 1 arg; avg_func_args 1.0, in band) |
+
+<details><summary>Decoy outcomes (file-level evidence)</summary>
+
+- **main.csd** · `* decoy: DEFINE TRANSACTION(UNSET) PROGRAM(UNSET) STAYS IN PROSE` (comment): contributes 0 -- prism's column-1 * handling strips the comment line, so the manifest counts carry no trace of the prose. Prose fires args 1 + func_start 1 + api 1 + import 1 + system_config_mutation 1 when the marker is removed (decoy_check.py scores csd 5). The prose is DEFINE-shaped by necessity: every csd code-stream rule is statement-position anchored. It is written with the unmatched operand UNSET (and without a leading * DEFINE) so it cannot double as the dead_code plant while the marker is present -- dead_code needs the `*` then DEFINE directly.
+- **main.csd** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
 </details>
 
@@ -1117,6 +1148,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.lc | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.lc | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `livecode-sync-locks-stated-absence-12095` | intended-morphology | [#12095](https://github.com/squid-protocol/gitgalaxy/issues/12095) | — | livecode.py sets sync_locks to None by real morphology, not engine gap (gitgalaxy#12095) |
 | `batch4-dual-keyword-overlaps` | keyword-overlap | — | — | Collective entry for batch 4's finditer-confirmed dual-rule keywords, each detailed in its language's manifest notes: agc RESUME (cleanup+branch), livecode global (globa… |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |

@@ -73,11 +73,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "encapsulation": {
-    "core": true,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "events": {
     "core": false,
     "keywords": [
@@ -151,11 +146,6 @@
     ],
     "pattern_defined": true
   },
-  "immutability_locks": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "import": {
     "core": true,
     "keywords": [],
@@ -191,11 +181,6 @@
       "azurerm_lb_rule",
       "aws_lb_target_group"
     ],
-    "pattern_defined": true
-  },
-  "macros": {
-    "core": false,
-    "keywords": [],
     "pattern_defined": true
   },
   "memory_alloc": {

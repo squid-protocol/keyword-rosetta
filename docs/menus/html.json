@@ -33,11 +33,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "closures": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "comprehensions": {
     "core": false,
     "keywords": [],
@@ -128,11 +123,6 @@
   },
   "func_start": {
     "core": true,
-    "keywords": [],
-    "pattern_defined": true
-  },
-  "generics": {
-    "core": false,
     "keywords": [],
     "pattern_defined": true
   },

@@ -229,15 +229,6 @@
     ],
     "pattern_defined": true
   },
-  "pointers": {
-    "core": false,
-    "keywords": [
-      "memory",
-      "storage",
-      "calldata"
-    ],
-    "pattern_defined": true
-  },
   "reflection_metaprogramming": {
     "core": false,
     "keywords": [
@@ -248,11 +239,6 @@
       "call",
       "staticcall"
     ],
-    "pattern_defined": true
-  },
-  "regex_execution": {
-    "core": false,
-    "keywords": [],
     "pattern_defined": true
   },
   "safety": {

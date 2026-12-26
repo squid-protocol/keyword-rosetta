@@ -298,15 +298,6 @@
     ],
     "pattern_defined": true
   },
-  "regex_execution": {
-    "core": false,
-    "keywords": [
-      "INSPECT",
-      "TALLYING",
-      "REPLACING"
-    ],
-    "pattern_defined": true
-  },
   "safety": {
     "core": true,
     "keywords": [

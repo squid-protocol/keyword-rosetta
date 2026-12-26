@@ -1,5 +1,13 @@
 {
  "issues": {
+  "squid-protocol/gitgalaxy#10245": {
+   "state": "OPEN",
+   "title": "Rosetta stone data: close the open keyword-rosetta corpus gaps (csd, batch/mlir/hlo, calls_out control plants, ledger freshness)"
+  },
+  "squid-protocol/gitgalaxy#12095": {
+   "state": "OPEN",
+   "title": "Set 35 keyword-family rules to `None`: the language does not have the construct"
+  },
   "squid-protocol/gitgalaxy#2503": {
    "state": "CLOSED",
    "title": "Language Addition: HLASM / IBM Z Assembly (hlasm)"
@@ -323,6 +331,10 @@
   "squid-protocol/gitgalaxy#3077": {
    "state": "CLOSED",
    "title": "bms falls through to Mode_B_Braces: functions_found 0 on the rosetta shell (13 raw DFHMDI matches, none reach function_data)"
+  },
+  "squid-protocol/gitgalaxy#3251": {
+   "state": "MERGED",
+   "title": "feat(mainframe): capture the CICS transaction map (#3211-followup, PR1 of 2)"
   },
   "squid-protocol/gitgalaxy#3264": {
    "state": "CLOSED",

@@ -181,11 +181,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "immutability_locks": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "import": {
     "core": true,
     "keywords": [],
@@ -255,11 +250,6 @@
       "HARUS DIBUAT",
       "UNTUK DIBUAT"
     ],
-    "pattern_defined": true
-  },
-  "pointers": {
-    "core": false,
-    "keywords": [],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {

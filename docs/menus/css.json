@@ -21,11 +21,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "closures": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "dead_code": {
     "core": true,
     "keywords": [],

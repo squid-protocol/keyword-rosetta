@@ -244,11 +244,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "inline_asm": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "io": {
     "core": true,
     "keywords": [

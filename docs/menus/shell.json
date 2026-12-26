@@ -279,11 +279,6 @@
     ],
     "pattern_defined": true
   },
-  "pointers": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "reflection_metaprogramming": {
     "core": false,
     "keywords": [],

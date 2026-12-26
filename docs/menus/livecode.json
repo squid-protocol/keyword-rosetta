@@ -253,11 +253,6 @@
     ],
     "pattern_defined": true
   },
-  "pointers": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "reflection_metaprogramming": {
     "core": false,
     "keywords": [
@@ -385,15 +380,6 @@
       "while",
       "until",
       "times"
-    ],
-    "pattern_defined": true
-  },
-  "sync_locks": {
-    "core": false,
-    "keywords": [
-      "lock screen",
-      "lock messages",
-      "lock errordialogs"
     ],
     "pattern_defined": true
   },

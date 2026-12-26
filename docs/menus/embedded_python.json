@@ -197,8 +197,6 @@
     "core": false,
     "keywords": [
       "Final",
-      "frozenset",
-      "mappingproxy",
       "immutable"
     ],
     "pattern_defined": true

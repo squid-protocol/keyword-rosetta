@@ -221,8 +221,7 @@
     "core": false,
     "keywords": [
       "const",
-      "readonly",
-      "final"
+      "readonly"
     ],
     "pattern_defined": true
   },
@@ -262,11 +261,6 @@
       "@KafkaListener",
       "@RabbitListener"
     ],
-    "pattern_defined": true
-  },
-  "macros": {
-    "core": false,
-    "keywords": [],
     "pattern_defined": true
   },
   "memory_alloc": {

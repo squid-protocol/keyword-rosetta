@@ -238,9 +238,6 @@
     "keywords": [
       "const",
       "constexpr",
-      "consteval",
-      "constinit",
-      "final",
       "readonly",
       "Immutable"
     ],
