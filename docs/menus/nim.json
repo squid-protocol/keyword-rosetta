@@ -1,16 +1,7 @@
 {
   "api": {
     "core": true,
-    "keywords": [
-      "newHttpClient",
-      "newAsyncHttpClient",
-      "newAsyncHttpServer",
-      "AsyncHttpServer",
-      "HttpClient",
-      "AsyncHttpClient",
-      "Jester",
-      "Prologue"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "args": {
@@ -160,11 +151,6 @@
     "pattern_defined": true
   },
   "doc": {
-    "core": true,
-    "keywords": [],
-    "pattern_defined": true
-  },
-  "encapsulation": {
     "core": true,
     "keywords": [],
     "pattern_defined": true

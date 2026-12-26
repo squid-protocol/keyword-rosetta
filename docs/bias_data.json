@@ -3147,7 +3147,7 @@
    "typescript": 31.8725,
    "yacc": 35.837599999999995,
    "yaml": 15.936275,
-   "zig": 31.8725,
+   "zig": 31.431749999999997,
    "zscript": 32.15625
   },
   "risk_cognitive_load": {
@@ -6388,7 +6388,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "352fdede4cb0db1a3729a0db9f229c0d84f8e8fd",
+ "engine_commit": "cbc714f50015e6268d56a3534cfe86a9619ae3c4",
  "context_metrics": [
   "total_loc",
   "coding_loc",
@@ -6551,7 +6551,7 @@
   {
    "metric": "risk_api_exposure",
    "n": 40,
-   "rho": -0.413,
+   "rho": -0.42,
    "verdict": "weak",
    "held": [
     "raw_arch_api",

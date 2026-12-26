@@ -1315,7 +1315,7 @@
 <circle cx="733.7" cy="2342.0" r="5.8" fill="#2f855a" fill-opacity=".85"/>
 <text x="733.7" y="2344.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3</text>
 <circle cx="702.0" cy="2342.0" r="7.0" fill="#2f855a" fill-opacity=".85"/>
-<text x="702.0" y="2344.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">21</text>
+<text x="702.0" y="2344.5" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">20</text>
 <circle cx="706.1" cy="2342.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="695.0" cy="2342.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <circle cx="687.9" cy="2342.0" r="5.3" fill="#2f855a" fill-opacity=".85"/>
@@ -1329,6 +1329,7 @@
 <circle cx="578.8" cy="2342.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="454.5" cy="2342.0" r="4.2" fill="#a3acb3" fill-opacity=".6"/>
 <circle cx="714.9" cy="2342.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
+<circle cx="698.5" cy="2342.0" r="4.2" fill="#2f855a" fill-opacity=".6"/>
 <text x="763.1" y="2346.5" font-size="7.5" fill="#48bb78" text-anchor="end" font-family="ui-monospace, Menlo, monospace" paint-order="stroke" stroke="#0f1117" stroke-width="2.4" stroke-linejoin="round">47/56</text>
 <text x="447.5" y="2357.0" font-size="8" fill="#9aa4ad" text-anchor="middle">db2_sql</text>
 <text x="485.3" y="2357.0" font-size="8" fill="#9aa4ad" text-anchor="middle">fsharp</text>
