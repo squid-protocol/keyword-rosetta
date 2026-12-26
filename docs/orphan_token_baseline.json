@@ -20,6 +20,7 @@
   "hlo-profile-calls-out-only/encapsulation",
   "jcl-steps-have-no-invocation-by-name/risk_documentation",
   "kotlin-object-dual-globals-classstart/globals",
+  "livecode-sync-locks-stated-absence-12095/sync_locks",
   "markdown-prose-nonplanted-inputs/encapsulation",
   "mlir-profile-calls-out-only/encapsulation",
   "no-visibility-construct-encapsulation/encapsulation",

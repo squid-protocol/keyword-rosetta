@@ -2508,6 +2508,20 @@
       "still_reproduces": true
     },
     {
+      "id": "livecode-sync-locks-stated-absence-12095",
+      "signal": "sync_locks",
+      "languages_seen": [
+        "livecode"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "verdict": "livecode.py sets sync_locks to None by real morphology, not engine gap (gitgalaxy#12095). The old rule matched `lock screen`, `lock messages` and `lock errordialogs`. Those suspend screen redraws, system messages and error dialogs; none of them guards shared data between threads. LiveCode scripts run on one message-driven thread and the language has no mutex, semaphore or atomic form, so there is no construct to count. The signal is unplanted, so no manifest number changes.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12095",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-26",
+      "still_reproduces": true
+    },
+    {
       "id": "acs-sandboxed-vm-stated-absences",
       "signal": "class_start|doc|encapsulation|high_risk_execution|immutability_locks|safety_bypasses|sync_locks|telemetry|test",
       "languages_seen": [
