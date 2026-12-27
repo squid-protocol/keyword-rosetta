@@ -30,14 +30,14 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [embedded_python](#embedded_python) | 8 | 0 | 0 | 16 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 #9659 |
 | [fortran](#fortran) | 1 | 2 | 0 | 16 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 #9659 |
 | [fsharp](#fsharp) | 9 | 0 | 0 | 6 | #2729 #5780 #9659 |
-| [go](#go) | 7 | 2 | 0 | 16 | #12170 #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 #9879 |
+| [go](#go) | 7 | 5 | 0 | 16 | #12170 #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 #9879 |
 | [groovy](#groovy) | 1 | 1 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
 | [haskell](#haskell) | 3 | 1 | 0 | 16 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
 | [hlasm](#hlasm) | 3 | 0 | 1 | 5 | #2503 #9659 |
 | [hlo](#hlo) | 14 | 0 | 28 | 3 | #3264 |
 | [html](#html) | 10 | 4 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
-| [java](#java) | 1 | 0 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
-| [javascript](#javascript) | 1 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
+| [java](#java) | 1 | 1 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
+| [javascript](#javascript) | 2 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
 | [jcl](#jcl) | 3 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
 | [kotlin](#kotlin) | 1 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
 | [livecode](#livecode) | 1 | 0 | 0 | 14 | #12095 #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
@@ -53,7 +53,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [pli](#pli) | 1 | 0 | 0 | 3 | #9659 |
 | [postgresql](#postgresql) | 5 | 1 | 1 | 7 | #2655 #2730 #2866 #9659 |
 | [powershell](#powershell) | 3 | 0 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
-| [python](#python) | 6 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
+| [python](#python) | 7 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
 | [rexx](#rexx) | 2 | 1 | 2 | 4 | #2503 #2504 #2730 |
 | [ruby](#ruby) | 6 | 1 | 0 | 11 | #2535 #2546 #2547 #2727 #2731 #2817 #2822 #2878 |
 | [rust](#rust) | 5 | 1 | 0 | 12 | #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
@@ -64,7 +64,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [sqlite](#sqlite) | 10 | 2 | 3 | 19 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
 | [swift](#swift) | 6 | 0 | 0 | 15 | #12170 #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
 | [tcl](#tcl) | 1 | 0 | 0 | 11 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
-| [typescript](#typescript) | 1 | 0 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
+| [typescript](#typescript) | 1 | 1 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
 | [yacc](#yacc) | 6 | 0 | 2 | 11 | #2644 #2689 #2729 #2770 #9659 |
 | [yaml](#yaml) | 3 | 1 | 1 | 17 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
 | [zig](#zig) | 1 | 0 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
@@ -825,6 +825,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `risk_dead_code`: 24.3351 vs median 5.78688 (+321%)
+- 🟡 `normalized_blast_radius`: 166.667 vs median 223.983 (-26%)
+- 🟡 `pagerank`: 0.166667 vs median 0.223983 (-26%)
+- 🟡 `pagerank_score`: 0.166667 vs median 0.223983 (-26%)
 - 🟡 `risk_cognitive_load`: 0.9715 vs median 1.29535 (-25%)
 - 🟡 `telemetry`: 3 vs median 2 (+50%)
 
@@ -1037,6 +1040,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `risk_dead_code`: 24.3351 vs median 5.78688 (+321%)
+- 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1064,8 +1068,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `betweenness_score`: 0.0333335 vs median 0.0833335 (-60%)
 - 🔴 `risk_dead_code`: 24.6306 vs median 5.78688 (+326%)
-- 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
+- 🟡 `closeness_score`: 0.159722 vs median 0.239583 (-33%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1591,13 +1596,14 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `betweenness_score`: 0.0333335 vs median 0.0833335 (-60%)
 - 🔴 `cog_raw`: 0.2545 vs median 0.0205 (+1141%)
 - 🔴 `risk_cognitive_load`: 14.8919 vs median 1.29535 (+1050%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_safety_score`: 57.2367 vs median 29.1969 (+96%)
 - 🔴 `risk_state_flux`: 67.249 vs median 7.75065 (+768%)
 - 🔴 `state_mutation`: 21 vs median 2 (+950%)
-- 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
+- 🟡 `closeness_score`: 0.159722 vs median 0.239583 (-33%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1968,6 +1974,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `risk_dead_code`: 24.3351 vs median 5.78688 (+321%)
+- 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
