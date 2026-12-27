@@ -134,7 +134,9 @@
   },
   "encapsulation": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "static"
+    ],
     "pattern_defined": true
   },
   "events": {
@@ -296,9 +298,16 @@
       "malloc",
       "calloc",
       "realloc",
+      "reallocarray",
+      "posix_memalign",
+      "memalign",
       "aligned_alloc",
       "mmap",
-      "alloca"
+      "alloca",
+      "make_unique",
+      "make_shared",
+      "make_unique_for_overwrite",
+      "allocate_shared"
     ],
     "pattern_defined": true
   },
@@ -411,11 +420,13 @@
   "serialization_parsing": {
     "core": false,
     "keywords": [
+      "jansson",
       "nlohmann::json",
       "rapidjson",
       "boost::archive",
       "ParseFromString",
-      "SerializeToString"
+      "SerializeToString",
+      "pugi::xml_document"
     ],
     "pattern_defined": true
   },
@@ -477,7 +488,12 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "log_info",
+      "log_error",
+      "log_warn",
+      "log_debug"
+    ],
     "pattern_defined": true
   },
   "test": {

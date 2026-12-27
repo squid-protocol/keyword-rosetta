@@ -339,10 +339,6 @@
   "serialization_parsing": {
     "core": false,
     "keywords": [
-      "cJSON_Parse",
-      "json_loads",
-      "xmlReadMemory",
-      "xmlParseFile",
       "jansson"
     ],
     "pattern_defined": true
@@ -402,13 +398,10 @@
   "telemetry": {
     "core": true,
     "keywords": [
-      "syslog",
-      "openlog",
       "log_info",
       "log_error",
       "log_warn",
-      "log_debug",
-      "vsyslog"
+      "log_debug"
     ],
     "pattern_defined": true
   },

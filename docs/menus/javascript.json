@@ -369,10 +369,7 @@
   },
   "serialization_parsing": {
     "core": false,
-    "keywords": [
-      "JSON.parse",
-      "JSON.stringify"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "short_circuit": {

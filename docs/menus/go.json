@@ -237,9 +237,7 @@
   },
   "memory_alloc": {
     "core": false,
-    "keywords": [
-      "sync.Pool"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ownership": {
@@ -327,13 +325,7 @@
   },
   "serialization_parsing": {
     "core": false,
-    "keywords": [
-      "json.Unmarshal",
-      "json.Marshal",
-      "xml.Unmarshal",
-      "xml.Marshal",
-      "gob.NewEncoder"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "short_circuit": {

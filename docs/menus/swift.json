@@ -261,6 +261,9 @@
     "keywords": [
       "malloc",
       "calloc",
+      "realloc",
+      "posix_memalign",
+      "mmap",
       "ManagedBuffer"
     ],
     "pattern_defined": true
@@ -389,9 +392,16 @@
     "keywords": [
       "JSONDecoder",
       "JSONEncoder",
+      "JSONSerialization",
       "PropertyListSerialization",
+      "PropertyListDecoder",
+      "PropertyListEncoder",
       "NSKeyedUnarchiver",
-      "XMLParser"
+      "NSKeyedArchiver",
+      "XMLParser",
+      "XMLDocument",
+      "YAMLDecoder",
+      "YAMLEncoder"
     ],
     "pattern_defined": true
   },
@@ -468,11 +478,7 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "Logger",
-      "OSLog",
-      "os_log"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {

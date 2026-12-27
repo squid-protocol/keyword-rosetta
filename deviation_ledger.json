@@ -2841,6 +2841,35 @@
       "validated_at": "2026-12-05",
       "still_reproduces": false,
       "resolved_by": "squid-protocol/gitgalaxy#10327"
+    },
+    {
+      "id": "go-log-fatal-is-also-a-log-call",
+      "signal": "telemetry",
+      "languages_seen": [
+        "go"
+      ],
+      "disposition": "keyword-overlap",
+      "status": "validated",
+      "verdict": "The 12-27 keyword-depth rulings (gitgalaxy#12170; holdout case go-telemetry-holdout-02 'log.Fatalf fatal log call: counted') make log.Fatal/log.Panic (and the f/ln forms) a telemetry site: a fatal log writes a log record before it exits. The corpus plants log.Fatal(payload) in ProbeRisk as an abort/exit plant (panics_and_aborts, high_risk_execution), so the same call now also reads as one telemetry hit in main.go (0 -> 1). Fresh verifying scan against the engine at gitgalaxy#12284's head: only main.go telemetry moved; every other go cell holds. The overlap is the plant's own: a fatal log call is both. The plant was NOT changed, because dropping it would break the 12-probe program's cross-language equivalence for the exit probe.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-5 (gitgalaxy#12284 rosetta rebless)",
+      "validated_at": "2026-12-27",
+      "still_reproduces": true
+    },
+    {
+      "id": "swift-logger-constructor-is-not-a-log-call",
+      "signal": "telemetry",
+      "languages_seen": [
+        "swift"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "verdict": "The 12-27 keyword-depth telemetry rule (gitgalaxy#12194/#12170, engine #12293) counts a log CALL, never a declaration or a construction: os_log, os_signpost, `Logger(..).info`, and a logger-named receiver's info/error/warning/debug/... call. The corpus planted `Logger(msg)` in b.swift probeTelemetry as one of its two telemetry sites, but constructing a Logger writes nothing, so the engine now (correctly) stops counting it: b.swift telemetry 2 -> 1. RE-PLANTED, not re-blessed: the second site is now `logger.info(msg)`, a real emit on a logger-named receiver, so the manifest stays 2 and the 12-probe program keeps two logging calls in the telemetry probe (same move as go's 2026-12-02 slog.Warn re-plant).",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-5 (gitgalaxy#12284 rosetta rebless)",
+      "validated_at": "2026-12-27",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12293"
     }
   ]
 }

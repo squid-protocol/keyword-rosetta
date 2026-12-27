@@ -287,6 +287,11 @@
     "keywords": [],
     "pattern_defined": true
   },
+  "memory_alloc": {
+    "core": false,
+    "keywords": [],
+    "pattern_defined": true
+  },
   "memory_scraping": {
     "core": false,
     "keywords": [],
@@ -452,7 +457,10 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "start_as_current_span",
+      "start_span"
+    ],
     "pattern_defined": true
   },
   "test": {

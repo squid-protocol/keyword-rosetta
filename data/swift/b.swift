@@ -9,7 +9,7 @@ public func probeBypass(_ shape: Int) -> Int {
 }
 
 public func probeTelemetry(_ msg: Int) -> Int {
-    Logger(msg)
+    logger.info(msg)
     os_log(msg)
     return msg
 }
