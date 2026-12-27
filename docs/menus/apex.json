@@ -407,8 +407,6 @@
   "test_skip": {
     "core": false,
     "keywords": [
-      "StubProvider",
-      "Test.setMock",
       "@SuppressWarnings"
     ],
     "pattern_defined": true

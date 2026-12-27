@@ -456,13 +456,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "Mutex",
-      "Lock",
-      "synchronized",
-      "Semaphore",
-      "Completer"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {
@@ -487,8 +481,7 @@
       "@Ignore",
       "test.skip",
       "t.Skip",
-      "xit",
-      "mock"
+      "xit"
     ],
     "pattern_defined": true
   },

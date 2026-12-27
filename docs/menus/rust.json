@@ -60,18 +60,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "async",
-      "await",
-      "std::thread",
-      "spawn",
-      "tokio::spawn",
-      "async_trait",
-      "Future",
-      "Stream",
-      "Send",
-      "Sync"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -311,10 +300,7 @@
   },
   "reflection_metaprogramming": {
     "core": false,
-    "keywords": [
-      "std::mem::transmute",
-      "UnsafeCell"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "regex_execution": {
@@ -423,14 +409,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "Mutex",
-      "RwLock",
-      "lock",
-      "barrier",
-      "atomic",
-      "Semaphore"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {

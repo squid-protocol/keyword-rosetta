@@ -54,7 +54,16 @@
   },
   "cleanup": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "SCOPE_EXIT",
+      "BOOST_SCOPE_EXIT",
+      "ON_SCOPE_EXIT",
+      "SCOPE_GUARD",
+      "gsl::finally",
+      "makeGuard",
+      "make_scope_exit",
+      "qScopeGuard"
+    ],
     "pattern_defined": true
   },
   "closures": {
@@ -75,20 +84,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "std::thread",
-      "std::jthread",
-      "std::mutex",
-      "std::future",
-      "std::promise",
-      "std::async",
-      "std::latch",
-      "std::barrier",
-      "std::condition_variable",
-      "std::semaphore",
-      "co_await",
-      "std::coroutine_handle"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -285,12 +281,7 @@
   },
   "listeners": {
     "core": false,
-    "keywords": [
-      "addEventListener",
-      "subscribe",
-      "connect",
-      "handler"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "macros": {
@@ -362,15 +353,7 @@
   },
   "reflection_metaprogramming": {
     "core": false,
-    "keywords": [
-      "if constexpr",
-      "if consteval",
-      "std::enable_if",
-      "std::is_same",
-      "std::any_cast",
-      "std::bit_cast",
-      "decltype"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "regex_execution": {
@@ -489,16 +472,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "mutex",
-      "lock",
-      "synchronized",
-      "Semaphore",
-      "std::lock_guard",
-      "std::scoped_lock",
-      "std::unique_lock",
-      "mtx_lock"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {

@@ -66,13 +66,12 @@
     "keywords": [
       "async",
       "await",
-      "Promise",
       "requestAnimationFrame",
+      "requestIdleCallback",
       "setImmediate",
       "setTimeout",
       "setInterval",
       "queueMicrotask",
-      "Worker",
       "postMessage"
     ],
     "pattern_defined": true
@@ -213,6 +212,7 @@
       "dangerouslySetInnerHTML",
       "execSync",
       "new Function",
+      "importScripts",
       "debugger"
     ],
     "pattern_defined": true
@@ -422,14 +422,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "mutex",
-      "lock",
-      "synchronized",
-      "Semaphore",
-      "Atomics.lock",
-      "Atomics.wait"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {
@@ -459,8 +452,9 @@
       "describe.skip",
       "xit",
       "xdescribe",
-      "mock",
-      "stub"
+      "xtest",
+      "xcontext",
+      "xspecify"
     ],
     "pattern_defined": true
   },

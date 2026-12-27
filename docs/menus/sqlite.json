@@ -186,16 +186,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "immutability_locks": {
-    "core": false,
-    "keywords": [
-      "STRICT",
-      "WITHOUT ROWID",
-      "CONSTANT",
-      "READONLY"
-    ],
-    "pattern_defined": true
-  },
   "import": {
     "core": true,
     "keywords": [

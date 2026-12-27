@@ -1504,7 +1504,7 @@
    "shell": 0,
    "solidity": null,
    "sqlite": 0,
-   "swift": 1,
+   "swift": 0,
    "tcl": 0,
    "typescript": 0,
    "yacc": null,
@@ -1692,7 +1692,7 @@
    "scheme": 0,
    "shell": 0,
    "solidity": 0,
-   "sqlite": 0,
+   "sqlite": null,
    "swift": null,
    "tcl": 0,
    "typescript": 0,
@@ -1943,7 +1943,7 @@
    "scala": 0,
    "scheme": 0,
    "shell": 0,
-   "solidity": 1,
+   "solidity": null,
    "sqlite": 0,
    "swift": 0,
    "tcl": 0,
@@ -3266,9 +3266,9 @@
    "scala": 0.0,
    "scheme": 0.0,
    "shell": 0.0,
-   "solidity": 0.0,
+   "solidity": null,
    "sqlite": 0.0,
-   "swift": 7.056225,
+   "swift": 0.0,
    "tcl": 0.0,
    "typescript": 0.0,
    "yacc": null,
@@ -4148,9 +4148,9 @@
    "scala": 160,
    "scheme": 98,
    "shell": 144,
-   "solidity": 159,
+   "solidity": 158,
    "sqlite": 74,
-   "swift": 174,
+   "swift": 173,
    "tcl": 133,
    "typescript": 184,
    "yacc": 57,
@@ -4213,7 +4213,7 @@
    "shell": 12.23,
    "solidity": 10.415,
    "sqlite": 10.39,
-   "swift": 10.735,
+   "swift": 10.485,
    "tcl": 10.254999999999999,
    "typescript": 10.59,
    "yacc": 8.27,
@@ -4400,9 +4400,9 @@
    "scala": 0,
    "scheme": 0,
    "shell": 0,
-   "solidity": 1,
+   "solidity": 0,
    "sqlite": 0,
-   "swift": 1,
+   "swift": 0,
    "tcl": 0,
    "typescript": 0,
    "yacc": 0,
@@ -6196,6 +6196,7 @@
    "css": "ledgered",
    "m4": "ledgered",
    "rexx": "ledgered",
+   "solidity": "ledgered",
    "yacc": "ledgered",
    "zscript": "ledgered"
   },
@@ -6388,7 +6389,7 @@
   }
  },
  "engine_mode": "full-precision",
- "engine_commit": "cbc714f50015e6268d56a3534cfe86a9619ae3c4",
+ "engine_commit": "44162e602ad9165dda049f16b0e036573b838d1a",
  "context_metrics": [
   "total_loc",
   "coding_loc",
@@ -6663,7 +6664,6 @@
   "cog_raw/yacc": "echo",
   "concurrency/acs": "inherency",
   "concurrency/agc_assembly": "inherency",
-  "concurrency/swift": "inherency",
   "dead_code/bms": "inherency",
   "dead_code/csd": "inherency",
   "dead_code/hlasm": "inherency",
@@ -6810,7 +6810,6 @@
   "risk_cognitive_load/yacc": "echo",
   "risk_concurrency/acs": "echo",
   "risk_concurrency/agc_assembly": "echo",
-  "risk_concurrency/swift": "echo",
   "risk_dead_code/bms": "echo",
   "risk_dead_code/csd": "echo",
   "risk_dead_code/hlasm": "echo",
@@ -6858,7 +6857,6 @@
   "state_mutation/ruby": "scoring",
   "sync_locks/agc_assembly": "inherency",
   "sync_locks/jcl": "inherency",
-  "sync_locks/solidity": "inherency",
   "sync_locks/zig": "inherency"
  },
  "open_defect_share": {
@@ -6964,7 +6962,7 @@
   ],
   "immutability_locks": [
    0,
-   47
+   46
   ],
   "import": [
    0,
@@ -7032,7 +7030,7 @@
   ],
   "risk_concurrency": [
    0,
-   49
+   48
   ],
   "risk_dead_code": [
    0,
@@ -7088,7 +7086,7 @@
   ],
   "sync_locks": [
    0,
-   45
+   44
   ],
   "telemetry": [
    0,

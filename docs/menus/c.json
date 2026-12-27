@@ -52,17 +52,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "thrd_create",
-      "thrd_join",
-      "mtx_lock",
-      "pthread_create",
-      "pthread_join",
-      "pthread_mutex_lock",
-      "atomic_int",
-      "_Atomic",
-      "thread_local"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -224,9 +214,7 @@
   },
   "listeners": {
     "core": false,
-    "keywords": [
-      "on_event"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "macros": {
@@ -408,13 +396,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "mtx_lock",
-      "mtx_unlock",
-      "pthread_mutex_lock",
-      "atomic_flag_test_and_set",
-      "atomic_store"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {

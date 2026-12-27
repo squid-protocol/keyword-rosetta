@@ -89,11 +89,6 @@
     ],
     "pattern_defined": true
   },
-  "dependency_injection": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "doc": {
     "core": true,
     "keywords": [],
@@ -430,8 +425,6 @@
     "keywords": [
       "test.skip",
       "bats_skip",
-      "mock",
-      "stub",
       "startSkipping",
       "skip"
     ],

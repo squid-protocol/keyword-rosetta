@@ -53,17 +53,7 @@
     "core": false,
     "keywords": [
       "async",
-      "await",
-      "uasyncio",
-      "asyncio",
-      "Timer.init",
-      "_thread",
-      "start_new_thread",
-      "allocate_lock",
-      "gather",
-      "create_task",
-      "Event",
-      "Lock"
+      "await"
     ],
     "pattern_defined": true
   },
@@ -465,8 +455,7 @@
     "core": false,
     "keywords": [
       "pytest.mark.skip",
-      "unittest.skip",
-      "MagicMock"
+      "unittest.skip"
     ],
     "pattern_defined": true
   },

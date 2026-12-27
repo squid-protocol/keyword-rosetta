@@ -67,16 +67,7 @@
     "core": false,
     "keywords": [
       "async",
-      "await",
-      "Task",
-      "ValueTask",
-      "Thread",
-      "Parallel",
-      "SemaphoreSlim",
-      "Mutex",
-      "Channel",
-      "IAsyncEnumerable",
-      "Interlocked"
+      "await"
     ],
     "pattern_defined": true
   },
@@ -207,7 +198,8 @@
       "Thread.Abort",
       "Process.Start",
       "Environment.FailFast",
-      "Environment.Exit"
+      "Environment.Exit",
+      "Application.Exit"
     ],
     "pattern_defined": true
   },
@@ -326,12 +318,8 @@
   "reflection_metaprogramming": {
     "core": false,
     "keywords": [
-      "System.Reflection",
       "DllImport",
-      "LibraryImport",
-      "MethodInfo",
-      "Activator",
-      "ILGenerator"
+      "LibraryImport"
     ],
     "pattern_defined": true
   },
@@ -440,15 +428,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "mutex",
-      "lock",
-      "Monitor",
-      "Semaphore",
-      "Interlocked",
-      "SpinLock",
-      "ReaderWriterLockSlim"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {

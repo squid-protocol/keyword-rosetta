@@ -205,19 +205,13 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [
-      "System.exit",
-      "Thread.stop",
-      "Unsafe"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "immutability_locks": {
     "core": false,
     "keywords": [
-      "final",
-      "immutable",
-      "Object.freeze"
+      "final"
     ],
     "pattern_defined": true
   },

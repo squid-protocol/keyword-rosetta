@@ -145,11 +145,6 @@
     "keywords": [],
     "pattern_defined": true
   },
-  "dependency_injection": {
-    "core": false,
-    "keywords": [],
-    "pattern_defined": true
-  },
   "doc": {
     "core": true,
     "keywords": [],

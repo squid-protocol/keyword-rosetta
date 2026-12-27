@@ -51,7 +51,10 @@
   },
   "cleanup": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "http.finish",
+      "ensure"
+    ],
     "pattern_defined": true
   },
   "closures": {
@@ -66,17 +69,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "Thread",
-      "Mutex",
-      "Monitor",
-      "ConditionVariable",
-      "Ractor",
-      "Fiber",
-      "Async",
-      "await",
-      "Concurrent"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -198,7 +191,8 @@
       "spawn",
       "fork",
       "Process.kill",
-      "IO.popen"
+      "IO.popen",
+      "bPTY.spawn"
     ],
     "pattern_defined": true
   },
@@ -312,7 +306,10 @@
       "const_missing",
       "included",
       "extended",
-      "prepended"
+      "prepended",
+      "remove_method",
+      "undef_method",
+      "alias_method"
     ],
     "pattern_defined": true
   },
@@ -434,13 +431,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "mutex",
-      "lock",
-      "synchronized",
-      "Semaphore",
-      "Monitor"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {
@@ -459,9 +450,6 @@
       "skip",
       "xit",
       "xdescribe",
-      "mock",
-      "stub",
-      "double",
       "xcontext",
       "xspecify",
       "xscenario",

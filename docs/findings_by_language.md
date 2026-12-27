@@ -60,7 +60,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [scala](#scala) | 0 | 0 | 0 | 11 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
 | [scheme](#scheme) | 0 | 0 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
 | [shell](#shell) | 0 | 0 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
-| [solidity](#solidity) | 0 | 0 | 1 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
+| [solidity](#solidity) | 0 | 0 | 2 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
 | [sqlite](#sqlite) | 9 | 2 | 3 | 19 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
 | [swift](#swift) | 5 | 0 | 0 | 14 | #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
 | [tcl](#tcl) | 0 | 0 | 0 | 11 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
@@ -1754,7 +1754,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **In band on every metric.**
 
-**Not expressible as measured (n/a):** `io`
+**Not expressible as measured (n/a):** `io`, `risk_concurrency`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|

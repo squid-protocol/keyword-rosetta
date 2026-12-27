@@ -473,12 +473,7 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "synchronized",
-      "volatile",
-      "Semaphore",
-      "Mutex",
-      "lock",
-      "unlock"
+      "@volatile"
     ],
     "pattern_defined": true
   },

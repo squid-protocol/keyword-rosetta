@@ -191,8 +191,9 @@
   "high_risk_execution": {
     "core": true,
     "keywords": [
-      "os.Exit",
-      "exec.Command"
+      "exec.Command",
+      "plugin.Open",
+      "runtime.Goexit"
     ],
     "pattern_defined": true
   },

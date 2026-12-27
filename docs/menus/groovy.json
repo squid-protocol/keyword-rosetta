@@ -375,12 +375,7 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "synchronized",
-      "ReentrantLock",
-      "ReadWriteLock",
-      "Semaphore",
-      "Lock",
-      "Mutex"
+      "@Synchronized"
     ],
     "pattern_defined": true
   },

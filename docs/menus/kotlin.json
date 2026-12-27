@@ -65,22 +65,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "suspend",
-      "launch",
-      "async",
-      "CoroutineScope",
-      "GlobalScope",
-      "Dispatchers",
-      "Flow",
-      "StateFlow",
-      "SharedFlow",
-      "Channel",
-      "yield",
-      "runBlocking",
-      "withContext",
-      "Mutex"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -200,11 +185,7 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [
-      "System.exit",
-      "exitProcess",
-      "Thread.stop"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "immutability_locks": {
@@ -300,18 +281,7 @@
   },
   "reflection_metaprogramming": {
     "core": false,
-    "keywords": [
-      "@JvmOverloads",
-      "@JvmStatic",
-      "@JvmField",
-      "@JvmName",
-      "inline",
-      "crossinline",
-      "noinline",
-      "invoke",
-      "context",
-      "tailrec"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "regex_execution": {
@@ -415,10 +385,7 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "mutex",
-      "lock",
-      "synchronized",
-      "Semaphore"
+      "@Synchronized"
     ],
     "pattern_defined": true
   },

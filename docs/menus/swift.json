@@ -69,17 +69,7 @@
     "core": false,
     "keywords": [
       "async",
-      "await",
-      "actor",
-      "Task",
-      "TaskGroup",
-      "DispatchQueue",
-      "OperationQueue",
-      "MainActor",
-      "Sendable",
-      "isolated",
-      "nonisolated",
-      "continuation"
+      "await"
     ],
     "pattern_defined": true
   },
@@ -334,8 +324,7 @@
   "reflection_metaprogramming": {
     "core": false,
     "keywords": [
-      "dynamic",
-      "unsafeBitCast",
+      "#externalMacro",
       "KeyPath",
       "WritableKeyPath",
       "@objc"
@@ -473,13 +462,7 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "mutex",
-      "lock",
-      "synchronized",
-      "Semaphore",
-      "OSAllocatedUnfairLock",
-      "MainActor",
-      "distributed"
+      "@MainActor"
     ],
     "pattern_defined": true
   },

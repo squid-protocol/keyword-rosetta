@@ -58,10 +58,7 @@
   },
   "decorators": {
     "core": false,
-    "keywords": [
-      "hidden",
-      "inert"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dependency_injection": {
@@ -254,7 +251,6 @@
     "keywords": [
       "data-skip",
       "data-ignore",
-      "mock-data",
       "test-skip"
     ],
     "pattern_defined": true

@@ -513,7 +513,10 @@
   },
   "state_mutation": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "chomp",
+      "chop"
+    ],
     "pattern_defined": true
   },
   "structural_boundaries": {

@@ -66,16 +66,13 @@
     "keywords": [
       "async",
       "await",
-      "Promise",
       "requestAnimationFrame",
+      "requestIdleCallback",
       "setImmediate",
       "setTimeout",
       "setInterval",
-      "Worker",
-      "postMessage",
-      "Observable",
-      "Subject",
-      "Subscription"
+      "queueMicrotask",
+      "postMessage"
     ],
     "pattern_defined": true
   },
@@ -202,19 +199,7 @@
   },
   "generics": {
     "core": false,
-    "keywords": [
-      "keyof",
-      "infer",
-      "Omit",
-      "Pick",
-      "Partial",
-      "Record",
-      "Required",
-      "Awaited",
-      "ReturnType",
-      "Parameters",
-      "NonNullable"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "globals": {
@@ -235,6 +220,7 @@
       "dangerouslySetInnerHTML",
       "execSync",
       "new Function",
+      "importScripts",
       "debugger"
     ],
     "pattern_defined": true
@@ -366,10 +352,7 @@
     "keywords": [
       "prototype",
       "__proto__",
-      "Object.assign",
-      "Reflect",
-      "Proxy",
-      "Object.defineProperty"
+      "Proxy"
     ],
     "pattern_defined": true
   },
@@ -472,14 +455,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "mutex",
-      "lock",
-      "synchronized",
-      "Semaphore",
-      "Atomics.lock",
-      "Atomics.wait"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {
@@ -503,8 +479,9 @@
       "describe.skip",
       "xit",
       "xdescribe",
-      "mock",
-      "stub"
+      "xtest",
+      "xcontext",
+      "xspecify"
     ],
     "pattern_defined": true
   },

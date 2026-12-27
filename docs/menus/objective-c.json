@@ -57,7 +57,8 @@
       "release",
       "autorelease",
       "free",
-      "NX_FREE"
+      "NX_FREE",
+      "@autoreleasepool"
     ],
     "pattern_defined": true
   },
@@ -482,10 +483,7 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "NSLock",
-      "NSRecursiveLock",
-      "NSConditionLock",
-      "dispatch_semaphore_wait"
+      "@synchronized"
     ],
     "pattern_defined": true
   },

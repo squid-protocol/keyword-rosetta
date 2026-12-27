@@ -61,14 +61,7 @@
     "core": false,
     "keywords": [
       "async",
-      "await",
-      "asyncio",
-      "threading",
-      "multiprocessing",
-      "ThreadPoolExecutor",
-      "TaskGroup",
-      "gather",
-      "create_task"
+      "await"
     ],
     "pattern_defined": true
   },
@@ -477,8 +470,7 @@
     "core": false,
     "keywords": [
       "pytest.mark.skip",
-      "unittest.skip",
-      "MagicMock"
+      "unittest.skip"
     ],
     "pattern_defined": true
   },
