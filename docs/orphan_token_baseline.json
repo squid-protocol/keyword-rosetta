@@ -15,6 +15,7 @@
   "encapsulation-scope-is-not-visibility/encapsulation",
   "fortran-common-globals-safety-dual-classification/globals",
   "function-body-length-morphology/func_internal_density",
+  "go-log-fatal-is-also-a-log-call/telemetry",
   "haskell-caf-bindings-count-as-functions/args",
   "haskell-caf-bindings-count-as-functions/func_start",
   "hlasm-stated-absences/encapsulation",
