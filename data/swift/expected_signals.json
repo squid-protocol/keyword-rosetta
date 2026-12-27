@@ -116,7 +116,7 @@
         },
         "probeTelemetry": {
           "calls_out_to": [
-            "Logger",
+            "info",
             "os_log"
           ]
         }
