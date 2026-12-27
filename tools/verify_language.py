@@ -179,7 +179,24 @@ def observed_signals(db_path, colmap):
                 else:
                     node_metrics[signal_key] = val or 0
             nodes_dict[row["func_name"]] = node_metrics
-                
+
+    has_scarcity = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='scarcity_bound_data'"
+    ).fetchone()
+    if has_scarcity:
+        sb_rows = conn.execute(
+            "SELECT file_data.file_name AS file_name, "
+            "COUNT(scarcity_bound_data.id) AS total_cnt, "
+            "COALESCE(SUM(scarcity_bound_data.symbolic), 0) AS sym_cnt "
+            "FROM file_data LEFT JOIN scarcity_bound_data "
+            "ON scarcity_bound_data.file_id = file_data.id "
+            "GROUP BY file_data.id"
+        ).fetchall()
+        for row in sb_rows:
+            signals = out.setdefault(row["file_name"], {})
+            signals["scarcity_bounds"] = row["total_cnt"] or 0
+            signals["scarcity_bounds_symbolic"] = row["sym_cnt"] or 0
+
     return out
 
 
@@ -231,6 +248,17 @@ def verify(language, report=False):
                             failures.append(f"{fname} -> {func_name}: {metric_name} expected {expected_val}, got {actual_val}")
             elif got != want:
                 failures.append(f"{fname}: {key} expected {want}, got {got}")
+    for fname, expectations in manifest.get("fact_channels", {}).items():
+        if fname not in observed:
+            failures.append(f"{fname}: NOT SCANNED (fact_channels entry missing from scan)")
+            continue
+        for key, want in expectations.items():
+            got = observed[fname].get(key)
+            if got is None:
+                failures.append(f"{fname}: fact channel {key!r} not in scan schema")
+            elif got != want:
+                failures.append(f"{fname}: {key} expected {want}, got {got}")
+
     for fname in observed:
         if fname not in expected_files and fname in {"main", "a", "b", "c"}:
             failures.append(f"{fname}: scanned but missing from manifest")
