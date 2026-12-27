@@ -252,7 +252,11 @@
       "GC.AllocateArray",
       "MemoryPool",
       "ref struct",
-      "scoped ref"
+      "scoped ref",
+      "Array.Resize",
+      "stackalloc",
+      "Array.CreateInstance",
+      "GC.AllocateUninitializedArray"
     ],
     "pattern_defined": true
   },
@@ -367,10 +371,9 @@
   "serialization_parsing": {
     "core": false,
     "keywords": [
-      "JsonSerializer.Deserialize",
-      "JsonConvert.DeserializeObject",
       "XmlSerializer",
-      "BinaryFormatter"
+      "BinaryFormatter",
+      "NetDataContractSerializer"
     ],
     "pattern_defined": true
   },

@@ -223,7 +223,14 @@
       "memScoped",
       "alloc",
       "allocArray",
-      "nativeHeap.alloc"
+      "nativeHeap.alloc",
+      "Arena.ofConfined",
+      "Arena.ofShared",
+      "Arena.ofAuto",
+      "Arena.global",
+      "SegmentAllocator",
+      "allocateFrom",
+      "ByteBuffer.allocateDirect"
     ],
     "pattern_defined": true
   },
@@ -329,10 +336,13 @@
   "serialization_parsing": {
     "core": false,
     "keywords": [
-      "Json.decodeFromString",
-      "Json.encodeToString",
-      "Moshi",
-      "ObjectMapper"
+      "ObjectMapper",
+      "ObjectInputStream",
+      "DocumentBuilder",
+      "SAXParser",
+      "readValue",
+      "readTree",
+      "fromJson"
     ],
     "pattern_defined": true
   },
@@ -392,7 +402,8 @@
   "telemetry": {
     "core": true,
     "keywords": [
-      "@Slf4j"
+      "@Slf4j",
+      "@Log4j2"
     ],
     "pattern_defined": true
   },

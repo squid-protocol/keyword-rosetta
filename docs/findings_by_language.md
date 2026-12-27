@@ -8,71 +8,73 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | language | red-zone metrics | amber | n/a cells | ledgered shapes | upstream issues |
 |---|---|---|---|---|---|
-| [abap](#abap) | 0 | 0 | 0 | 8 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
-| [acs](#acs) | 3 | 0 | 7 | 4 | #5782 |
-| [ada](#ada) | 5 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
-| [agc_assembly](#agc_assembly) | 4 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
-| [apex](#apex) | 2 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
-| [assembly](#assembly) | 0 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
-| [batch](#batch) | 14 | 0 | 25 | 3 | #3264 |
-| [bms](#bms) | 5 | 0 | 16 | 7 | #2503 #2505 #3077 |
-| [c](#c) | 0 | 1 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
-| [clist](#clist) | 9 | 2 | 7 | 2 | — |
-| [cobol](#cobol) | 0 | 1 | 0 | 22 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
-| [cpp](#cpp) | 0 | 1 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
-| [crystal](#crystal) | 6 | 1 | 0 | 6 | #2772 #2817 #9659 |
-| [csd](#csd) | 5 | 0 | 16 | 7 | #10245 #2503 #2505 #3077 #3251 |
-| [csharp](#csharp) | 5 | 0 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
-| [css](#css) | 4 | 3 | 5 | 21 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 #9659 |
-| [dart](#dart) | 0 | 0 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
-| [db2_sql](#db2_sql) | 9 | 1 | 1 | 8 | #2511 #2655 #2730 #2866 #9659 |
-| [dockerfile](#dockerfile) | 3 | 4 | 1 | 22 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 #9659 |
-| [embedded_python](#embedded_python) | 7 | 0 | 0 | 16 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 #9659 |
-| [fortran](#fortran) | 0 | 2 | 0 | 16 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 #9659 |
-| [fsharp](#fsharp) | 8 | 0 | 0 | 6 | #2729 #5780 #9659 |
-| [go](#go) | 6 | 1 | 0 | 15 | #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 #9879 |
-| [groovy](#groovy) | 0 | 1 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
+| [abap](#abap) | 1 | 0 | 0 | 8 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
+| [acs](#acs) | 4 | 0 | 7 | 4 | #5782 |
+| [ada](#ada) | 6 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
+| [agc_assembly](#agc_assembly) | 5 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
+| [apex](#apex) | 3 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
+| [assembly](#assembly) | 1 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
+| [batch](#batch) | 15 | 0 | 24 | 3 | #3264 |
+| [bms](#bms) | 6 | 0 | 16 | 7 | #2503 #2505 #3077 |
+| [c](#c) | 1 | 1 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
+| [clist](#clist) | 10 | 2 | 7 | 2 | — |
+| [cobol](#cobol) | 1 | 1 | 0 | 22 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
+| [cpp](#cpp) | 1 | 1 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
+| [crystal](#crystal) | 7 | 1 | 0 | 6 | #2772 #2817 #9659 |
+| [csd](#csd) | 6 | 0 | 16 | 7 | #10245 #2503 #2505 #3077 #3251 |
+| [csharp](#csharp) | 6 | 0 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
+| [css](#css) | 5 | 3 | 5 | 21 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 #9659 |
+| [dart](#dart) | 1 | 0 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
+| [db2_sql](#db2_sql) | 10 | 1 | 1 | 8 | #2511 #2655 #2730 #2866 #9659 |
+| [dockerfile](#dockerfile) | 4 | 4 | 1 | 22 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 #9659 |
+| [embedded_python](#embedded_python) | 8 | 0 | 0 | 16 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 #9659 |
+| [fortran](#fortran) | 1 | 2 | 0 | 16 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 #9659 |
+| [fsharp](#fsharp) | 9 | 0 | 0 | 6 | #2729 #5780 #9659 |
+| [go](#go) | 7 | 2 | 0 | 16 | #12170 #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 #9879 |
+| [groovy](#groovy) | 1 | 1 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
 | [haskell](#haskell) | 3 | 1 | 0 | 16 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
-| [hlasm](#hlasm) | 2 | 0 | 1 | 5 | #2503 #9659 |
-| [hlo](#hlo) | 13 | 0 | 29 | 3 | #3264 |
-| [html](#html) | 9 | 4 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
-| [java](#java) | 0 | 0 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
-| [javascript](#javascript) | 0 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
-| [jcl](#jcl) | 2 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
-| [kotlin](#kotlin) | 0 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
-| [livecode](#livecode) | 0 | 0 | 0 | 14 | #12095 #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
-| [lua](#lua) | 0 | 0 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
+| [hlasm](#hlasm) | 3 | 0 | 1 | 5 | #2503 #9659 |
+| [hlo](#hlo) | 14 | 0 | 28 | 3 | #3264 |
+| [html](#html) | 10 | 4 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
+| [java](#java) | 1 | 0 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
+| [javascript](#javascript) | 1 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
+| [jcl](#jcl) | 3 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
+| [kotlin](#kotlin) | 1 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
+| [livecode](#livecode) | 1 | 0 | 0 | 14 | #12095 #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
+| [lua](#lua) | 1 | 0 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
 | [m4](#m4) | 1 | 1 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
 | [makefile](#makefile) | 4 | 0 | 2 | 20 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
-| [markdown](#markdown) | 8 | 0 | 29 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
-| [matlab](#matlab) | 0 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
-| [mlir](#mlir) | 13 | 0 | 29 | 3 | #3264 |
-| [objective-c](#objective-c) | 0 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
-| [perl](#perl) | 5 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
-| [php](#php) | 0 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
-| [pli](#pli) | 0 | 0 | 0 | 3 | #9659 |
-| [postgresql](#postgresql) | 4 | 1 | 1 | 7 | #2655 #2730 #2866 #9659 |
-| [powershell](#powershell) | 2 | 0 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
-| [python](#python) | 5 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
-| [rexx](#rexx) | 1 | 1 | 2 | 4 | #2503 #2504 #2730 |
-| [ruby](#ruby) | 5 | 1 | 0 | 11 | #2535 #2546 #2547 #2727 #2731 #2817 #2822 #2878 |
-| [rust](#rust) | 4 | 1 | 0 | 12 | #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
-| [scala](#scala) | 0 | 0 | 0 | 11 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
-| [scheme](#scheme) | 0 | 0 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
-| [shell](#shell) | 0 | 0 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
-| [solidity](#solidity) | 0 | 0 | 2 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
-| [sqlite](#sqlite) | 9 | 2 | 3 | 19 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
-| [swift](#swift) | 5 | 0 | 0 | 14 | #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
-| [tcl](#tcl) | 0 | 0 | 0 | 11 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
-| [typescript](#typescript) | 0 | 0 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
-| [yacc](#yacc) | 5 | 0 | 2 | 11 | #2644 #2689 #2729 #2770 #9659 |
-| [yaml](#yaml) | 2 | 1 | 1 | 17 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
-| [zig](#zig) | 0 | 0 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
-| [zscript](#zscript) | 1 | 0 | 5 | 4 | — |
+| [markdown](#markdown) | 9 | 0 | 28 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
+| [matlab](#matlab) | 1 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
+| [mlir](#mlir) | 14 | 0 | 28 | 3 | #3264 |
+| [objective-c](#objective-c) | 1 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
+| [perl](#perl) | 6 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
+| [php](#php) | 1 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
+| [pli](#pli) | 1 | 0 | 0 | 3 | #9659 |
+| [postgresql](#postgresql) | 5 | 1 | 1 | 7 | #2655 #2730 #2866 #9659 |
+| [powershell](#powershell) | 3 | 0 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
+| [python](#python) | 6 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
+| [rexx](#rexx) | 2 | 1 | 2 | 4 | #2503 #2504 #2730 |
+| [ruby](#ruby) | 6 | 1 | 0 | 11 | #2535 #2546 #2547 #2727 #2731 #2817 #2822 #2878 |
+| [rust](#rust) | 5 | 1 | 0 | 12 | #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
+| [scala](#scala) | 1 | 0 | 0 | 11 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
+| [scheme](#scheme) | 1 | 0 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
+| [shell](#shell) | 1 | 0 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
+| [solidity](#solidity) | 1 | 0 | 2 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
+| [sqlite](#sqlite) | 10 | 2 | 3 | 19 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
+| [swift](#swift) | 6 | 0 | 0 | 15 | #12170 #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
+| [tcl](#tcl) | 1 | 0 | 0 | 11 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
+| [typescript](#typescript) | 1 | 0 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
+| [yacc](#yacc) | 6 | 0 | 2 | 11 | #2644 #2689 #2729 #2770 #9659 |
+| [yaml](#yaml) | 3 | 1 | 1 | 17 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
+| [zig](#zig) | 1 | 0 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
+| [zscript](#zscript) | 2 | 0 | 5 | 4 | — |
 
 ## abap
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -100,6 +102,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.0825 vs median 0.0205 (+302%)
 - 🔴 `risk_cognitive_load`: 3.92738 vs median 1.29535 (+203%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_safety_score`: 12.857 vs median 29.1969 (-56%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`, `doc`, `high_risk_execution`, `safety_bypasses`, `telemetry`, `test`
@@ -128,6 +131,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -155,6 +159,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `dependency_density`: 0.025 vs median 0.015 (+67%)
 - 🔴 `popularity`: 1.25 vs median 0.75 (+67%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
+- 🔴 `risk_dead_code`: 24.7959 vs median 5.78688 (+328%)
 - 🟡 `closeness_score`: 0.328125 vs median 0.239583 (+37%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`
@@ -187,6 +192,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.055 vs median 0.0205 (+168%)
 - 🔴 `risk_cognitive_load`: 2.14335 vs median 1.29535 (+65%)
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -214,7 +220,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## assembly
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -253,9 +261,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `raw_state_unreferenced`: 0 vs median 2.5 (-100%)
+- 🔴 `risk_dead_code`: 87.9751 vs median 5.78688 (+1420%)
 - 🔴 `risk_tech_debt`: 0 vs median 29.8779 (-100%)
 
-**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_dead_code`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
+**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -280,6 +289,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `func_complexity_gini`: 0 vs median 0.1875 (-100%)
 - 🔴 `func_internal_density`: 0 vs median 0.015625 (-100%)
 - 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 **Not expressible as measured (n/a):** `branch`, `cleanup`, `doc`, `globals`, `high_risk_execution`, `io`, `raw_state_unreferenced`, `risk_cognitive_load`†, `risk_concurrency`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
 
@@ -305,6 +315,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🟡 `risk_state_flux`: 5.78688 vs median 7.75065 (-25%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -344,6 +355,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🔴 `risk_dead_code`: 85.5756 vs median 5.78688 (+1379%)
 - 🔴 `risk_state_flux`: 11.9502 vs median 7.75065 (+54%)
 - 🔴 `risk_tech_debt`: 82.9728 vs median 29.8779 (+178%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
@@ -369,6 +381,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `risk_dead_code`: 23.8144 vs median 5.78688 (+312%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -409,6 +422,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `risk_dead_code`: 24.3351 vs median 5.78688 (+321%)
 - 🟡 `risk_state_flux`: 5.78688 vs median 7.75065 (-25%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -442,6 +456,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `cog_raw`: 0.06175 vs median 0.0205 (+201%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_cognitive_load`: 2.36315 vs median 1.29535 (+82%)
+- 🔴 `risk_dead_code`: 12.5 vs median 5.78688 (+116%)
 - 🔴 `risk_safety_score`: 54.3421 vs median 29.1969 (+86%)
 - 🔴 `risk_state_flux`: 36.9502 vs median 7.75065 (+377%)
 - 🔴 `state_mutation`: 9 vs median 2 (+350%)
@@ -474,6 +489,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `func_complexity_gini`: 0 vs median 0.1875 (-100%)
 - 🔴 `func_internal_density`: 0 vs median 0.015625 (-100%)
 - 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 **Not expressible as measured (n/a):** `branch`, `cleanup`, `doc`, `globals`, `high_risk_execution`, `io`, `raw_state_unreferenced`, `risk_cognitive_load`, `risk_concurrency`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
 
@@ -503,6 +519,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -535,6 +552,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `avg_func_args`: 0 vs median 1 (-100%)
 - 🔴 `max_func_complexity`: 0.25 vs median 0.75 (-67%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
+- 🔴 `risk_dead_code`: 24.9382 vs median 5.78688 (+331%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
 - 🟡 `cog_raw`: 0.015 vs median 0.0205 (-27%)
 - 🟡 `func_complexity_gini`: 0.1 vs median 0.1875 (-47%)
@@ -577,7 +595,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## dart
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -611,6 +631,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
@@ -643,6 +664,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `args`: 4 vs median 13 (-69%)
 - 🔴 `avg_func_args`: 0 vs median 1 (-100%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🟡 `func_start`: 17 vs median 13 (+31%)
 - 🟡 `functions_found`: 17 vs median 13 (+31%)
 - 🟡 `risk_api_exposure`: 15.9363 vs median 31.8725 (-50%)
@@ -691,6 +713,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `dependency_links`: 7 vs median 3 (+133%)
 - 🔴 `import`: 7 vs median 3 (+133%)
 - 🔴 `risk_cognitive_load`: 10.9472 vs median 1.29535 (+745%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_safety_score`: 56.2909 vs median 29.1969 (+93%)
 - 🔴 `risk_state_flux`: 58.9405 vs median 7.75065 (+660%)
 - 🔴 `state_mutation`: 15 vs median 2 (+650%)
@@ -727,6 +750,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🟡 `risk_safety_score`: 41.1615 vs median 29.1969 (+41%)
 - 🟡 `safety_bypasses`: 3 vs median 2 (+50%)
 
@@ -769,6 +793,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
+- 🔴 `risk_dead_code`: 67.7696 vs median 5.78688 (+1071%)
 - 🔴 `risk_tech_debt`: 82.9728 vs median 29.8779 (+178%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -799,7 +824,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `doc`: 5 vs median 1 (+400%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
+- 🔴 `risk_dead_code`: 24.3351 vs median 5.78688 (+321%)
 - 🟡 `risk_cognitive_load`: 0.9715 vs median 1.29535 (-25%)
+- 🟡 `telemetry`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -815,6 +842,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `visibility-morphology-encapsulation` | engine-semantic | — | (notes) | Languages whose visibility IS a naming/declaration convention count it wholesale: go's encapsulation rule counts every lowercase top-level symbol (7-9 per corpus file), … |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
+| `go-log-fatal-is-also-a-log-call` | keyword-overlap | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | (notes) | The 12-27 keyword-depth rulings (gitgalaxy#12170; holdout case go-telemetry-holdout-02 'log.Fatalf fatal log call: counted') make log.Fatal/log.Panic (and the f/ln forms… |
 | `safety-contract-2869` | upstream-bug | [#2869](https://github.com/squid-protocol/gitgalaxy/issues/2869) | — | The safety rule had no stated contract; its two open-defect cells were two diseases each |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
 | `go-import-counts-bypass` | upstream-question | [#2542](https://github.com/squid-protocol/gitgalaxy/issues/2542) | (notes) | go's safety_bypasses rule's dot-import alternation (\bimport\s+(?:\.[ \t]+)?") matches EVERY quoted import, not just dot-imports: +1 bypasses per importing file corpus-w… |
@@ -832,6 +860,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `risk_dead_code`: 21.4537 vs median 5.78688 (+271%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -896,6 +925,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `args`: 1 vs median 13 (-92%)
 - 🔴 `avg_func_args`: 0 vs median 1 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 **Not expressible as measured (n/a):** `test`
 
@@ -932,9 +962,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_tech_debt`: 0 vs median 20.4394 (-100%)
 
-**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_dead_code`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
+**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -962,6 +993,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `functions_found`: 0 vs median 13 (-100%)
 - 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
 - 🔴 `raw_arch_api`: 1.25 vs median 3 (-58%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
 - 🟡 `cog_raw`: 0.015 vs median 0.0205 (-27%)
 - 🟡 `func_start`: 9 vs median 13 (-31%)
@@ -1002,7 +1034,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## java
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 24.3351 vs median 5.78688 (+321%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1030,6 +1064,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `risk_dead_code`: 24.6306 vs median 5.78688 (+326%)
 - 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -1068,6 +1103,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `raw_arch_api`: 0.25 vs median 3 (-92%)
 - 🔴 `risk_api_exposure`: 0.88145 vs median 31.8725 (-97%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🟡 `dependency_links`: 4 vs median 3 (+33%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
@@ -1108,7 +1144,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## kotlin
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 **Not expressible as measured (n/a):** `classes_found`
 
@@ -1140,7 +1178,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## livecode
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1170,7 +1210,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## lua
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1286,9 +1328,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `func_internal_density`: 0 vs median 0.015625 (-100%)
 - 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_tech_debt`: 0 vs median 20.4394 (-100%)
 
-**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`†, `risk_concurrency`, `risk_dead_code`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `risk_verification`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
+**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`†, `risk_concurrency`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `risk_verification`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1312,7 +1355,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## matlab
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1347,9 +1392,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_tech_debt`: 0 vs median 20.4394 (-100%)
 
-**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_dead_code`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
+**Not expressible as measured (n/a):** `args`, `branch`, `class_start`, `classes_found`, `cleanup`, `dependency_links`, `doc`, `fragile_debt`, `func_start`, `functions_found`, `globals`, `high_risk_execution`, `import`, `io`, `ownership`, `planned_debt`, `raw_state_unreferenced`, `risk_api_exposure`, `risk_cognitive_load`, `risk_concurrency`, `risk_documentation`, `risk_safety_score`, `risk_state_flux`, `safety`, `safety_bypasses`, `state_mutation`, `telemetry`, `test`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1367,7 +1413,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## objective-c
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1397,6 +1445,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -1426,7 +1475,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## php
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 12.5 vs median 5.78688 (+116%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1454,7 +1505,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## pli
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1478,6 +1531,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `avg_func_args`: 3 vs median 1 (+200%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
@@ -1508,6 +1562,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.055 vs median 0.0205 (+168%)
 - 🔴 `risk_cognitive_load`: 2.14335 vs median 1.29535 (+65%)
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1538,6 +1593,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.2545 vs median 0.0205 (+1141%)
 - 🔴 `risk_cognitive_load`: 14.8919 vs median 1.29535 (+1050%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_safety_score`: 57.2367 vs median 29.1969 (+96%)
 - 🔴 `risk_state_flux`: 67.249 vs median 7.75065 (+768%)
 - 🔴 `state_mutation`: 21 vs median 2 (+950%)
@@ -1577,6 +1633,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 **Not expressible as measured (n/a):** `risk_concurrency`, `test`
@@ -1603,6 +1660,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `cog_raw`: 0.06175 vs median 0.0205 (+201%)
 - 🔴 `risk_cognitive_load`: 2.36315 vs median 1.29535 (+82%)
+- 🔴 `risk_dead_code`: 12.5 vs median 5.78688 (+116%)
 - 🔴 `risk_safety_score`: 56.0557 vs median 29.1969 (+92%)
 - 🔴 `risk_state_flux`: 43.2869 vs median 7.75065 (+458%)
 - 🔴 `state_mutation`: 11 vs median 2 (+450%)
@@ -1639,6 +1697,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `closeness_score`: 0.0625 vs median 0.239583 (-74%)
 - 🔴 `dependency_density`: 0.005 vs median 0.015 (-67%)
 - 🔴 `popularity`: 0.25 vs median 0.75 (-67%)
+- 🔴 `risk_dead_code`: 21.4537 vs median 5.78688 (+271%)
 - 🟡 `producer_ratio`: 0.25 vs median 0.5 (-50%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -1667,7 +1726,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## scala
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1693,7 +1754,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## scheme
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 8.8586 vs median 5.78688 (+53%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1720,7 +1783,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## shell
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`
 
@@ -1752,7 +1817,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## solidity
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 **Not expressible as measured (n/a):** `io`, `risk_concurrency`
 
@@ -1792,6 +1859,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `max_func_complexity`: 0 vs median 0.75 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
 - 🟡 `cog_raw`: 0.015 vs median 0.0205 (-27%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
@@ -1838,6 +1906,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1849,6 +1918,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
+| `swift-logger-constructor-is-not-a-log-call` | intended-morphology | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | (notes) | The 12-27 keyword-depth telemetry rule (gitgalaxy#12194/#12170, engine #12293) counts a log CALL, never a declaration or a construction: os_log, os_signpost, `Logger(..)… |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
 | `globals-contract-2858` | upstream-bug | [#2858](https://github.com/squid-protocol/gitgalaxy/issues/2858) | — | The globals rule had no stated contract; its two open-defect cells were two one-owner/ambiguity misfires (csharp's `Environment.` prefix counting the planted `Environmen… |
@@ -1867,7 +1937,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## tcl
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 12.5 vs median 5.78688 (+116%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1893,7 +1965,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## typescript
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 24.3351 vs median 5.78688 (+321%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1931,6 +2005,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `cog_raw`: 0.055 vs median 0.0205 (+168%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
 - 🔴 `risk_cognitive_load`: 2.14335 vs median 1.29535 (+65%)
+- 🔴 `risk_dead_code`: 24.6306 vs median 5.78688 (+326%)
 
 **Not expressible as measured (n/a):** `risk_concurrency`, `test`
 
@@ -1962,6 +2037,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `avg_func_args`: 0 vs median 1 (-100%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🟡 `risk_api_exposure`: 15.9363 vs median 31.8725 (-50%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
@@ -1996,7 +2072,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 ## zig
 
-**In band on every metric.**
+**Out-of-band metrics** (vs the cross-language median):
+
+- 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -2024,6 +2102,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_safety_score`: 13.9224 vs median 29.1969 (-52%)
 
 **Not expressible as measured (n/a):** `doc`, `high_risk_execution`, `risk_concurrency`, `telemetry`, `test`

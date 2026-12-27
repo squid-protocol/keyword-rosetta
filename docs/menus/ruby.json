@@ -370,9 +370,7 @@
   "serialization_parsing": {
     "core": false,
     "keywords": [
-      "JSON.parse",
-      "YAML.load",
-      "Marshal.load"
+      "REXML::Document.new"
     ],
     "pattern_defined": true
   },

@@ -386,7 +386,10 @@
       "serialize",
       "json_decode",
       "json_encode",
-      "DOMDocument"
+      "DOMDocument",
+      "str_getcsv",
+      "fgetcsv",
+      "fputcsv"
     ],
     "pattern_defined": true
   },
