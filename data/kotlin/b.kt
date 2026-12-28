@@ -8,9 +8,9 @@ public fun probeBypass(shape: Int): Int {
     return loose
 }
 
-@Slf4j
-@Slf4j
 public fun probeTelemetry(msg: Int): Int {
+    log.info("probe")
+    log.warn("probe")
     return msg
 }
 
