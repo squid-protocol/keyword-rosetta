@@ -242,7 +242,9 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "externalptr"
+    ],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {

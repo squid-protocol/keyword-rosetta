@@ -318,6 +318,7 @@
   "pointers": {
     "core": false,
     "keywords": [
+      "AutoreleasingUnsafeMutablePointer",
       "OpaquePointer",
       "CVaListPointer",
       "Unmanaged"

@@ -309,8 +309,7 @@
     "core": false,
     "keywords": [
       "MemorySegment",
-      "MemoryLayout",
-      "ValueLayout",
+      "MemoryAddress",
       "AddressLayout",
       "SymbolLookup"
     ],
@@ -446,10 +445,7 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "@Slf4j",
-      "@Log4j2"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {

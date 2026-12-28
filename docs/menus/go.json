@@ -251,7 +251,8 @@
       "panic",
       "os.Exit",
       "require.Fail",
-      "assert.FailNowf"
+      "assert.FailNowf",
+      "syscall.Exit"
     ],
     "pattern_defined": true
   },

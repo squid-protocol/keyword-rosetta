@@ -305,7 +305,13 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "CArray.start",
+      "from_voidp",
+      "to_voidp",
+      "ptr_of_raw_address",
+      "raw_address_of_ptr"
+    ],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {

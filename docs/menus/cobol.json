@@ -283,8 +283,8 @@
     "core": false,
     "keywords": [
       "POINTER",
-      "PROCEDURE-POINTER",
-      "FUNCTION-POINTER"
+      "ADDRESS OF",
+      "EXEC CICS ADDRESS"
     ],
     "pattern_defined": true
   },

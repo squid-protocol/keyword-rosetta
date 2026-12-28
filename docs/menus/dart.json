@@ -324,10 +324,13 @@
   "pointers": {
     "core": false,
     "keywords": [
+      "Pointer",
+      "NativeFunction",
       "Opaque",
-      "ffi.cast",
       "IntPtr",
-      "ffi.Pointer"
+      "UintPtr",
+      "nullptr",
+      "addressOf"
     ],
     "pattern_defined": true
   },

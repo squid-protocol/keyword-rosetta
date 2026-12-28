@@ -403,8 +403,7 @@
       "addr",
       "unsafeAddr",
       "pointer",
-      "cstring",
-      "ref"
+      "cstring"
     ],
     "pattern_defined": true
   },

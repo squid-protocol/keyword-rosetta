@@ -329,7 +329,6 @@
       "catch",
       "throw",
       "safe_load",
-      "T.must",
       "T.let",
       "T.cast",
       "T.bind"
@@ -350,7 +349,10 @@
       "instance_variable_set",
       "unsafe_load",
       "T.unsafe",
-      "T.untyped"
+      "T.untyped",
+      "T.must",
+      "T.must_because",
+      "OpenSSL::SSL::VERIFY_NONE"
     ],
     "pattern_defined": true
   },

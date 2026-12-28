@@ -349,11 +349,7 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [
-      "ctypes.POINTER",
-      "c_void_p",
-      "byref"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {

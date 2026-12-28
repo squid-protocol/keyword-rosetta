@@ -313,7 +313,6 @@
   "safety_bypasses": {
     "core": true,
     "keywords": [
-      "as",
       "@Suppress"
     ],
     "pattern_defined": true
@@ -401,10 +400,7 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "@Slf4j",
-      "@Log4j2"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {

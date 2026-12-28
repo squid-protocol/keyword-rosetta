@@ -241,7 +241,9 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "Access"
+    ],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {

@@ -295,7 +295,9 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "pointer"
+    ],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {

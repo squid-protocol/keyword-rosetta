@@ -286,7 +286,6 @@
     "core": false,
     "keywords": [
       "Ptr",
-      "Ref",
       "Cstring",
       "Cwstring"
     ],
