@@ -111,7 +111,7 @@
           "calls_out_to": []
         },
         "probeTelemetry": {
-          "calls_out_to": []
+          "calls_out_to": ["info", "warn"]
         },
         "probeState": {
           "calls_out_to": []

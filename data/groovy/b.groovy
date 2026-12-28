@@ -8,9 +8,9 @@ public def probeBypass(shape) {
     return shape
 }
 
-@Slf4j
-@Log4j2
 public def probeTelemetry(msg) {
+    log.info(msg)
+    log.warn(msg)
     return msg
 }
 
