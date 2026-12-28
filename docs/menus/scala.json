@@ -479,9 +479,7 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "@Slf4j"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {

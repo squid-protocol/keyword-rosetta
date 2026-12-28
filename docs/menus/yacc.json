@@ -277,7 +277,6 @@
     "core": true,
     "keywords": [
       "syslog",
-      "openlog",
       "log_info",
       "YYDPRINTF"
     ],

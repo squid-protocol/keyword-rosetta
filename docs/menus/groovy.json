@@ -381,11 +381,7 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "@Slf4j",
-      "@Log4j2",
-      "@Log"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {
