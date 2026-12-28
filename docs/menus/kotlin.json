@@ -280,9 +280,19 @@
     "keywords": [
       "CPointer",
       "COpaquePointer",
+      "CPointed",
       "CFunction",
-      "CValue",
-      "CPointed"
+      "CValuesRef",
+      "CPointerVar",
+      "COpaquePointerVar",
+      "CArrayPointer",
+      "NativePtr",
+      "toCPointer",
+      "staticCFunction",
+      "MemorySegment",
+      "MemoryAddress",
+      "AddressLayout",
+      "SymbolLookup"
     ],
     "pattern_defined": true
   },

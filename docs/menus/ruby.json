@@ -292,9 +292,7 @@
   "pointers": {
     "core": false,
     "keywords": [
-      "FFI::Pointer",
-      "Fiddle::Pointer",
-      "Fiddle::Function"
+      "FFI::Function"
     ],
     "pattern_defined": true
   },
