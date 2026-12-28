@@ -9,9 +9,9 @@ public static int probeBypass(int shape) {
     return shape;
 }
 
-@Slf4j
-@Log4j2
 public static int probeTelemetry(int msg) {
+    log.info("probe");
+    log.warn("probe");
     return msg;
 }
 
