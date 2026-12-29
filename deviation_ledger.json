@@ -1551,11 +1551,12 @@
         "jcl",
         "m4",
         "solidity",
+        "sqlite",
         "yacc"
       ],
       "disposition": "intended-morphology",
       "status": "validated",
-      "verdict": "No async-execution construct exists in these languages, per-language: css -- declarative styling; animations/transitions are declarative timelines the renderer schedules, nothing code-visible is asynchronous execution. jcl -- steps within a job execute strictly sequentially by definition; parallelism lives in JES scheduling/config outside the language's own syntax. m4 -- strictly sequential single-threaded text expansion. solidity -- the EVM executes transactions atomically and single-threaded; no threads/async/futures (the reentrancy surface is already owned by sync_locks nonReentrant and reflection_metaprogramming delegatecall/call). yacc -- a grammar has no execution model of its own; considered %pure-parser / %define api.pure (declares the generated parser's reentrancy, i.e. the absence of shared state, rather than serializing access to it) and rejected.",
+      "verdict": "No async-execution construct exists in these languages, per-language: css -- declarative styling; animations/transitions are declarative timelines the renderer schedules, nothing code-visible is asynchronous execution. jcl -- steps within a job execute strictly sequentially by definition; parallelism lives in JES scheduling/config outside the language's own syntax. m4 -- strictly sequential single-threaded text expansion. solidity -- the EVM executes transactions atomically and single-threaded; no threads/async/futures (the reentrancy surface is already owned by sync_locks nonReentrant and reflection_metaprogramming delegatecall/call). yacc -- a grammar has no execution model of its own; considered %pure-parser / %define api.pure (declares the generated parser's reentrancy, i.e. the absence of shared state, rather than serializing access to it) and rejected. sqlite -- SQL text starts, schedules and awaits no work: BEGIN IMMEDIATE / EXCLUSIVE take a lock (sync_locks), journal_mode / synchronous / busy_timeout are settings (gitgalaxy#12484).",
       "upstream_issue": null,
       "investigated_by": "claude-fable-5",
       "validated_at": "2026-09-04",
@@ -2870,6 +2871,164 @@
       "validated_at": "2026-12-27",
       "still_reproduces": false,
       "resolved_by": "squid-protocol/gitgalaxy#12293"
+    },
+    {
+      "id": "12481-telemetry-recording-call-only",
+      "signal": "telemetry",
+      "languages_seen": [
+        "abap",
+        "ada",
+        "fsharp",
+        "perl"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints. The corpus planted such forms, so each was RE-PLANTED with a real recording call and the manifest stays 2: abap b.abap BAL_LOG_MSG_ADD / BAL_DB_SAVE (was BAL_LOG_CREATE / CL_BALI_LOG), ada b.adb Log.Info, fsharp b.fs logger.LogInformation / LogError, perl b.pl $log->info / error.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-solidity-no-logging-framework",
+      "signal": "telemetry",
+      "languages_seen": [
+        "solidity"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "verdict": "Solidity has no logging framework: console.log is a development-time console print (debug_prints, ruling 2026-12-27) and events belong to events. The rule is a stated absence (gitgalaxy#12484), so b.sol telemetry is 0 and the cell is n/a.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": true
+    },
+    {
+      "id": "12481-built-in-assert-is-safety",
+      "signal": "safety",
+      "languages_seen": [
+        "rust",
+        "ada"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Ruling 2026-12-28 (gitgalaxy#12413): a built-in assert is a runtime guard (safety), not a test. rust a.rs probe_test is RE-PLANTED with prop_assert! / prop_assert_eq! so it stays a test-only probe. ada: a.adb's second safety plant `raise exception;` is replaced by pragma Assert. Counts are unchanged.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12413"
+    },
+    {
+      "id": "12481-apex-dml-is-io",
+      "signal": "io",
+      "languages_seen": [
+        "apex"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "DML statements move data (io contract C3), so b.cls `insert items;` / `update items;` read io 0 -> 2: the state plant is also real io. main.cls's io plant was HTTP type declarations, which move no data: RE-PLANTED with three SOQL queries, staying 3.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-exit-and-string-eval-are-high-risk",
+      "signal": "high_risk_execution",
+      "languages_seen": [
+        "perl",
+        "clist",
+        "yaml"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Rulings 2026-12-27..29: perl string eval is high risk, so b.pl probe_bypass's `eval \"..\"` plants also count here (1 -> 3). rm -rf is high risk in every language, so c.yml's run step counts (0 -> 1). clist main.clist drops 3 -> 2: the string decoy is masked, matching the SPEC plant.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-script-exit-is-not-a-panic",
+      "signal": "panics_and_aborts",
+      "languages_seen": [
+        "clist",
+        "rexx"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Ruling 2026-12-29: a plain script EXIT is high_risk_execution, not a panic. clist main.clist 3 -> 0 and rexx main.rexx 1 -> 0.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-into-assigns-state",
+      "signal": "state_mutation",
+      "languages_seen": [
+        "db2_sql",
+        "postgresql"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Ruling 2026-12-29: statements that assign through INTO are state mutations: db2_sql `VALUES (..) INTO var` and postgresql `FETCH .. INTO var` now count (db2_sql main 1, a 2, c 1; postgresql main 2).",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-jcl-if-rc-and-cond",
+      "signal": "safety",
+      "languages_seen": [
+        "jcl"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Ruling 2026-12-29: JCL `// IF (RC ..)` is a return-code guard (safety, as in cobol): main.jcl 0 -> 2.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-jcl-cond-is-branch",
+      "signal": "branch",
+      "languages_seen": [
+        "jcl"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Ruling 2026-12-29: JCL COND= conditionally skips a step, so it is a branch site: a.jcl and b.jcl 0 -> 2.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-guaranteed-teardown-opener-is-cleanup",
+      "signal": "cleanup",
+      "languages_seen": [
+        "crystal",
+        "zig"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "cleanup contract: the opener of a guaranteed-teardown region counts, so crystal `ensure` and zig `errdefer` now read cleanup 0 -> 1.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
     }
   ]
 }

@@ -1,5 +1,6 @@
 {
  "orphan_tokens": [
+  "12481-solidity-no-logging-framework/telemetry",
   "acs-sandboxed-vm-stated-absences/encapsulation",
   "batch-profile-calls-and-labels-only/dead_code",
   "batch-profile-calls-and-labels-only/encapsulation",
@@ -27,6 +28,7 @@
   "markdown-prose-nonplanted-inputs/encapsulation",
   "mlir-profile-calls-out-only/dead_code",
   "mlir-profile-calls-out-only/encapsulation",
+  "no-async-construct-concurrency/concurrency",
   "no-visibility-construct-encapsulation/encapsulation",
   "path-and-extension-modifiers/risk_concurrency",
   "risk-safety-score-decoy-file-shortcircuit/risk_safety_score",
