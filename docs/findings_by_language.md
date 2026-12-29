@@ -8,66 +8,66 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | language | red-zone metrics | amber | n/a cells | ledgered shapes | upstream issues |
 |---|---|---|---|---|---|
-| [abap](#abap) | 1 | 0 | 0 | 8 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
+| [abap](#abap) | 1 | 0 | 0 | 9 | #12170 #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
 | [acs](#acs) | 4 | 0 | 7 | 4 | #5782 |
-| [ada](#ada) | 6 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
+| [ada](#ada) | 6 | 0 | 0 | 8 | #12170 #2535 #2546 #2822 #9659 |
 | [agc_assembly](#agc_assembly) | 5 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
-| [apex](#apex) | 3 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
+| [apex](#apex) | 4 | 0 | 0 | 14 | #12170 #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
 | [assembly](#assembly) | 1 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
 | [batch](#batch) | 15 | 0 | 24 | 3 | #3264 |
 | [bms](#bms) | 6 | 0 | 16 | 7 | #2503 #2505 #3077 |
 | [c](#c) | 1 | 1 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
-| [clist](#clist) | 10 | 2 | 7 | 2 | — |
+| [clist](#clist) | 10 | 1 | 7 | 4 | #12170 |
 | [cobol](#cobol) | 1 | 1 | 0 | 22 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
 | [cpp](#cpp) | 1 | 1 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
-| [crystal](#crystal) | 7 | 1 | 0 | 6 | #2772 #2817 #9659 |
+| [crystal](#crystal) | 7 | 2 | 0 | 7 | #12170 #2772 #2817 #9659 |
 | [csd](#csd) | 6 | 0 | 16 | 7 | #10245 #2503 #2505 #3077 #3251 |
 | [csharp](#csharp) | 6 | 0 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
 | [css](#css) | 5 | 3 | 5 | 21 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 #9659 |
 | [dart](#dart) | 1 | 0 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
-| [db2_sql](#db2_sql) | 10 | 1 | 1 | 8 | #2511 #2655 #2730 #2866 #9659 |
+| [db2_sql](#db2_sql) | 13 | 1 | 1 | 9 | #12170 #2511 #2655 #2730 #2866 #9659 |
 | [dockerfile](#dockerfile) | 4 | 4 | 1 | 22 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 #9659 |
 | [embedded_python](#embedded_python) | 8 | 0 | 0 | 16 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 #9659 |
 | [fortran](#fortran) | 1 | 2 | 0 | 16 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 #9659 |
-| [fsharp](#fsharp) | 9 | 0 | 0 | 6 | #2729 #5780 #9659 |
+| [fsharp](#fsharp) | 9 | 0 | 0 | 7 | #12170 #2729 #5780 #9659 |
 | [go](#go) | 7 | 5 | 0 | 16 | #12170 #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 #9879 |
 | [groovy](#groovy) | 1 | 1 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
-| [haskell](#haskell) | 3 | 1 | 0 | 16 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
+| [haskell](#haskell) | 3 | 1 | 0 | 17 | #12170 #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
 | [hlasm](#hlasm) | 3 | 0 | 1 | 5 | #2503 #9659 |
 | [hlo](#hlo) | 14 | 0 | 28 | 3 | #3264 |
 | [html](#html) | 10 | 4 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
 | [java](#java) | 1 | 1 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
 | [javascript](#javascript) | 2 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
-| [jcl](#jcl) | 3 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
+| [jcl](#jcl) | 11 | 3 | 3 | 23 | #12170 #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
 | [kotlin](#kotlin) | 1 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
 | [livecode](#livecode) | 1 | 0 | 0 | 14 | #12095 #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
-| [lua](#lua) | 1 | 0 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
+| [lua](#lua) | 1 | 0 | 0 | 17 | #12170 #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
 | [m4](#m4) | 1 | 1 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
-| [makefile](#makefile) | 4 | 0 | 2 | 20 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
+| [makefile](#makefile) | 4 | 0 | 2 | 21 | #12170 #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
 | [markdown](#markdown) | 9 | 0 | 28 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
-| [matlab](#matlab) | 1 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
+| [matlab](#matlab) | 1 | 0 | 0 | 7 | #12170 #2535 #2547 #2730 #2731 #2765 #9659 |
 | [mlir](#mlir) | 14 | 0 | 28 | 3 | #3264 |
 | [objective-c](#objective-c) | 1 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
-| [perl](#perl) | 6 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
+| [perl](#perl) | 7 | 0 | 0 | 15 | #12170 #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
 | [php](#php) | 1 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
 | [pli](#pli) | 1 | 0 | 0 | 3 | #9659 |
-| [postgresql](#postgresql) | 5 | 1 | 1 | 7 | #2655 #2730 #2866 #9659 |
-| [powershell](#powershell) | 3 | 0 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
+| [postgresql](#postgresql) | 7 | 2 | 1 | 8 | #12170 #2655 #2730 #2866 #9659 |
+| [powershell](#powershell) | 3 | 0 | 0 | 12 | #12170 #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
 | [python](#python) | 7 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
-| [rexx](#rexx) | 2 | 1 | 2 | 4 | #2503 #2504 #2730 |
+| [rexx](#rexx) | 2 | 1 | 2 | 5 | #12170 #2503 #2504 #2730 |
 | [ruby](#ruby) | 6 | 1 | 0 | 11 | #2535 #2546 #2547 #2727 #2731 #2817 #2822 #2878 |
-| [rust](#rust) | 5 | 1 | 0 | 12 | #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
+| [rust](#rust) | 5 | 1 | 0 | 13 | #12170 #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
 | [scala](#scala) | 1 | 0 | 0 | 11 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
-| [scheme](#scheme) | 1 | 0 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
+| [scheme](#scheme) | 1 | 0 | 0 | 12 | #12170 #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
 | [shell](#shell) | 1 | 0 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
-| [solidity](#solidity) | 1 | 0 | 2 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
-| [sqlite](#sqlite) | 10 | 2 | 3 | 19 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
+| [solidity](#solidity) | 1 | 0 | 3 | 13 | #12170 #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
+| [sqlite](#sqlite) | 10 | 2 | 3 | 21 | #12170 #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
 | [swift](#swift) | 6 | 0 | 0 | 15 | #12170 #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
 | [tcl](#tcl) | 1 | 0 | 0 | 11 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
 | [typescript](#typescript) | 1 | 1 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
 | [yacc](#yacc) | 6 | 0 | 2 | 11 | #2644 #2689 #2729 #2770 #9659 |
-| [yaml](#yaml) | 3 | 1 | 1 | 17 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
-| [zig](#zig) | 1 | 0 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
+| [yaml](#yaml) | 3 | 3 | 1 | 18 | #12170 #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
+| [zig](#zig) | 1 | 1 | 0 | 12 | #12170 #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
 | [zscript](#zscript) | 2 | 0 | 5 | 4 | — |
 
 ## abap
@@ -78,6 +78,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-telemetry-recording-call-only` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.abap | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
@@ -135,6 +136,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-built-in-assert-is-safety` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-28 (gitgalaxy#12413): a built-in assert is a runtime guard (safety), not a test |
+| `12481-telemetry-recording-call-only` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.adb | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.adb | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
@@ -191,12 +194,14 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `cog_raw`: 0.055 vs median 0.0205 (+168%)
+- 🔴 `io`: 5 vs median 3 (+67%)
 - 🔴 `risk_cognitive_load`: 2.14335 vs median 1.29535 (+65%)
 - 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
 | `apex-import-ignorecase-type-guard` | engine-defect | [#2671](https://github.com/squid-protocol/gitgalaxy/issues/2671) | (notes) | apex's import rule is compiled with re.IGNORECASE, which neutralises the [A-Z] guard in its second alternative (\b[a-zA-Z_]\w*\.[A-Z]\w*\b), so the alternative degrades … |
+| `12481-apex-dml-is-io` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | DML statements move data (io contract C3), so b.cls `insert items;` / `update items;` read io 0 -> 2: the state plant is also real io |
 | `api-contextual-baseline-fix` | engine-semantic | [#2536](https://github.com/squid-protocol/gitgalaxy/issues/2536) | (notes) | galaxyscope.py ~2145 ('THE CONTEXTUAL BASELINE FIX'): a file imported by others (popularity > 0) has orphaned_logic converted into api before recording |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
@@ -358,13 +363,14 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `risk_dead_code`: 85.5756 vs median 5.78688 (+1379%)
 - 🔴 `risk_state_flux`: 11.9502 vs median 7.75065 (+54%)
 - 🔴 `risk_tech_debt`: 82.9728 vs median 29.8779 (+178%)
-- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `state_mutation`: 3 vs median 2 (+50%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`, `dependency_links`, `import`, `risk_api_exposure`, `risk_concurrency`, `test`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-exit-and-string-eval-are-high-risk` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Rulings 2026-12-27..29: perl string eval is high risk, so b.pl probe_bypass's `eval ".."` plants also count here (1 -> 3) |
+| `12481-script-exit-is-not-a-panic` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-29: a plain script EXIT is high_risk_execution, not a panic |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `clist-stated-absences` | intended-morphology | — | (notes) | clist.py (gitgalaxy#8625) sets these ten keys to None, each for a language reason, not an engine gap |
 
@@ -461,9 +467,11 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `risk_state_flux`: 36.9502 vs median 7.75065 (+377%)
 - 🔴 `state_mutation`: 9 vs median 2 (+350%)
 - 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
+- 🟡 `cleanup`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-guaranteed-teardown-opener-is-cleanup` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | cleanup contract: the opener of a guaranteed-teardown region counts, so crystal `ensure` and zig `errdefer` now read cleanup 0 -> 1. |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `state-mutation-2817-plain-reassignment` | engine-semantic | [#2817](https://github.com/squid-protocol/gitgalaxy/issues/2817) | (notes) | gitgalaxy#2817 (deferred from #2765): state_mutation now counts a plain assignment statement -- `x = v`, `obj.attr = v`, `d[k] = v` -- in python, embedded_python and rub… |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
@@ -626,19 +634,23 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `avg_func_args`: 5 vs median 1 (+400%)
 - 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
 - 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
+- 🔴 `cog_raw`: 0.0345 vs median 0.0205 (+68%)
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
+- 🔴 `risk_safety_score`: 53.8311 vs median 29.1969 (+84%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
+- 🔴 `state_mutation`: 6 vs median 2 (+200%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-into-assigns-state` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-29: statements that assign through INTO are state mutations: db2_sql `VALUES (..) INTO var` and postgresql `FETCH . |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
@@ -798,6 +810,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-telemetry-recording-call-only` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `fsharp-api-needs-module-header` | engine-semantic | [#2729](https://github.com/squid-protocol/gitgalaxy/issues/2729) | (notes) | fsharp's api rule matches only a column-0 `module X` / `namespace X` header or a signature file's `val x :` |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
@@ -896,6 +909,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-undefined-and-dropped-pcall` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Rulings 2026-12-27..28: haskell undefined raises, so it is panics_and_aborts, and a lua pcall whose result is dropped swallows the error, so it is a safety bypass |
 | `api-export-list-morphology` | engine-semantic | [#2729](https://github.com/squid-protocol/gitgalaxy/issues/2729) | — | Haskell declares its whole public surface once, in the module header (`module A (probeGlobals, probeTest, probeSafety) where`), not per definition -- there is no per-fun… |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
@@ -1106,9 +1120,17 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `avg_func_complexity`: 0.520833 vs median 0.1875 (+178%)
+- 🔴 `branch`: 7 vs median 3 (+133%)
+- 🔴 `cog_raw`: 0.0605 vs median 0.0205 (+195%)
+- 🔴 `func_complexity_gini`: 0.354167 vs median 0.1875 (+89%)
+- 🔴 `func_internal_density`: 0.0434028 vs median 0.015625 (+178%)
+- 🔴 `max_func_complexity`: 1.25 vs median 0.75 (+67%)
 - 🔴 `raw_arch_api`: 0.25 vs median 3 (-92%)
 - 🔴 `risk_api_exposure`: 0.88145 vs median 31.8725 (-97%)
+- 🔴 `risk_cognitive_load`: 4.8609 vs median 1.29535 (+275%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
+- 🔴 `safety`: 4 vs median 2 (+100%)
 - 🟡 `dependency_links`: 4 vs median 3 (+33%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
@@ -1117,6 +1139,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-jcl-cond-is-branch` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-29: JCL COND= conditionally skips a step, so it is a branch site: a.jcl and b.jcl 0 -> 2. |
+| `12481-jcl-if-rc-and-cond` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-29: JCL `// IF (RC ..)` is a return-code guard (safety, as in cobol): main.jcl 0 -> 2. |
 | `api-non-function-surfaces` | engine-semantic | [#2729](https://github.com/squid-protocol/gitgalaxy/issues/2729) | (notes) | These languages have no per-function visibility construct at all, so their api rule matches a FILE-level declaration and the corpus plants one per file: css `@property -… |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `container-construct-reads-as-class` | engine-semantic | [#2798](https://github.com/squid-protocol/gitgalaxy/issues/2798) | — | The extracted-class count of the same shape as container-construct-reads-as-class-start, one layer down: the median is 0 because the probe program declares no types |
@@ -1221,6 +1245,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-undefined-and-dropped-pcall` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Rulings 2026-12-27..28: haskell undefined raises, so it is panics_and_aborts, and a lua pcall whose result is dropped swallows the error, so it is a safety bypass |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `composite-nonlinearity-amplifies-in-band-inputs` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) | — | These are the shape cells that survive every other explanation, and they are the interesting ones: mainstream procedural languages whose every INPUT is in band -- branch… |
@@ -1293,6 +1318,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-telemetry-recording-call-only` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
@@ -1366,6 +1392,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-telemetry-recording-call-only` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.m | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
@@ -1448,13 +1475,15 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
 - 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
+- 🔴 `high_risk_execution`: 5 vs median 2 (+150%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
-- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-exit-and-string-eval-are-high-risk` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Rulings 2026-12-27..29: perl string eval is high risk, so b.pl probe_bypass's `eval ".."` plants also count here (1 -> 3) |
+| `12481-telemetry-recording-call-only` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
@@ -1534,16 +1563,20 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `avg_func_args`: 3 vs median 1 (+200%)
+- 🔴 `cog_raw`: 0.04825 vs median 0.0205 (+135%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
+- 🔴 `state_mutation`: 4 vs median 2 (+100%)
+- 🟡 `risk_cognitive_load`: 1.94178 vs median 1.29535 (+50%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-into-assigns-state` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-29: statements that assign through INTO are state mutations: db2_sql `VALUES (..) INTO var` and postgresql `FETCH . |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | (notes) | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
@@ -1571,6 +1604,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-telemetry-recording-call-only` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.ps1, c.ps1 | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.ps1 | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
@@ -1646,6 +1680,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-script-exit-is-not-a-panic` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-29: a plain script EXIT is high_risk_execution, not a panic |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | — | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
 | `planted-comment-tags-exceed-zero-median` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposur… |
@@ -1708,6 +1743,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-built-in-assert-is-safety` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-28 (gitgalaxy#12413): a built-in assert is a runtime guard (safety), not a test |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `composite-nonlinearity-amplifies-in-band-inputs` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) | — | These are the shape cells that survive every other explanation, and they are the interesting ones: mainstream procedural languages whose every INPUT is in band -- branch… |
@@ -1766,6 +1802,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-scheme-console-write-is-not-io` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Ruling 2026-12-27: a console write is debug_prints; display / write are io only when they name a port |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
@@ -1827,7 +1864,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
-**Not expressible as measured (n/a):** `io`, `risk_concurrency`
+**Not expressible as measured (n/a):** `io`, `risk_concurrency`, `telemetry`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1837,6 +1874,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `solidity-io-observable-output-via-events` | engine-semantic | — | — | solidity.py's io rule is None with an explicit comment ('EVM blockchains are closed systems') |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.sol | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `12481-solidity-no-logging-framework` | intended-morphology | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Solidity has no logging framework: console.log is a development-time console print (debug_prints, ruling 2026-12-27) and events belong to events |
 | `no-async-construct-concurrency` | intended-morphology | — | — | No async-execution construct exists in these languages, per-language: css -- declarative styling; animations/transitions are declarative timelines the renderer schedules… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
@@ -1874,6 +1912,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-sqlite-integrity-check-is-safety` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | The integrity checks are the engine's own runtime guard (safety), not a test (test contract C1) |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `risk-api-exposure-zero-api-shortcircuit` | engine-semantic | — | — | _calc_api_exposure (signal_processor.py L1721) opens with `if api_hits == 0: return 0.0` |
@@ -1885,6 +1924,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
 | `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
+| `no-async-construct-concurrency` | intended-morphology | — | — | No async-execution construct exists in these languages, per-language: css -- declarative styling; animations/transitions are declarative timelines the renderer schedules… |
 | `sqlite-dot-read-dual-import-io` | keyword-overlap | [#2841](https://github.com/squid-protocol/gitgalaxy/issues/2841) | (notes) | ^.read counts BOTH import and io (finditer-confirmed) — every corpus chain link adds +1 io in sqlite |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
 | `io-contract-2841` | upstream-bug | [#2841](https://github.com/squid-protocol/gitgalaxy/issues/2841) | — | The io rule had no stated contract and its four open-defect cells were four different diseases: javascript's bare-token alternation counted probeIo's `path` parameter (C… |
@@ -2045,12 +2085,15 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `avg_func_args`: 0 vs median 1 (-100%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `risk_api_exposure`: 15.9363 vs median 31.8725 (-50%)
+- 🟡 `risk_safety_score`: 43.1192 vs median 30.2745 (+42%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-exit-and-string-eval-are-high-risk` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | Rulings 2026-12-27..29: perl string eval is high risk, so b.pl probe_bypass's `eval ".."` plants also count here (1 -> 3) |
 | `api-non-function-surfaces` | engine-semantic | [#2729](https://github.com/squid-protocol/gitgalaxy/issues/2729) | — | These languages have no per-function visibility construct at all, so their api rule matches a FILE-level declaration and the corpus plants one per file: css `@property -… |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `container-construct-reads-as-class-start` | engine-semantic | — | — | The SPEC probe program is function-only: 12 probes plus an entry point, no type declarations, so 40 of 46 languages plant class_start 0 and the corpus median is 0 |
@@ -2082,9 +2125,11 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
+- 🟡 `cleanup`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
+| `12481-guaranteed-teardown-opener-is-cleanup` | engine-semantic | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | cleanup contract: the opener of a guaranteed-teardown region counts, so crystal `ensure` and zig `errdefer` now read cleanup 0 -> 1. |
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.zig | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
