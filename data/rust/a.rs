@@ -10,8 +10,8 @@ pub fn probe_globals(env: i32) -> i32 {
 }
 
 pub fn probe_test(kit: i32) -> i32 {
-    assert!(kit > 0);
-    assert_eq!(kit, kit);
+    prop_assert!(kit > 0);
+    prop_assert_eq!(kit, kit);
     kit
 }
 

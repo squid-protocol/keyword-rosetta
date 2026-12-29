@@ -10,8 +10,8 @@ function probe_bypass {
 
 function probe_telemetry {
     param($msg)
-    Write-Verbose $msg
-    Write-Warning $msg
+    Write-Log $msg
+    Write-EventLog $msg
 }
 
 function probe_state {

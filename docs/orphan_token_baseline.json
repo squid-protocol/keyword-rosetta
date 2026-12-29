@@ -31,6 +31,8 @@
   "path-and-extension-modifiers/risk_concurrency",
   "risk-safety-score-decoy-file-shortcircuit/risk_safety_score",
   "secrets-lens-inert-formats/risk_secrets_risk",
+  "solidity-telemetry-stated-absence/telemetry",
+  "sqlite-concurrency-stated-absence/concurrency",
   "string-decoy-unplantable-no-literal-surface/high_risk_execution",
   "visibility-morphology-encapsulation/encapsulation"
  ]

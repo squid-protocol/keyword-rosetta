@@ -25,9 +25,9 @@ global static Integer probeBranch(Integer flag) {
 }
 
 global static Integer probeIo(Integer route) {
-    Http web;
-    HttpRequest req;
-    HttpResponse res;
+    Messaging.sendEmail(route);
+    Messaging.sendEmailMessage(route);
+    web.send(route);
     return route;
 }
 

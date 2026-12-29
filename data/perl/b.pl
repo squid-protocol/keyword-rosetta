@@ -10,8 +10,8 @@ sub probe_bypass {
 
 sub probe_telemetry {
     my ($msg) = @_;
-    Log::Log4perl::info($msg);
-    Mojo::Log::error($msg);
+    $log->info($msg);
+    $log->error($msg);
 }
 
 sub probe_state {

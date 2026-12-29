@@ -11,8 +11,8 @@ probe_bypass:
 	-true
 
 probe_telemetry:
-	$(info first probe)
-	$(info second probe)
+	@logger first probe
+	@logger second probe
 
 COUNTER += 1
 NOTE != echo "plain sudo decoy text"

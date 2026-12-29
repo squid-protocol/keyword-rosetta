@@ -11,7 +11,7 @@ end Probe_Bypass;
 procedure Probe_Telemetry (Msg : Integer) is
 begin
    GNATCOLL.Traces.Trace (Msg);
-   GNATCOLL.Traces.Log (Msg);
+   GNATCOLL.Traces.Increase_Indent (Msg);
 end Probe_Telemetry;
 
 procedure Probe_State (Items : Integer) is
