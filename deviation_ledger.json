@@ -2879,11 +2879,14 @@
         "abap",
         "ada",
         "fsharp",
-        "perl"
+        "makefile",
+        "matlab",
+        "perl",
+        "powershell"
       ],
       "disposition": "engine-semantic",
       "status": "validated",
-      "verdict": "Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints. The corpus planted such forms, so each was RE-PLANTED with a real recording call and the manifest stays 2: abap b.abap BAL_LOG_MSG_ADD / BAL_DB_SAVE (was BAL_LOG_CREATE / CL_BALI_LOG), ada b.adb Log.Info, fsharp b.fs logger.LogInformation / LogError, perl b.pl $log->info / error.",
+      "verdict": "Ruling 2026-12-27: telemetry is a call that records; a logger's setup, type name or factory is not one, and a console write is debug_prints. The corpus planted such forms, so each was RE-PLANTED with a real recording call and the manifest stays 2: abap b.abap BAL_LOG_MSG_ADD / BAL_DB_SAVE (was BAL_LOG_CREATE / CL_BALI_LOG), ada b.adb Log.Info, fsharp b.fs logger.LogInformation / LogError, perl b.pl $log->info / error. Also makefile b.mk logger (was $(info), a console print), matlab b.m log4m.info (was the bare log4m(msg)), powershell b.ps1 Write-Log / Write-EventLog (was Write-Verbose / Write-Warning, diagnostic streams).",
       "upstream_issue": "squid-protocol/gitgalaxy#12170",
       "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
       "validated_at": "2026-12-29",
@@ -3024,6 +3027,52 @@
       "disposition": "engine-semantic",
       "status": "validated",
       "verdict": "cleanup contract: the opener of a guaranteed-teardown region counts, so crystal `ensure` and zig `errdefer` now read cleanup 0 -> 1.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-scheme-console-write-is-not-io",
+      "signal": "io",
+      "languages_seen": [
+        "scheme"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Ruling 2026-12-27: a console write is debug_prints; display / write are io only when they name a port. main.scm probe-io is RE-PLANTED as (write \"ok\" route) and (display \"done\" route), so io stays 3.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-sqlite-integrity-check-is-safety",
+      "signal": "test",
+      "languages_seen": [
+        "sqlite"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "The integrity checks are the engine's own runtime guard (safety), not a test (test contract C1). a.sql's second test plant PRAGMA integrity_check is RE-PLANTED with .testcase two; test stays 2 and safety stays 2.",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
+      "validated_at": "2026-12-29",
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12484"
+    },
+    {
+      "id": "12481-undefined-and-dropped-pcall",
+      "signal": "safety_bypasses",
+      "languages_seen": [
+        "haskell",
+        "lua"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "Rulings 2026-12-27..28: haskell undefined raises, so it is panics_and_aborts, and a lua pcall whose result is dropped swallows the error, so it is a safety bypass. haskell b.hs is RE-PLANTED with fromJust (head shape) (bypass stays 2); lua a.lua keeps the pcall result (local ok = pcall(value)), so bypass stays 0 and safety 2.",
       "upstream_issue": "squid-protocol/gitgalaxy#12170",
       "investigated_by": "claude-sonnet-5-6 (gitgalaxy#12481 rosetta re-bless)",
       "validated_at": "2026-12-29",

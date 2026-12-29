@@ -13,7 +13,7 @@ function probe_test(kit)
 end
 
 function probe_safety(value)
-  pcall(value)
+  local ok = pcall(value)
   xpcall(value)
   return value
 end
