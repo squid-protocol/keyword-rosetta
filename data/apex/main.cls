@@ -25,9 +25,9 @@ global static Integer probeBranch(Integer flag) {
 }
 
 global static Integer probeIo(Integer route) {
-    Http web;
-    HttpRequest req;
-    HttpResponse res;
+    Account first = [SELECT Id FROM Account];
+    Account second = [SELECT Id FROM Contact];
+    Account third = [SELECT Id FROM Lead];
     return route;
 }
 

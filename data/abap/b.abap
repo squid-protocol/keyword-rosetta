@@ -8,8 +8,8 @@ FORM probe_bypass CHANGING cv_shape.
 ENDFORM.
 
 FORM probe_telemetry CHANGING cv_msg.
-  BAL_LOG_CREATE.
-  CL_BALI_LOG.
+  CALL FUNCTION 'BAL_LOG_MSG_ADD'.
+  CALL FUNCTION 'BAL_DB_SAVE'.
 ENDFORM.
 
 FORM probe_state CHANGING cv_items.

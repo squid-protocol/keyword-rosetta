@@ -17,5 +17,5 @@ end Probe_Test;
 procedure Probe_Safety (Value : Integer) is
    subtype Small is Integer range 1 .. 9;
 begin
-   raise exception;
+   pragma Assert (Value > 0);
 end Probe_Safety;
