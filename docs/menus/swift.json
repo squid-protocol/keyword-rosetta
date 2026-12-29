@@ -34,9 +34,7 @@
       "guard",
       "switch",
       "while",
-      "repeat",
-      "break",
-      "continue"
+      "repeat"
     ],
     "pattern_defined": true
   },
@@ -132,7 +130,9 @@
       "AnyCancellable",
       "ObservableObject",
       "Observation",
-      "@Published"
+      "@Published",
+      "DistributedNotificationCenter",
+      "NotificationQueue"
     ],
     "pattern_defined": true
   },
@@ -230,16 +230,17 @@
       "UserDefaults",
       "CoreData",
       "SwiftData",
-      "NWConnection"
+      "NWConnection",
+      "URLSession.shared"
     ],
     "pattern_defined": true
   },
   "ipc_rpc_bridges": {
     "core": false,
     "keywords": [
-      "URLSession",
       "NSXPCConnection",
-      "NotificationCenter"
+      "NotificationCenter",
+      "@_silgen_name"
     ],
     "pattern_defined": true
   },
@@ -372,19 +373,13 @@
     "keywords": [
       "simd",
       "Accelerate",
-      "Double",
-      "Float",
-      "Float16",
-      "CGFloat",
       "Decimal",
+      "NSDecimalNumber",
       "CoreML",
       "CreateML",
       "vDSP",
-      "sqrt",
-      "pow",
-      "sin",
-      "cos",
-      "tan"
+      "vForce",
+      "BNNS"
     ],
     "pattern_defined": true
   },
@@ -436,6 +431,8 @@
   "structural_boundaries": {
     "core": false,
     "keywords": [
+      "break",
+      "continue",
       "func",
       "init",
       "subscript",
@@ -549,7 +546,9 @@
       "NSWindow",
       "@State",
       "@Binding",
-      "@Environment"
+      "@Environment",
+      "@ObservedObject",
+      "@FocusState"
     ],
     "pattern_defined": true
   }

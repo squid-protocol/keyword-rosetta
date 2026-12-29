@@ -193,17 +193,7 @@
   },
   "ipc_rpc_bridges": {
     "core": false,
-    "keywords": [
-      "fork",
-      "pipe",
-      "shmget",
-      "shmat",
-      "mmap",
-      "socket",
-      "bind",
-      "listen",
-      "accept"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "listeners": {
@@ -316,17 +306,7 @@
   "scientific": {
     "core": false,
     "keywords": [
-      "math.h",
-      "tgmath.h",
-      "complex.h",
-      "dgemm",
-      "sin",
-      "cos",
-      "tan",
-      "exp",
-      "log",
-      "sqrt",
-      "complex"
+      "dgemm"
     ],
     "pattern_defined": true
   },
@@ -414,12 +394,7 @@
   },
   "thread_sleeps": {
     "core": false,
-    "keywords": [
-      "sleep",
-      "usleep",
-      "nanosleep",
-      "thrd_sleep"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "time_date_logic": {

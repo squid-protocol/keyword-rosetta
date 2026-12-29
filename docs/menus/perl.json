@@ -32,10 +32,6 @@
       "foreach",
       "given",
       "when",
-      "next",
-      "last",
-      "redo",
-      "continue",
       "default"
     ],
     "pattern_defined": true
@@ -221,7 +217,6 @@
       "emit",
       "once",
       "unsubscribe",
-      "catch",
       "Mojo::EventEmitter",
       "AnyEvent->condvar"
     ],
@@ -331,12 +326,12 @@
       "syswrite",
       "opendir",
       "DBI->connect",
-      "Mojo::UserAgent",
-      "HTTP::Tiny",
-      "LWP::UserAgent",
       "socket",
       "connect",
-      "bind"
+      "bind",
+      "Mojo::UserAgent",
+      "HTTP::Tiny",
+      "LWP::UserAgent"
     ],
     "pattern_defined": true
   },
@@ -432,7 +427,8 @@
       "tie",
       "untie",
       "bless",
-      "overload"
+      "overload",
+      "caller"
     ],
     "pattern_defined": true
   },
@@ -453,7 +449,8 @@
       "finally",
       "defer",
       "isa",
-      "DOES"
+      "DOES",
+      "defined"
     ],
     "pattern_defined": true
   },
@@ -461,7 +458,8 @@
     "core": true,
     "keywords": [
       "no strict",
-      "no warnings"
+      "no warnings",
+      "no autodie"
     ],
     "pattern_defined": true
   },
@@ -472,17 +470,7 @@
       "Math::BigInt",
       "Math::BigFloat",
       "Math::Complex",
-      "PDL",
-      "sin",
-      "cos",
-      "exp",
-      "log",
-      "sqrt",
-      "atan2",
-      "abs",
-      "int",
-      "rand",
-      "srand"
+      "PDL"
     ],
     "pattern_defined": true
   },
@@ -541,7 +529,10 @@
       "true",
       "false",
       "await",
-      "goto"
+      "goto",
+      "next",
+      "last",
+      "redo"
     ],
     "pattern_defined": true
   },
@@ -556,11 +547,7 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "Log::Log4perl",
-      "Log::Any",
-      "Mojo::Log"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {
@@ -583,7 +570,9 @@
   },
   "thread_sleeps": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "cond_timedwait"
+    ],
     "pattern_defined": true
   },
   "time_date_logic": {

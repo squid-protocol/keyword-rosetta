@@ -133,11 +133,7 @@
   },
   "events": {
     "core": false,
-    "keywords": [
-      "dispatchEvent",
-      "EventEmitter",
-      "EventTarget"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "exfiltration_camouflage": {
@@ -303,12 +299,7 @@
   },
   "panics_and_aborts": {
     "core": false,
-    "keywords": [
-      "throw",
-      "fatalError",
-      "abort",
-      "process.exit"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "planned_debt": {
@@ -387,8 +378,7 @@
   "scientific": {
     "core": false,
     "keywords": [
-      "gl-matrix",
-      "random"
+      "gl-matrix"
     ],
     "pattern_defined": true
   },
@@ -414,7 +404,9 @@
       "getStaticProps",
       "generateStaticParams",
       "LoaderFunction",
-      "ActionFunction"
+      "ActionFunction",
+      "getInitialProps",
+      "hydrateRoot"
     ],
     "pattern_defined": true
   },
@@ -490,9 +482,9 @@
   "time_date_logic": {
     "core": false,
     "keywords": [
-      "Date.now",
       "new Date",
-      "performance.now"
+      "performance.now",
+      "process.hrtime"
     ],
     "pattern_defined": true
   },

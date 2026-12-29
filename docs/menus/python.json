@@ -407,14 +407,7 @@
   },
   "ssr_boundaries": {
     "core": false,
-    "keywords": [
-      "render_template",
-      "HttpResponse",
-      "JSONResponse",
-      "TemplateResponse",
-      "WSGIApplication",
-      "ASGIApplication"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "state_mutation": {
@@ -464,7 +457,8 @@
       "pytest",
       "TestCase",
       "fixture",
-      "patch"
+      "patch",
+      "Mock"
     ],
     "pattern_defined": true
   },

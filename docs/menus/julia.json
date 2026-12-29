@@ -34,10 +34,7 @@
       "elseif",
       "else",
       "for",
-      "while",
-      "try",
-      "catch",
-      "finally"
+      "while"
     ],
     "pattern_defined": true
   },
@@ -68,12 +65,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "Channel",
-      "pmap",
-      "remotecall",
-      "Distributed"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -198,11 +190,7 @@
   },
   "io": {
     "core": true,
-    "keywords": [
-      "stdin",
-      "stdout",
-      "stderr"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ipc_rpc_bridges": {
@@ -399,12 +387,16 @@
   },
   "test": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "@patch"
+    ],
     "pattern_defined": true
   },
   "test_skip": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "@test_skip"
+    ],
     "pattern_defined": true
   },
   "thread_sleeps": {

@@ -5,7 +5,6 @@
   "batch-profile-calls-and-labels-only/encapsulation",
   "batch4-dual-keyword-overlaps/globals",
   "batch4-dual-keyword-overlaps/safety_bypasses",
-  "batch5-tier2-morphology-shapes/branch",
   "batch5-tier2-morphology-shapes/doc",
   "bms-declarative-screen-morphology/encapsulation",
   "bms-maps-have-no-invocation-by-name/risk_documentation",
@@ -15,7 +14,6 @@
   "encapsulation-ratio-tracks-unplanted-local-declarations/encapsulation_ratio",
   "encapsulation-scope-is-not-visibility/encapsulation",
   "fortran-common-globals-safety-dual-classification/globals",
-  "function-body-length-morphology/func_internal_density",
   "haskell-caf-bindings-count-as-functions/args",
   "haskell-caf-bindings-count-as-functions/func_start",
   "hlasm-stated-absences/encapsulation",
@@ -31,8 +29,6 @@
   "path-and-extension-modifiers/risk_concurrency",
   "risk-safety-score-decoy-file-shortcircuit/risk_safety_score",
   "secrets-lens-inert-formats/risk_secrets_risk",
-  "solidity-telemetry-stated-absence/telemetry",
-  "sqlite-concurrency-stated-absence/concurrency",
   "string-decoy-unplantable-no-literal-surface/high_risk_execution",
   "visibility-morphology-encapsulation/encapsulation"
  ]

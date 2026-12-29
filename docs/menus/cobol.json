@@ -62,7 +62,8 @@
     "keywords": [
       "CLOSE",
       "FREE",
-      "DELETE"
+      "DELETE",
+      "free"
     ],
     "pattern_defined": true
   },
@@ -229,7 +230,7 @@
     "core": false,
     "keywords": [
       "ALLOCATE",
-      "FREE"
+      "EXEC CICS GETMAIN"
     ],
     "pattern_defined": true
   },
@@ -241,9 +242,7 @@
   "panics_and_aborts": {
     "core": false,
     "keywords": [
-      "STOP RUN",
       "EXIT PROGRAM",
-      "GOBACK",
       "EXEC CICS ABEND"
     ],
     "pattern_defined": true
@@ -303,7 +302,12 @@
     "keywords": [
       "DECLARATIVES",
       "VALIDATE",
-      "CHECK"
+      "CHECK",
+      "SIZE ERROR",
+      "OVERFLOW",
+      "EXCEPTION",
+      "INVALID KEY",
+      "AT END"
     ],
     "pattern_defined": true
   },
@@ -316,7 +320,9 @@
       "ANY LENGTH",
       "OMITTED",
       "EXEC CICS IGNORE CONDITION",
-      "NOHANDLE"
+      "NOHANDLE",
+      "WITH UR",
+      "SKIP LOCKED DATA"
     ],
     "pattern_defined": true
   },
@@ -328,13 +334,13 @@
   "serialization_parsing": {
     "core": false,
     "keywords": [
-      "UNSTRING",
-      "STRING",
       "JSON PARSE",
       "JSON GENERATE",
       "XML PARSE",
       "XML GENERATE",
-      "EXEC CICS TRANSFORM"
+      "EXEC CICS TRANSFORM",
+      "XMLPARSE",
+      "XMLSERIALIZE"
     ],
     "pattern_defined": true
   },

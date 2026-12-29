@@ -360,7 +360,6 @@
       "bin",
       "hex",
       "oct",
-      "abs",
       "sin",
       "cos",
       "tan"

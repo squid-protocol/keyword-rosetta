@@ -66,15 +66,7 @@
     "core": false,
     "keywords": [
       "async",
-      "await",
-      "Future",
-      "Stream",
-      "Isolate",
-      "ReceivePort",
-      "SendPort",
-      "Completer",
-      "Timer",
-      "StreamSubscription"
+      "await"
     ],
     "pattern_defined": true
   },
@@ -203,10 +195,7 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [
-      "exit",
-      "Process.killPid"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "immutability_locks": {
@@ -269,7 +258,6 @@
       "ffi.Allocator",
       "malloc.allocate",
       "calloc.allocate",
-      "malloc.free",
       "Arena"
     ],
     "pattern_defined": true
@@ -283,10 +271,7 @@
     "core": false,
     "keywords": [
       "throw",
-      "rethrow",
-      "exit",
-      "exitCode",
-      "Process.killPid"
+      "rethrow"
     ],
     "pattern_defined": true
   },
@@ -373,10 +358,6 @@
   "scientific": {
     "core": false,
     "keywords": [
-      "math.sin",
-      "math.cos",
-      "math.sqrt",
-      "math.pi",
       "Float64List",
       "Float32List",
       "Int32List",
@@ -422,7 +403,8 @@
       "RequestContext",
       "Handler",
       "Serve",
-      "renderHtml"
+      "renderHtml",
+      "@client"
     ],
     "pattern_defined": true
   },
@@ -495,12 +477,7 @@
   },
   "time_date_logic": {
     "core": false,
-    "keywords": [
-      "DateTime.now",
-      "Timer.run",
-      "Timer.periodic",
-      "Stopwatch"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ui_framework": {

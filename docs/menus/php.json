@@ -32,8 +32,6 @@
       "for",
       "while",
       "do",
-      "break",
-      "continue",
       "match"
     ],
     "pattern_defined": true
@@ -225,15 +223,7 @@
   },
   "ipc_rpc_bridges": {
     "core": false,
-    "keywords": [
-      "shell_exec",
-      "exec",
-      "system",
-      "passthru",
-      "proc_open",
-      "curl_exec",
-      "fsockopen"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "listeners": {
@@ -315,7 +305,8 @@
       "preg_match",
       "preg_replace",
       "preg_split",
-      "preg_filter"
+      "preg_filter",
+      "preg_grep"
     ],
     "pattern_defined": true
   },
@@ -348,22 +339,7 @@
   },
   "scientific": {
     "core": false,
-    "keywords": [
-      "bcadd",
-      "bcsub",
-      "bcmul",
-      "bcdiv",
-      "gmp_add",
-      "gmp_mul",
-      "abs",
-      "cos",
-      "sin",
-      "tan",
-      "sqrt",
-      "log",
-      "exp",
-      "pow"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "serialization_parsing": {
@@ -392,12 +368,7 @@
   },
   "ssr_boundaries": {
     "core": false,
-    "keywords": [
-      "Response",
-      "JsonResponse",
-      "HtmlResponse",
-      "RedirectResponse"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "state_mutation": {
@@ -427,7 +398,9 @@
       "extends",
       "clone",
       "new",
-      "goto"
+      "goto",
+      "break",
+      "continue"
     ],
     "pattern_defined": true
   },
@@ -464,12 +437,7 @@
   },
   "thread_sleeps": {
     "core": false,
-    "keywords": [
-      "sleep",
-      "usleep",
-      "time_nanosleep",
-      "time_sleep_until"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "time_date_logic": {

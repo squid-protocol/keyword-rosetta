@@ -31,10 +31,7 @@
       "foreach",
       "while",
       "do",
-      "continue",
-      "break",
-      "yield return",
-      "yield break"
+      "yield return"
     ],
     "pattern_defined": true
   },
@@ -118,7 +115,6 @@
     "core": false,
     "keywords": [
       "EventHandler",
-      "Invoke",
       "Raise",
       "MediatR",
       "INotification",
@@ -220,7 +216,6 @@
     "core": false,
     "keywords": [
       "Process.Start",
-      "NamedPipeServerStream",
       "ChannelFactory",
       "GrpcChannel"
     ],
@@ -307,7 +302,6 @@
       "stackalloc",
       "Unsafe.AsPointer",
       "IntPtr",
-      "UIntPtr",
       "nint",
       "nuint"
     ],
@@ -354,11 +348,18 @@
   "scientific": {
     "core": false,
     "keywords": [
+      "Matrix3x2",
       "Matrix4x4",
+      "Quaternion",
       "Random",
       "Complex",
+      "BigInteger",
       "Tensor",
-      "TensorPrimitives"
+      "TensorPrimitives",
+      "DenseMatrix",
+      "SparseMatrix",
+      "DenseVector",
+      "SparseVector"
     ],
     "pattern_defined": true
   },
@@ -386,11 +387,7 @@
   },
   "ssr_boundaries": {
     "core": false,
-    "keywords": [
-      "RenderFragment",
-      "ComponentBase",
-      "IViewComponentResult"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "state_mutation": {
@@ -403,6 +400,8 @@
     "keywords": [
       "var",
       "return",
+      "break",
+      "continue",
       "class",
       "interface",
       "struct",
@@ -447,12 +446,7 @@
   },
   "thread_sleeps": {
     "core": false,
-    "keywords": [
-      "sleep",
-      "delay",
-      "Task.Delay",
-      "Thread.Sleep"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "time_date_logic": {

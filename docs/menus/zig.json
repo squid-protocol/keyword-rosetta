@@ -50,16 +50,15 @@
       "deinit",
       "free",
       "destroy",
-      "allocator.free"
+      "allocator.free",
+      "defer",
+      "errdefer"
     ],
     "pattern_defined": true
   },
   "concurrency": {
     "core": false,
     "keywords": [
-      "std.Thread",
-      "std.Thread.Mutex",
-      "std.Thread.RwLock",
       "std.atomic",
       "suspend",
       "resume",
@@ -103,7 +102,8 @@
       "@intCast",
       "@alignCast",
       "@bitCast",
-      "@as"
+      "@as",
+      "@truncate"
     ],
     "pattern_defined": true
   },
@@ -216,7 +216,6 @@
     "keywords": [
       "std.mem.Allocator",
       "allocator.alloc",
-      "allocator.free",
       "allocator.create",
       "ArenaAllocator",
       "c_allocator",
@@ -232,7 +231,8 @@
   "panics_and_aborts": {
     "core": false,
     "keywords": [
-      "@panic"
+      "@panic",
+      "@trap"
     ],
     "pattern_defined": true
   },
@@ -281,7 +281,10 @@
       "@typeInfo",
       "@compileLog",
       "@hasDecl",
-      "@hasField"
+      "@hasField",
+      "@field",
+      "@typeName",
+      "@FieldType"
     ],
     "pattern_defined": true
   },
@@ -306,25 +309,26 @@
       "@alignCast",
       "@bitCast",
       "@truncate",
-      "@enumFromInt"
+      "@enumFromInt",
+      "@constCast",
+      "@volatileCast",
+      "@ptrFromInt"
     ],
     "pattern_defined": true
   },
   "scientific": {
     "core": false,
     "keywords": [
-      "std.math",
-      "f16",
-      "f32",
-      "f64",
-      "f80",
-      "f128",
       "@Vector",
       "@sqrt",
       "@sin",
       "@cos",
       "@splat",
-      "@reduce"
+      "@reduce",
+      "@tan",
+      "@exp2",
+      "@log",
+      "@mulAdd"
     ],
     "pattern_defined": true
   },
@@ -383,37 +387,24 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "Mutex",
-      "RwLock",
-      "Semaphore",
-      "lock",
-      "unlock"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "std.log.scoped"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {
     "core": true,
     "keywords": [
-      "std.testing.expect",
-      "std.testing.expectEqual"
+      "std.testing"
     ],
     "pattern_defined": true
   },
   "test_skip": {
     "core": false,
-    "keywords": [
-      "std.testing.expect",
-      "assume",
-      "expectError"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "thread_sleeps": {

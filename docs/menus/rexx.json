@@ -165,9 +165,7 @@
   },
   "panics_and_aborts": {
     "core": false,
-    "keywords": [
-      "EXIT"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "planned_debt": {

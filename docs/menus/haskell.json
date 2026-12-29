@@ -24,8 +24,6 @@
   "bitwise_ops": {
     "core": false,
     "keywords": [
-      "shift",
-      "rotate",
       "xor",
       "complement",
       "testBit",
@@ -61,9 +59,16 @@
       "hClose",
       "close",
       "free",
-      "bracket",
+      "bracket_",
+      "bracketOnError",
       "finally",
-      "onException"
+      "onException",
+      "removeFile",
+      "removeDirectory",
+      "removePathForcibly",
+      "finalizeForeignPtr",
+      "withFile",
+      "withBinaryFile"
     ],
     "pattern_defined": true
   },
@@ -80,16 +85,14 @@
   "concurrency": {
     "core": false,
     "keywords": [
-      "forkIO",
-      "forkOS",
       "async",
+      "withAsync",
       "wait",
       "cancel",
-      "MVar",
-      "TVar",
-      "STM",
       "atomically",
-      "threadDelay"
+      "race_",
+      "registerDelay",
+      "registerTimeout"
     ],
     "pattern_defined": true
   },
@@ -147,7 +150,12 @@
       "accumE",
       "conduit",
       "Pipes",
-      "Stream"
+      "Stream",
+      "openConnection",
+      "openChannel",
+      "publishMsg",
+      "newProducer",
+      "produceMessage"
     ],
     "pattern_defined": true
   },
@@ -161,7 +169,12 @@
       "floor",
       "ceiling",
       "truncate",
-      "round"
+      "round",
+      "castPtr",
+      "castFunPtr",
+      "castForeignPtr",
+      "castFunPtrToPtr",
+      "castPtrToFunPtr"
     ],
     "pattern_defined": true
   },
@@ -235,7 +248,8 @@
       "die",
       "exitWith",
       "exitFailure",
-      "exitSuccess"
+      "exitSuccess",
+      "exitImmediately"
     ],
     "pattern_defined": true
   },
@@ -253,19 +267,38 @@
       "hGetContents",
       "hGetLine",
       "hGetChar",
-      "hPutStr",
-      "hPutStrLn",
-      "putStrLn",
-      "putStr",
+      "hGet",
+      "hGetBuf",
+      "hPutBuf",
       "getContents",
       "interact",
       "openFile",
+      "openBinaryFile",
       "withFile",
+      "withBinaryFile",
       "getLine",
       "getChar",
       "Socket",
       "Connection",
-      "runDB"
+      "runDB",
+      "createDirectory",
+      "listDirectory",
+      "getDirectoryContents",
+      "doesFileExist",
+      "doesDirectoryExist",
+      "doesPathExist",
+      "getFileSize",
+      "copyFile",
+      "renameFile",
+      "renameDirectory",
+      "renamePath",
+      "sendAll",
+      "sendMany",
+      "httpLbs",
+      "httpLBS",
+      "httpBS",
+      "httpJSON",
+      "httpNoBody"
     ],
     "pattern_defined": true
   },
@@ -317,8 +350,18 @@
     "keywords": [
       "throw",
       "throwIO",
+      "throwSTM",
       "panic",
-      "error"
+      "error",
+      "ioError",
+      "exitWith",
+      "die",
+      "assertFailure",
+      "expectationFailure",
+      "exitImmediately",
+      "exitFailure",
+      "exitSuccess",
+      "undefined"
     ],
     "pattern_defined": true
   },
@@ -390,7 +433,19 @@
       "QuasiQuotes",
       "TypeFamilies",
       "GHC.Generics",
-      "Generic"
+      "Generic",
+      "typeOf",
+      "typeRep",
+      "typeRepTyCon",
+      "eqT",
+      "gcast",
+      "fromDynamic",
+      "toDyn",
+      "dynTypeRep",
+      "toConstr",
+      "dataTypeOf",
+      "reify",
+      "reifyInstances"
     ],
     "pattern_defined": true
   },
@@ -408,25 +463,31 @@
     "keywords": [
       "try",
       "catch",
-      "mask",
-      "fromMaybe"
+      "mask_",
+      "uninterruptibleMask_",
+      "fromMaybe",
+      "fromRight",
+      "fromLeft",
+      "catches",
+      "catchJust",
+      "handleJust",
+      "tryJust",
+      "catchAny",
+      "handleAny",
+      "tryAny",
+      "catchIO",
+      "setUncaughtExceptionHandler"
     ],
     "pattern_defined": true
   },
   "safety_bypasses": {
     "core": true,
     "keywords": [
-      "unsafePerformIO",
-      "unsafeCoerce",
-      "error",
-      "undefined",
       "fromJust",
       "head",
       "tail",
       "init",
-      "last",
-      "throw",
-      "unsafeFixIO"
+      "last"
     ],
     "pattern_defined": true
   },
@@ -442,12 +503,22 @@
       "ad",
       "grad",
       "jacobian",
-      "sin",
-      "cos",
-      "tan",
+      "sinh",
+      "cosh",
+      "tanh",
+      "atan2",
       "exp",
       "log",
-      "pi"
+      "logBase",
+      "sqrt",
+      "pi",
+      "approxRational",
+      "randomR",
+      "randomRs",
+      "randomRIO",
+      "randomIO",
+      "uniformR",
+      "uniformRM"
     ],
     "pattern_defined": true
   },
@@ -551,14 +622,19 @@
   "telemetry": {
     "core": true,
     "keywords": [
-      "logDebug",
-      "logInfo",
-      "logWarn",
-      "logError",
-      "logOther",
-      "katip",
-      "MonadLogger",
-      "LoggerT"
+      "logWithoutLoc",
+      "logFM",
+      "logTM",
+      "logMsg",
+      "incCounter",
+      "addCounter",
+      "setGauge",
+      "incGauge",
+      "decGauge",
+      "addGauge",
+      "subGauge",
+      "inSpan",
+      "recordException"
     ],
     "pattern_defined": true
   },
@@ -568,9 +644,13 @@
       "hspec",
       "QuickCheck",
       "assertEqual",
-      "shouldBe",
+      "assertBool",
+      "assertFailure",
+      "assertString",
+      "expectationFailure",
       "testGroup",
-      "testCase"
+      "testCase",
+      "testProperty"
     ],
     "pattern_defined": true
   },
@@ -588,7 +668,9 @@
   "thread_sleeps": {
     "core": false,
     "keywords": [
-      "threadDelay"
+      "threadDelay",
+      "registerDelay",
+      "registerTimeout"
     ],
     "pattern_defined": true
   },
@@ -598,8 +680,7 @@
       "getCurrentTime",
       "diffUTCTime",
       "addUTCTime",
-      "System.Time",
-      "threadDelay"
+      "System.Time"
     ],
     "pattern_defined": true
   },

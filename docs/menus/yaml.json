@@ -33,7 +33,10 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "nohup",
+      "wait"
+    ],
     "pattern_defined": true
   },
   "dead_code": {
@@ -44,8 +47,8 @@
   "debug_prints": {
     "core": false,
     "keywords": [
-      "echo",
-      "printf"
+      "env",
+      "printenv"
     ],
     "pattern_defined": true
   },
@@ -123,7 +126,12 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "exec",
+      "eval",
+      "mkfs",
+      "exit"
+    ],
     "pattern_defined": true
   },
   "immutability_locks": {
@@ -143,7 +151,22 @@
       "curl",
       "apt-get",
       "apk",
-      "yum"
+      "yum",
+      "touch",
+      "cat",
+      "cp",
+      "mv",
+      "mkdir",
+      "ln",
+      "tee",
+      "scp",
+      "rsync",
+      "nc",
+      "ncat",
+      "mktemp",
+      "dd",
+      "unzip",
+      "tar"
     ],
     "pattern_defined": true
   },
@@ -236,7 +259,16 @@
   "test": {
     "core": true,
     "keywords": [
-      "pytest"
+      "pytest",
+      "jest",
+      "vitest",
+      "mocha",
+      "karma",
+      "rspec",
+      "phpunit",
+      "ctest",
+      "tox",
+      "nosetests"
     ],
     "pattern_defined": true
   },

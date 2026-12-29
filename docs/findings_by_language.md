@@ -12,20 +12,20 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [acs](#acs) | 4 | 0 | 7 | 4 | #5782 |
 | [ada](#ada) | 6 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
 | [agc_assembly](#agc_assembly) | 5 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
-| [apex](#apex) | 3 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
+| [apex](#apex) | 4 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
 | [assembly](#assembly) | 1 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
 | [batch](#batch) | 15 | 0 | 24 | 3 | #3264 |
 | [bms](#bms) | 6 | 0 | 16 | 7 | #2503 #2505 #3077 |
 | [c](#c) | 1 | 1 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
-| [clist](#clist) | 10 | 2 | 7 | 2 | — |
+| [clist](#clist) | 10 | 1 | 7 | 2 | — |
 | [cobol](#cobol) | 1 | 1 | 0 | 22 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
 | [cpp](#cpp) | 1 | 1 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
-| [crystal](#crystal) | 7 | 1 | 0 | 6 | #2772 #2817 #9659 |
+| [crystal](#crystal) | 7 | 2 | 0 | 6 | #2772 #2817 #9659 |
 | [csd](#csd) | 6 | 0 | 16 | 7 | #10245 #2503 #2505 #3077 #3251 |
 | [csharp](#csharp) | 6 | 0 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
 | [css](#css) | 5 | 3 | 5 | 21 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 #9659 |
 | [dart](#dart) | 1 | 0 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
-| [db2_sql](#db2_sql) | 10 | 1 | 1 | 8 | #2511 #2655 #2730 #2866 #9659 |
+| [db2_sql](#db2_sql) | 13 | 1 | 1 | 8 | #2511 #2655 #2730 #2866 #9659 |
 | [dockerfile](#dockerfile) | 4 | 4 | 1 | 22 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 #9659 |
 | [embedded_python](#embedded_python) | 8 | 0 | 0 | 16 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 #9659 |
 | [fortran](#fortran) | 1 | 2 | 0 | 16 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 #9659 |
@@ -38,20 +38,20 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [html](#html) | 10 | 4 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
 | [java](#java) | 1 | 1 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
 | [javascript](#javascript) | 2 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
-| [jcl](#jcl) | 3 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
+| [jcl](#jcl) | 11 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
 | [kotlin](#kotlin) | 1 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
 | [livecode](#livecode) | 1 | 0 | 0 | 14 | #12095 #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
-| [lua](#lua) | 1 | 0 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
+| [lua](#lua) | 1 | 2 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
 | [m4](#m4) | 1 | 1 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
 | [makefile](#makefile) | 4 | 0 | 2 | 20 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
 | [markdown](#markdown) | 9 | 0 | 28 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
 | [matlab](#matlab) | 1 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
 | [mlir](#mlir) | 14 | 0 | 28 | 3 | #3264 |
 | [objective-c](#objective-c) | 1 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
-| [perl](#perl) | 6 | 1 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
+| [perl](#perl) | 7 | 0 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
 | [php](#php) | 1 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
 | [pli](#pli) | 1 | 0 | 0 | 3 | #9659 |
-| [postgresql](#postgresql) | 5 | 1 | 1 | 7 | #2655 #2730 #2866 #9659 |
+| [postgresql](#postgresql) | 7 | 2 | 1 | 7 | #2655 #2730 #2866 #9659 |
 | [powershell](#powershell) | 3 | 0 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
 | [python](#python) | 7 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
 | [rexx](#rexx) | 2 | 1 | 2 | 4 | #2503 #2504 #2730 |
@@ -60,14 +60,14 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | [scala](#scala) | 1 | 0 | 0 | 11 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
 | [scheme](#scheme) | 1 | 0 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
 | [shell](#shell) | 1 | 0 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
-| [solidity](#solidity) | 1 | 0 | 2 | 12 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
-| [sqlite](#sqlite) | 10 | 2 | 3 | 19 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
+| [solidity](#solidity) | 1 | 0 | 3 | 13 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
+| [sqlite](#sqlite) | 10 | 2 | 3 | 20 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
 | [swift](#swift) | 6 | 0 | 0 | 15 | #12170 #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
 | [tcl](#tcl) | 1 | 0 | 0 | 11 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
 | [typescript](#typescript) | 1 | 1 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
 | [yacc](#yacc) | 6 | 0 | 2 | 11 | #2644 #2689 #2729 #2770 #9659 |
-| [yaml](#yaml) | 3 | 1 | 1 | 17 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
-| [zig](#zig) | 1 | 0 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
+| [yaml](#yaml) | 3 | 3 | 1 | 17 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
+| [zig](#zig) | 1 | 1 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
 | [zscript](#zscript) | 2 | 0 | 5 | 4 | — |
 
 ## abap
@@ -191,6 +191,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `cog_raw`: 0.055 vs median 0.0205 (+168%)
+- 🔴 `io`: 5 vs median 3 (+67%)
 - 🔴 `risk_cognitive_load`: 2.14335 vs median 1.29535 (+65%)
 - 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
@@ -358,7 +359,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `risk_dead_code`: 85.5756 vs median 5.78688 (+1379%)
 - 🔴 `risk_state_flux`: 11.9502 vs median 7.75065 (+54%)
 - 🔴 `risk_tech_debt`: 82.9728 vs median 29.8779 (+178%)
-- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `state_mutation`: 3 vs median 2 (+50%)
 
 **Not expressible as measured (n/a):** `class_start`, `classes_found`, `dependency_links`, `import`, `risk_api_exposure`, `risk_concurrency`, `test`
@@ -461,6 +461,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `risk_state_flux`: 36.9502 vs median 7.75065 (+377%)
 - 🔴 `state_mutation`: 9 vs median 2 (+350%)
 - 🟡 `betweenness_score`: 0.05 vs median 0.0833335 (-40%)
+- 🟡 `cleanup`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -626,13 +627,16 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `avg_func_args`: 5 vs median 1 (+400%)
 - 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
 - 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
+- 🔴 `cog_raw`: 0.0345 vs median 0.0205 (+68%)
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
+- 🔴 `risk_safety_score`: 53.8311 vs median 29.1969 (+84%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
+- 🔴 `state_mutation`: 6 vs median 2 (+200%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
@@ -1106,9 +1110,17 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
+- 🔴 `avg_func_complexity`: 0.520833 vs median 0.1875 (+178%)
+- 🔴 `branch`: 7 vs median 3 (+133%)
+- 🔴 `cog_raw`: 0.0605 vs median 0.0205 (+195%)
+- 🔴 `func_complexity_gini`: 0.354167 vs median 0.1875 (+89%)
+- 🔴 `func_internal_density`: 0.0434028 vs median 0.015625 (+178%)
+- 🔴 `max_func_complexity`: 1.25 vs median 0.75 (+67%)
 - 🔴 `raw_arch_api`: 0.25 vs median 3 (-92%)
 - 🔴 `risk_api_exposure`: 0.88145 vs median 31.8725 (-97%)
+- 🔴 `risk_cognitive_load`: 4.8609 vs median 1.29535 (+275%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
+- 🔴 `safety`: 4 vs median 2 (+100%)
 - 🟡 `dependency_links`: 4 vs median 3 (+33%)
 - 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
@@ -1218,6 +1230,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
+- 🟡 `risk_safety_score`: 41.1615 vs median 29.1969 (+41%)
+- 🟡 `safety_bypasses`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1448,10 +1462,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
 - 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
 - 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
+- 🔴 `high_risk_execution`: 5 vs median 2 (+150%)
 - 🔴 `popularity`: 0 vs median 0.75 (-100%)
 - 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
-- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1534,10 +1548,13 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `avg_func_args`: 3 vs median 1 (+200%)
+- 🔴 `cog_raw`: 0.04825 vs median 0.0205 (+135%)
 - 🔴 `raw_arch_api`: 0 vs median 3 (-100%)
 - 🔴 `risk_api_exposure`: 0 vs median 31.8725 (-100%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 - 🔴 `risk_state_flux`: 0 vs median 7.75065 (-100%)
+- 🔴 `state_mutation`: 4 vs median 2 (+100%)
+- 🟡 `risk_cognitive_load`: 1.94178 vs median 1.29535 (+50%)
 - 🟡 `risk_tech_debt`: 20.4394 vs median 29.8779 (-32%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
@@ -1827,7 +1844,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 - 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
 
-**Not expressible as measured (n/a):** `io`, `risk_concurrency`
+**Not expressible as measured (n/a):** `io`, `risk_concurrency`, `telemetry`
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
@@ -1839,6 +1856,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `no-async-construct-concurrency` | intended-morphology | — | — | No async-execution construct exists in these languages, per-language: css -- declarative styling; animations/transitions are declarative timelines the renderer schedules… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
+| `solidity-telemetry-stated-absence` | intended-morphology | — | (notes) | solidity.py (gitgalaxy#12484, Part of gitgalaxy#12170) sets telemetry to None for a language reason, not an engine gap |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `ownership-contract-2882` | upstream-bug | [#2882](https://github.com/squid-protocol/gitgalaxy/issues/2882) | — | The ownership rule had no stated contract; its one open-defect cell (solidity 4 vs 1) was the rule reading the `// SPDX-License-Identifier:` line -- a license identifier… |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
@@ -1885,6 +1903,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
 | `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
+| `sqlite-concurrency-stated-absence` | intended-morphology | — | (notes) | sqlite.py (gitgalaxy#12484, Part of gitgalaxy#12170) sets concurrency to None for a language reason, not an engine gap |
 | `sqlite-dot-read-dual-import-io` | keyword-overlap | [#2841](https://github.com/squid-protocol/gitgalaxy/issues/2841) | (notes) | ^.read counts BOTH import and io (finditer-confirmed) — every corpus chain link adds +1 io in sqlite |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
 | `io-contract-2841` | upstream-bug | [#2841](https://github.com/squid-protocol/gitgalaxy/issues/2841) | — | The io rule had no stated contract and its four open-defect cells were four different diseases: javascript's bare-token alternation counted probeIo's `path` parameter (C… |
@@ -2045,7 +2064,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 - 🔴 `avg_func_args`: 0 vs median 1 (-100%)
 - 🔴 `raw_arch_api`: 1 vs median 3 (-67%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
+- 🟡 `high_risk_execution`: 3 vs median 2 (+50%)
 - 🟡 `risk_api_exposure`: 15.9363 vs median 31.8725 (-50%)
+- 🟡 `risk_safety_score`: 43.1192 vs median 30.2745 (+42%)
 
 **Not expressible as measured (n/a):** `raw_state_unreferenced`
 
@@ -2082,6 +2103,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `risk_dead_code`: 16.1414 vs median 5.78688 (+179%)
+- 🟡 `cleanup`: 3 vs median 2 (+50%)
 
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|

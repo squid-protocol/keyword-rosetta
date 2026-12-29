@@ -35,8 +35,6 @@
       "for",
       "while",
       "do",
-      "break",
-      "continue",
       "co_yield",
       "co_await"
     ],
@@ -253,14 +251,7 @@
   },
   "ipc_rpc_bridges": {
     "core": false,
-    "keywords": [
-      "boost::interprocess",
-      "mmap",
-      "shm_open",
-      "pipe",
-      "fork",
-      "grpc::ServerBuilder"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "listeners": {
@@ -390,16 +381,7 @@
   },
   "scientific": {
     "core": false,
-    "keywords": [
-      "std::cmath",
-      "std::complex",
-      "std::linalg",
-      "std::mdspan",
-      "std::simd",
-      "__m128",
-      "__m256",
-      "__m512"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "serialization_parsing": {
@@ -462,7 +444,9 @@
       "export",
       "import",
       "typedef",
-      "goto"
+      "goto",
+      "break",
+      "continue"
     ],
     "pattern_defined": true
   },

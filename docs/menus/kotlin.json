@@ -308,6 +308,7 @@
       "requireNotNull",
       "check",
       "checkNotNull",
+      "assert",
       "onSuccess",
       "onFailure",
       "runCatching",
@@ -325,15 +326,24 @@
   "scientific": {
     "core": false,
     "keywords": [
-      "sin",
-      "cos",
-      "tan",
-      "sqrt",
-      "exp",
-      "log",
-      "abs",
       "BigDecimal",
-      "BigInteger"
+      "BigInteger",
+      "SecureRandom",
+      "MatrixUtils",
+      "RealMatrix",
+      "RealVector",
+      "Array2DRowRealMatrix",
+      "BlockRealMatrix",
+      "ArrayRealVector",
+      "OpenMapRealMatrix",
+      "DescriptiveStatistics",
+      "SummaryStatistics",
+      "SimpleRegression",
+      "OLSMultipleLinearRegression",
+      "PearsonsCorrelation",
+      "NormalDistribution",
+      "Nd4j",
+      "INDArray"
     ],
     "pattern_defined": true
   },
@@ -423,11 +433,7 @@
   },
   "thread_sleeps": {
     "core": false,
-    "keywords": [
-      "delay",
-      "Thread.sleep",
-      "yield"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "time_date_logic": {

@@ -20,12 +20,12 @@
       "if",
       "case",
       "loop",
+      "select",
       "elsif",
       "else",
       "when",
       "for",
-      "while",
-      "exit"
+      "while"
     ],
     "pattern_defined": true
   },
@@ -51,7 +51,10 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "entry",
+      "accept"
+    ],
     "pattern_defined": true
   },
   "dead_code": {
@@ -81,7 +84,9 @@
   },
   "events": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "accept"
+    ],
     "pattern_defined": true
   },
   "explicit_casts": {
@@ -185,7 +190,9 @@
   },
   "listeners": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "entry"
+    ],
     "pattern_defined": true
   },
   "macros": {
@@ -299,7 +306,8 @@
       "package",
       "begin",
       "end",
-      "return"
+      "return",
+      "exit"
     ],
     "pattern_defined": true
   },

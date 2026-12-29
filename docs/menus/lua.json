@@ -100,13 +100,8 @@
   "events": {
     "core": false,
     "keywords": [
-      "addEventListener",
-      "removeEventListener",
       "dispatchEvent",
-      "on",
-      "emit",
       "EventEmitter",
-      "Connect",
       "FireServer",
       "FireClient"
     ],
@@ -192,7 +187,9 @@
       "load",
       "loadstring",
       "loadfile",
-      "dofile"
+      "dofile",
+      "package.loadlib",
+      "bffi.load"
     ],
     "pattern_defined": true
   },

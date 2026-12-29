@@ -21,7 +21,6 @@
       "ior",
       "ieor",
       "ishft",
-      "ishftc",
       "btest",
       "ibset",
       "ibclr",
@@ -304,7 +303,6 @@
     "core": false,
     "keywords": [
       "EQUIVALENCE",
-      "ENTRY",
       "SELECT TYPE",
       "CLASS DEFAULT",
       "NAMELIST",
@@ -412,11 +410,7 @@
   "test": {
     "core": true,
     "keywords": [
-      "@test",
-      "@assertEqual",
-      "@assertTrue",
-      "@assertFalse",
-      "@assertException"
+      "@test"
     ],
     "pattern_defined": true
   },

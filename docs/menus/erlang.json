@@ -33,9 +33,6 @@
     "keywords": [
       "if",
       "case",
-      "try",
-      "catch",
-      "after",
       "receive"
     ],
     "pattern_defined": true
@@ -52,11 +49,7 @@
   },
   "cleanup": {
     "core": true,
-    "keywords": [
-      "after",
-      "terminate",
-      "unlink"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "closures": {

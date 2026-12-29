@@ -11,7 +11,9 @@
   },
   "branch": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "ELSE"
+    ],
     "pattern_defined": true
   },
   "calls_out": {
@@ -26,7 +28,9 @@
   },
   "cleanup": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "CLOSE"
+    ],
     "pattern_defined": true
   },
   "dead_code": {

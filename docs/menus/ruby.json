@@ -186,7 +186,11 @@
       "fork",
       "Process.kill",
       "IO.popen",
-      "bPTY.spawn"
+      "bPTY.spawn",
+      "rm_rf",
+      "rm_r",
+      "rmtree",
+      "remove_entry_secure"
     ],
     "pattern_defined": true
   },
@@ -217,7 +221,6 @@
     "keywords": [
       "Open3",
       "IO.popen",
-      "Net::HTTP",
       "TCPSocket"
     ],
     "pattern_defined": true
@@ -359,7 +362,6 @@
       "Rational",
       "Matrix",
       "Vector",
-      "Numo::NArray",
       "BigDecimal"
     ],
     "pattern_defined": true
@@ -384,13 +386,7 @@
   "ssr_boundaries": {
     "core": false,
     "keywords": [
-      "ActionController::Base",
-      "ActionController::API",
-      "Sinatra::Base",
-      "Hanami::Action",
-      "respond_to",
-      "format.html",
-      "format.json"
+      "respond_to"
     ],
     "pattern_defined": true
   },
@@ -476,7 +472,17 @@
       "stylesheet_link_tag",
       "Turbo",
       "Stimulus",
-      "Hotwire"
+      "Hotwire",
+      "button_to",
+      "content_tag",
+      "image_tag",
+      "javascript_include_tag",
+      "fields_for",
+      "form_tag",
+      "submit_tag",
+      "text_field_tag",
+      "turbo_frame_tag",
+      "turbo_stream_from"
     ],
     "pattern_defined": true
   }

@@ -81,9 +81,7 @@
     "keywords": [
       "MailboxProcessor",
       "Thread",
-      "ThreadPool",
-      "Interlocked",
-      "SemaphoreSlim"
+      "ThreadPool"
     ],
     "pattern_defined": true
   },
@@ -100,7 +98,6 @@
       "eprintfn",
       "eprintf",
       "dprintfn",
-      "Console.Write",
       "Debug.Write",
       "Trace.Write"
     ],
@@ -144,12 +141,15 @@
     "keywords": [
       "Event",
       "IEvent",
+      "DelegateEvent",
       "IObservable",
       "Observable",
       "AddHandler",
       "RemoveHandler",
       "CLIEvent",
-      "MailboxProcessor"
+      "MailboxProcessor",
+      "ProducerBuilder",
+      "ConsumerBuilder"
     ],
     "pattern_defined": true
   },
@@ -223,10 +223,12 @@
   "high_risk_execution": {
     "core": true,
     "keywords": [
-      "exit",
-      "Environment.Exit",
       "failwith",
-      "failwithf"
+      "failwithf",
+      "Process.Start",
+      "EvalInteraction",
+      "EvalExpression",
+      "EvalScript"
     ],
     "pattern_defined": true
   },
@@ -260,9 +262,7 @@
       "Socket",
       "SqlConnection",
       "NpgsqlConnection",
-      "stdin",
-      "stdout",
-      "stderr"
+      "stdin"
     ],
     "pattern_defined": true
   },
@@ -326,7 +326,8 @@
       "invalidArg",
       "nullArg",
       "exit",
-      "Environment.Exit"
+      "Assert.Fail",
+      "failtestf"
     ],
     "pattern_defined": true
   },
@@ -381,12 +382,10 @@
       "typeof",
       "typedefof",
       "nameof",
-      "Reflection",
       "GetType",
       "Activator.CreateInstance",
       "FSharpType",
       "FSharpValue",
-      "Quotations",
       "ReflectedDefinition",
       "MakeGenericType",
       "MakeGenericMethod"
@@ -412,7 +411,9 @@
       "tryFind",
       "tryHead",
       "tryItem",
-      "tryPick"
+      "tryPick",
+      "isNull",
+      "defaultArg"
     ],
     "pattern_defined": true
   },
@@ -433,6 +434,12 @@
       "Matrix",
       "Vector",
       "Numerics",
+      "BigInteger",
+      "Random",
+      "Matrix3x2",
+      "Matrix4x4",
+      "Quaternion",
+      "Plotly",
       "sin",
       "cos",
       "tan",
@@ -544,16 +551,12 @@
   "telemetry": {
     "core": true,
     "keywords": [
-      "ILogger",
-      "Serilog",
-      "ActivitySource",
-      "TelemetryClient",
-      "logger.Log",
       "LogInformation",
       "LogWarning",
       "LogError",
       "LogDebug",
-      "LogCritical"
+      "LogCritical",
+      "LogTrace"
     ],
     "pattern_defined": true
   },
@@ -564,6 +567,9 @@
       "testList",
       "testProperty",
       "testAsync",
+      "testTask",
+      "testSequenced",
+      "failtestf",
       "FsCheck"
     ],
     "pattern_defined": true

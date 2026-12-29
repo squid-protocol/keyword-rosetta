@@ -45,9 +45,6 @@
       "cond",
       "with",
       "for",
-      "try",
-      "rescue",
-      "catch",
       "receive"
     ],
     "pattern_defined": true
@@ -136,7 +133,8 @@
     "keywords": [
       "Integer.parse",
       "Float.parse",
-      "to_string"
+      "to_string",
+      "List.to_string"
     ],
     "pattern_defined": true
   },
@@ -213,7 +211,10 @@
   },
   "io": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "Stream.resource",
+      "Path.wildcard"
+    ],
     "pattern_defined": true
   },
   "ipc_rpc_bridges": {
@@ -250,6 +251,7 @@
     "core": false,
     "keywords": [
       "raise",
+      "reraise",
       "exit",
       "throw"
     ],
@@ -297,7 +299,7 @@
       "__before_compile__",
       "__CALLER__",
       "apply",
-      "Code.ensure_loaded"
+      "__info__"
     ],
     "pattern_defined": true
   },
@@ -354,10 +356,7 @@
   },
   "state_mutation": {
     "core": true,
-    "keywords": [
-      "Process.put",
-      "Application.put_env"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "structural_boundaries": {
@@ -410,7 +409,12 @@
       "assert",
       "refute",
       "assert_receive",
-      "assert_raise"
+      "assert_received",
+      "refute_receive",
+      "refute_received",
+      "assert_raise",
+      "assert_in_delta",
+      "refute_in_delta"
     ],
     "pattern_defined": true
   },

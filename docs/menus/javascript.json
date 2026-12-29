@@ -388,9 +388,10 @@
     "keywords": [
       "getServerSideProps",
       "getStaticProps",
+      "getStaticPaths",
       "getInitialProps",
-      "renderToString",
-      "hydrateRoot"
+      "generateStaticParams",
+      "useAsyncData"
     ],
     "pattern_defined": true
   },

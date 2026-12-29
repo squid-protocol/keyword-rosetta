@@ -36,7 +36,8 @@
     "core": false,
     "keywords": [
       "nohup",
-      "parallel"
+      "parallel",
+      "wait"
     ],
     "pattern_defined": true
   },
@@ -48,8 +49,8 @@
   "debug_prints": {
     "core": false,
     "keywords": [
-      "echo",
-      "printf"
+      "env",
+      "printenv"
     ],
     "pattern_defined": true
   },
@@ -129,7 +130,12 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "exec",
+      "eval",
+      "mkfs",
+      "exit"
+    ],
     "pattern_defined": true
   },
   "immutability_locks": {
@@ -149,7 +155,22 @@
       "ADD",
       "wget",
       "curl",
-      "unzip"
+      "add",
+      "cat",
+      "cp",
+      "mv",
+      "mkdir",
+      "touch",
+      "ln",
+      "tee",
+      "scp",
+      "rsync",
+      "nc",
+      "ncat",
+      "mktemp",
+      "dd",
+      "unzip",
+      "tar"
     ],
     "pattern_defined": true
   },
@@ -309,7 +330,16 @@
   "test": {
     "core": true,
     "keywords": [
-      "pytest"
+      "pytest",
+      "jest",
+      "vitest",
+      "mocha",
+      "karma",
+      "rspec",
+      "phpunit",
+      "ctest",
+      "tox",
+      "nosetests"
     ],
     "pattern_defined": true
   },

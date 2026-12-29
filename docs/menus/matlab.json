@@ -35,6 +35,7 @@
       "case",
       "otherwise",
       "for",
+      "parfor",
       "while"
     ],
     "pattern_defined": true
@@ -101,7 +102,11 @@
     "keywords": [
       "disp",
       "warning",
-      "fprintf"
+      "fprintf",
+      "who",
+      "whos",
+      "dbstack",
+      "toc"
     ],
     "pattern_defined": true
   },
@@ -274,8 +279,10 @@
     "keywords": [
       "throw",
       "rethrow",
-      "MException",
-      "throwAsCaller"
+      "throwAsCaller",
+      "fatalAssertFail",
+      "exit",
+      "quit"
     ],
     "pattern_defined": true
   },
@@ -329,7 +336,6 @@
       "struct2cell",
       "str2func",
       "func2str",
-      "meta.class",
       "metaclass"
     ],
     "pattern_defined": true
@@ -452,14 +458,17 @@
       "labBarrier",
       "labSend",
       "labReceive",
-      "labBroadcast"
+      "labBroadcast",
+      "spmdBarrier",
+      "spmdSend",
+      "spmdReceive",
+      "spmdBroadcast"
     ],
     "pattern_defined": true
   },
   "telemetry": {
     "core": true,
     "keywords": [
-      "log4m",
       "logDebug",
       "logInfo",
       "logWarn",
@@ -471,13 +480,7 @@
     "core": true,
     "keywords": [
       "matlab.unittest",
-      "TestCase",
-      "verifyEqual",
-      "assertEqual",
-      "assertGreaterThan",
-      "verifyTrue",
-      "verifyFalse",
-      "verifyError"
+      "TestCase"
     ],
     "pattern_defined": true
   },

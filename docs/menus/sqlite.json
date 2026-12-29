@@ -38,12 +38,12 @@
   "cleanup": {
     "core": true,
     "keywords": [
-      "DROP TABLE",
       "VACUUM",
       "DETACH",
       "CLOSE",
       "CLEAR",
-      "DELETE FROM"
+      "DELETE FROM",
+      "PRAGMA shrink_memory"
     ],
     "pattern_defined": true
   },
@@ -54,17 +54,6 @@
       "json_tree",
       "json_group_array",
       "json_group_object"
-    ],
-    "pattern_defined": true
-  },
-  "concurrency": {
-    "core": false,
-    "keywords": [
-      "BEGIN EXCLUSIVE",
-      "BEGIN IMMEDIATE",
-      "PRAGMA busy_timeout",
-      "PRAGMA synchronous",
-      "PRAGMA wal_checkpoint"
     ],
     "pattern_defined": true
   },
@@ -227,14 +216,7 @@
   },
   "panics_and_aborts": {
     "core": false,
-    "keywords": [
-      "ABORT",
-      "RAISE",
-      "EXIT",
-      "QUIT",
-      "exit",
-      "quit"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "planned_debt": {
@@ -318,24 +300,6 @@
   "scientific": {
     "core": false,
     "keywords": [
-      "abs",
-      "acos",
-      "asin",
-      "atan",
-      "ceil",
-      "cos",
-      "degrees",
-      "exp",
-      "floor",
-      "ln",
-      "log",
-      "pi",
-      "pow",
-      "radians",
-      "sin",
-      "sqrt",
-      "tan",
-      "random",
       "match",
       "bm25",
       "snippet",

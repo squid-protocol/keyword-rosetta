@@ -119,7 +119,9 @@
   },
   "system_config_mutation": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "UPGRADE"
+    ],
     "pattern_defined": true
   }
 }

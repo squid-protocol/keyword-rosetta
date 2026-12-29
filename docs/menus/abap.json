@@ -38,8 +38,6 @@
       "DO",
       "LOOP AT",
       "CHECK",
-      "EXIT",
-      "CONTINUE",
       "COND",
       "SWITCH"
     ],
@@ -60,7 +58,10 @@
     "keywords": [
       "FREE",
       "CLEAR",
-      "CLOSE DATASET"
+      "CLOSE DATASET",
+      "CLOSE CURSOR",
+      "DELETE DATASET",
+      "DELETE FROM"
     ],
     "pattern_defined": true
   },
@@ -71,12 +72,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "STARTING NEW TASK",
-      "WAIT UP TO",
-      "ENQUEUE_",
-      "DEQUEUE_"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -87,7 +83,8 @@
   "debug_prints": {
     "core": false,
     "keywords": [
-      "WRITE"
+      "WRITE",
+      "write"
     ],
     "pattern_defined": true
   },
@@ -247,12 +244,7 @@
   },
   "memory_alloc": {
     "core": false,
-    "keywords": [
-      "CREATE OBJECT",
-      "CREATE DATA",
-      "FREE",
-      "CLEAR"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ownership": {
@@ -263,7 +255,6 @@
   "panics_and_aborts": {
     "core": false,
     "keywords": [
-      "RAISE EXCEPTION",
       "LEAVE PROGRAM"
     ],
     "pattern_defined": true
@@ -312,7 +303,8 @@
     "keywords": [
       "CL_ABAP_TYPEDESCR",
       "CL_ABAP_CLASSDESCR",
-      "GENERATE SUBROUTINE POOL"
+      "GENERATE SUBROUTINE POOL",
+      "DESCRIBE FIELD"
     ],
     "pattern_defined": true
   },
@@ -344,20 +336,7 @@
   },
   "scientific": {
     "core": false,
-    "keywords": [
-      "ABS",
-      "SQRT",
-      "LOG",
-      "EXP",
-      "SIN",
-      "COS",
-      "TAN",
-      "ROUND",
-      "CEIL",
-      "FLOOR",
-      "DECFLOAT16",
-      "DECFLOAT34"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "spec_exposure": {
@@ -410,7 +389,9 @@
       "PROGRAM",
       "IMPORT",
       "EXPORT",
-      "RETURN"
+      "RETURN",
+      "EXIT",
+      "CONTINUE"
     ],
     "pattern_defined": true
   },
@@ -424,12 +405,7 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "BAL_LOG_CREATE",
-      "BAL_DB_SAVE",
-      "CL_BALI_LOG",
-      "CL_BALI_MSG_SETTER"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {

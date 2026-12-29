@@ -27,9 +27,7 @@
       "match",
       "for",
       "while",
-      "loop",
-      "break",
-      "continue"
+      "loop"
     ],
     "pattern_defined": true
   },
@@ -212,8 +210,7 @@
     "keywords": [
       "std::process::Command",
       "tokio::process",
-      "tonic::transport::Server",
-      "mpsc::channel"
+      "tonic::transport::Server"
     ],
     "pattern_defined": true
   },
@@ -334,11 +331,7 @@
   },
   "scientific": {
     "core": false,
-    "keywords": [
-      "f32",
-      "f64",
-      "std::simd"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "serialization_parsing": {
@@ -358,15 +351,7 @@
   },
   "ssr_boundaries": {
     "core": false,
-    "keywords": [
-      "actix_web",
-      "axum",
-      "rocket",
-      "HttpResponse",
-      "Responder",
-      "IntoResponse",
-      "Html"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "state_mutation": {
@@ -392,7 +377,9 @@
       "mut",
       "ref",
       "move",
-      "return"
+      "return",
+      "break",
+      "continue"
     ],
     "pattern_defined": true
   },
@@ -410,7 +397,9 @@
     "core": true,
     "keywords": [
       "tokio_test",
-      "serde_test"
+      "serde_test",
+      "proptest",
+      "rstest"
     ],
     "pattern_defined": true
   },
@@ -422,10 +411,7 @@
   "thread_sleeps": {
     "core": false,
     "keywords": [
-      "std::thread::sleep",
-      "thread::sleep",
-      "time::sleep",
-      "Duration::from"
+      "thread::sleep"
     ],
     "pattern_defined": true
   },

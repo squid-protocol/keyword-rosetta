@@ -16,7 +16,8 @@
       "RACHECK",
       "FRACHECK",
       "RACINIT",
-      "RACDEF"
+      "RACDEF",
+      "TESTAUTH"
     ],
     "pattern_defined": true
   },
@@ -43,7 +44,8 @@
       "SLLG",
       "SRLG",
       "SLAG",
-      "SRAG"
+      "SRAG",
+      "XI F"
     ],
     "pattern_defined": true
   },
@@ -54,7 +56,11 @@
       "BRCT",
       "BCTG",
       "BXLEG",
-      "BXHG"
+      "BXHG",
+      "JL",
+      "BRCL",
+      "JCTG",
+      "OTHRWISE"
     ],
     "pattern_defined": true
   },
@@ -83,7 +89,8 @@
       "ATTACHX",
       "DETACH",
       "WAIT",
-      "POST"
+      "POST",
+      "IEAMSCHD"
     ],
     "pattern_defined": true
   },
@@ -96,7 +103,9 @@
     "core": false,
     "keywords": [
       "WTO",
-      "WTOR"
+      "WTOR",
+      "TPUT",
+      "PUTLINE"
     ],
     "pattern_defined": true
   },
@@ -127,7 +136,9 @@
       "CVB",
       "CVD",
       "PACK",
-      "UNPK"
+      "UNPK",
+      "LDGR",
+      "LGDR"
     ],
     "pattern_defined": true
   },
@@ -151,6 +162,7 @@
     "keywords": [
       "ABEND",
       "MODESET",
+      "SPKA",
       "EXEC CICS ABEND"
     ],
     "pattern_defined": true
@@ -175,7 +187,9 @@
   },
   "ipc_rpc_bridges": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "IXCJOIN"
+    ],
     "pattern_defined": true
   },
   "listeners": {
@@ -211,8 +225,8 @@
     "core": false,
     "keywords": [
       "GETMAIN",
-      "FREEMAIN",
-      "CPOOL"
+      "GETPOOL",
+      "EXEC CICS GETMAIN"
     ],
     "pattern_defined": true
   },
@@ -236,7 +250,10 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "LARL",
+      "EXEC CICS ADDRESS"
+    ],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {
@@ -250,13 +267,18 @@
       "ESTAEX",
       "ESPIE",
       "SPIE",
-      "SETRP"
+      "SETRP",
+      "TP",
+      "TPROT",
+      "CLFIT"
     ],
     "pattern_defined": true
   },
   "safety_bypasses": {
     "core": true,
     "keywords": [
+      "LDGR",
+      "LGDR",
       "EXEC CICS IGNORE CONDITION"
     ],
     "pattern_defined": true
@@ -298,7 +320,11 @@
       "AP",
       "SP",
       "MP",
-      "DP"
+      "DP",
+      "TR",
+      "EDMK",
+      "ED",
+      "SRP"
     ],
     "pattern_defined": true
   },
@@ -396,15 +422,15 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "CS",
-      "CDS",
-      "CSG",
-      "CDSG",
+      "CSST",
       "TS",
+      "PLO",
+      "LAAL",
       "ENQ",
       "DEQ",
       "RESERVE",
-      "EXEC CICS ENQ"
+      "ISGENQ",
+      "SETLOCK"
     ],
     "pattern_defined": true
   },
@@ -412,7 +438,9 @@
     "core": true,
     "keywords": [
       "SNAPX",
-      "WTL"
+      "WTL",
+      "IXGWRITE",
+      "GTRACE"
     ],
     "pattern_defined": true
   },
@@ -426,7 +454,10 @@
     "keywords": [
       "TIME",
       "STCK",
-      "CONVTOD"
+      "CONVTOD",
+      "TIMEUSED",
+      "STCKCONV",
+      "STCKSYNC"
     ],
     "pattern_defined": true
   },

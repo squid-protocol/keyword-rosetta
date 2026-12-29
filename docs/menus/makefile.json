@@ -44,9 +44,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "wait"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -56,10 +54,7 @@
   },
   "debug_prints": {
     "core": false,
-    "keywords": [
-      "echo",
-      "printf"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "doc": {
@@ -126,7 +121,9 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "sudo"
+    ],
     "pattern_defined": true
   },
   "immutability_locks": {
@@ -141,17 +138,7 @@
   },
   "io": {
     "core": true,
-    "keywords": [
-      "curl",
-      "wget",
-      "scp",
-      "rsync",
-      "tar",
-      "unzip",
-      "mkdir",
-      "cp",
-      "mv"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ipc_rpc_bridges": {
@@ -241,7 +228,9 @@
   },
   "safety_bypasses": {
     "core": true,
-    "keywords": [],
+    "keywords": [
+      "sinclude"
+    ],
     "pattern_defined": true
   },
   "scientific": {

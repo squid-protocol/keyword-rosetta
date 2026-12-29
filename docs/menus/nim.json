@@ -33,11 +33,7 @@
       "shl",
       "shr",
       "ashr",
-      "xor",
-      "rotateLeftBits",
-      "rotateRightBits",
-      "countSetBits",
-      "popcount"
+      "xor"
     ],
     "pattern_defined": true
   },
@@ -77,7 +73,11 @@
       "deinitLock",
       "deinitCond",
       "finally",
-      "destroy"
+      "destroy",
+      "removeFile",
+      "tryRemoveFile",
+      "removeDir",
+      "munmap"
     ],
     "pattern_defined": true
   },
@@ -109,19 +109,16 @@
     "keywords": [
       "spawn",
       "createThread",
-      "joinThread",
-      "initLock",
-      "withLock",
+      "joinThreads",
       "asyncCheck",
+      "asyncSpawn",
       "waitFor",
       "await",
       "async",
-      "Atomic",
-      "Channel",
-      "FlowVar",
-      "AsyncEvent",
       "newFuture",
-      "Future"
+      "runForever",
+      "addTimer",
+      "setTimer"
     ],
     "pattern_defined": true
   },
@@ -135,6 +132,7 @@
     "keywords": [
       "echo",
       "debugEcho",
+      "styledEcho",
       "writeStackTrace",
       "dump"
     ],
@@ -160,7 +158,8 @@
       "addSignal",
       "addProcess",
       "setControlCHook",
-      "onSignal"
+      "onSignal",
+      "newNatsClient"
     ],
     "pattern_defined": true
   },
@@ -241,16 +240,7 @@
   "high_risk_execution": {
     "core": true,
     "keywords": [
-      "execCmd",
-      "execCmdEx",
-      "execProcess",
-      "execProcesses",
-      "execShellCmd",
-      "startProcess",
-      "staticExec",
-      "gorgeEx",
-      "loadLib",
-      "dlopen"
+      "quit"
     ],
     "pattern_defined": true
   },
@@ -271,7 +261,6 @@
       "writeFile",
       "readLine",
       "readAll",
-      "writeLine",
       "newFileStream",
       "openFileStream",
       "readBuffer",
@@ -282,12 +271,17 @@
       "createDir",
       "walkDir",
       "walkFiles",
+      "walkDirRec",
       "newSocket",
       "newAsyncSocket",
       "openAsync",
       "stdin",
-      "stdout",
-      "stderr"
+      "getAllRows",
+      "fastRows",
+      "instantRows",
+      "tryExec",
+      "insertID",
+      "tryInsertID"
     ],
     "pattern_defined": true
   },
@@ -361,7 +355,8 @@
       "sysFatal",
       "panic",
       "abort",
-      "unreachable"
+      "unreachable",
+      "exitnow"
     ],
     "pattern_defined": true
   },
@@ -420,6 +415,17 @@
       "astToStr",
       "bindSym",
       "genSym",
+      "newCall",
+      "newStmtList",
+      "newLit",
+      "newTree",
+      "newProc",
+      "newLetStmt",
+      "newVarStmt",
+      "newAssignment",
+      "newDotExpr",
+      "toAny",
+      "fieldPairs",
       "NimNode",
       "typedesc",
       "compiles",
@@ -447,9 +453,14 @@
       "isSome",
       "isNone",
       "isNil",
+      "isErr",
+      "isOk",
       "doAssert",
       "assert",
-      "require"
+      "require",
+      "getOrDefault",
+      "mgetOrPut",
+      "setControlCHook"
     ],
     "pattern_defined": true
   },
@@ -520,7 +531,9 @@
       "inc",
       "dec",
       "incl",
-      "excl"
+      "excl",
+      "atomicInc",
+      "atomicDec"
     ],
     "pattern_defined": true
   },
@@ -597,13 +610,7 @@
   },
   "telemetry": {
     "core": true,
-    "keywords": [
-      "newConsoleLogger",
-      "newFileLogger",
-      "newRollingFileLogger",
-      "logScope",
-      "chronicles"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "test": {

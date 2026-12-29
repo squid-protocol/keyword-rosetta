@@ -81,11 +81,7 @@
   },
   "debug_prints": {
     "core": false,
-    "keywords": [
-      "display",
-      "write",
-      "newline"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "doc": {
@@ -116,7 +112,9 @@
       "list->vector",
       "vector->list",
       "char->integer",
-      "integer->char"
+      "integer->char",
+      "exact->inexact",
+      "inexact->exact"
     ],
     "pattern_defined": true
   },
@@ -201,19 +199,17 @@
       "open-output-file",
       "read",
       "read-char",
-      "write",
-      "display",
-      "newline",
       "call-with-input-file",
       "call-with-output-file",
-      "load",
-      "format"
+      "load"
     ],
     "pattern_defined": true
   },
   "listeners": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "sigaction"
+    ],
     "pattern_defined": true
   },
   "macros": {
@@ -239,8 +235,11 @@
       "exit",
       "emergency-exit",
       "raise",
+      "raise-continuable",
       "raise-exception",
-      "throw"
+      "throw",
+      "errorf",
+      "assertion-violationf"
     ],
     "pattern_defined": true
   },
@@ -291,7 +290,6 @@
     "core": true,
     "keywords": [
       "guard",
-      "dynamic-wind",
       "with-exception-handler",
       "call-with-current-continuation",
       "assert",
@@ -341,9 +339,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "make-mutex"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "telemetry": {
@@ -352,7 +348,10 @@
       "log-info",
       "log-error",
       "log-warn",
+      "log-warning",
+      "log-fatal",
       "log-debug",
+      "log-message",
       "syslog"
     ],
     "pattern_defined": true
@@ -365,8 +364,7 @@
   "test_skip": {
     "core": false,
     "keywords": [
-      "test-skip",
-      "test-expect-fail"
+      "test-skip"
     ],
     "pattern_defined": true
   },

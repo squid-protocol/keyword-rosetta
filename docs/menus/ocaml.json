@@ -43,7 +43,6 @@
       "when",
       "while",
       "for",
-      "try",
       "function"
     ],
     "pattern_defined": true
@@ -64,12 +63,10 @@
       "close_in",
       "close_out",
       "Fun.protect",
-      "Unix.close",
       "Lwt_io.close",
       "at_exit",
       "In_channel.close",
-      "Out_channel.close",
-      "Gc.finalise"
+      "Out_channel.close"
     ],
     "pattern_defined": true
   },
@@ -98,11 +95,6 @@
   "debug_prints": {
     "core": false,
     "keywords": [
-      "print_endline",
-      "prerr_endline",
-      "print_string",
-      "prerr_string",
-      "print_newline",
       "Printexc.print_backtrace"
     ],
     "pattern_defined": true
@@ -201,10 +193,7 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [
-      "Sys.command",
-      "Dynlink.loadfile"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "import": {
@@ -219,10 +208,13 @@
       "open_out",
       "input_line",
       "input_char",
+      "input_value",
       "really_input",
+      "read_line",
       "output_string",
       "output_char",
-      "read_line"
+      "output_bytes",
+      "output_value"
     ],
     "pattern_defined": true
   },
@@ -266,9 +258,11 @@
       "invalid_arg",
       "raise",
       "raise_notrace",
+      "raise_with_backtrace",
       "exit",
       "Stdlib.exit",
-      "Unix._exit"
+      "Unix._exit",
+      "assert_failure"
     ],
     "pattern_defined": true
   },
@@ -316,7 +310,9 @@
   },
   "reflection_metaprogramming": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "Deriving.add"
+    ],
     "pattern_defined": true
   },
   "regex_execution": {

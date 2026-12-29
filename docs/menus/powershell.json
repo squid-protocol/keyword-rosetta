@@ -34,9 +34,7 @@
       "foreach",
       "while",
       "do",
-      "until",
-      "break",
-      "continue"
+      "until"
     ],
     "pattern_defined": true
   },
@@ -65,7 +63,8 @@
       "Remove-Variable",
       "Remove-Item",
       "Remove-Module",
-      "Stop-Transcript"
+      "Stop-Transcript",
+      "Unregister-Event"
     ],
     "pattern_defined": true
   },
@@ -100,7 +99,9 @@
     "core": false,
     "keywords": [
       "Write-Host",
-      "echo"
+      "echo",
+      "Out-Host",
+      "Trace-Command"
     ],
     "pattern_defined": true
   },
@@ -135,11 +136,10 @@
   "events": {
     "core": false,
     "keywords": [
-      "Register-ObjectEvent",
-      "Register-EngineEvent",
-      "Register-WmiEvent",
-      "Unregister-Event",
-      "Wait-Event"
+      "New-Event",
+      "ServiceBusClient",
+      "EventHubProducerClient",
+      "RabbitMQ.Client.ConnectionFactory"
     ],
     "pattern_defined": true
   },
@@ -250,7 +250,18 @@
       "HttpListener",
       "HTLoad",
       "HTGet",
-      "ENQUIRE"
+      "ENQUIRE",
+      "Read-Host",
+      "Add-Content",
+      "New-Item",
+      "Copy-Item",
+      "Move-Item",
+      "Rename-Item",
+      "Import-Csv",
+      "Export-Csv",
+      "Import-Clixml",
+      "Export-Clixml",
+      "Invoke-Sqlcmd"
     ],
     "pattern_defined": true
   },
@@ -269,7 +280,6 @@
   "listeners": {
     "core": false,
     "keywords": [
-      "Register-ObjectEvent",
       "on_"
     ],
     "pattern_defined": true
@@ -286,10 +296,7 @@
   },
   "panics_and_aborts": {
     "core": false,
-    "keywords": [
-      "throw",
-      "Exit"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "planned_debt": {
@@ -335,7 +342,10 @@
       "System.Reflection",
       "System.Management.Automation.Language",
       "Invoke-Expression",
-      "iex"
+      "iex",
+      "Get-Member",
+      "Get-PSCallStack",
+      "Get-Variable"
     ],
     "pattern_defined": true
   },
@@ -362,8 +372,7 @@
   "safety_bypasses": {
     "core": true,
     "keywords": [
-      "Out-Null",
-      "ExecutionPolicy Bypass"
+      "Out-Null"
     ],
     "pattern_defined": true
   },
@@ -414,7 +423,9 @@
     "keywords": [
       "return",
       "exit",
-      "throw"
+      "throw",
+      "break",
+      "continue"
     ],
     "pattern_defined": true
   },
@@ -433,12 +444,10 @@
   "telemetry": {
     "core": true,
     "keywords": [
-      "Write-Verbose",
-      "Write-Debug",
-      "Write-Information",
-      "Write-Warning",
       "Start-Transcript",
-      "Write-Log"
+      "Write-Log",
+      "Write-EventLog",
+      "New-WinEvent"
     ],
     "pattern_defined": true
   },

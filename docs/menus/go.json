@@ -110,7 +110,6 @@
     "core": false,
     "keywords": [
       "EventBus",
-      "Subscribe",
       "OnEvent"
     ],
     "pattern_defined": true
@@ -215,6 +214,8 @@
     "core": false,
     "keywords": [
       "grpc.Dial",
+      "grpc.DialContext",
+      "grpc.NewClient",
       "grpc.NewServer",
       "exec.Command",
       "syscall"
@@ -317,7 +318,9 @@
   },
   "scientific": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "gonum.org"
+    ],
     "pattern_defined": true
   },
   "serialization_parsing": {
@@ -337,12 +340,7 @@
   },
   "ssr_boundaries": {
     "core": false,
-    "keywords": [
-      "ExecuteTemplate",
-      "http.ResponseWriter",
-      "Render",
-      "gin.Context"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "state_mutation": {

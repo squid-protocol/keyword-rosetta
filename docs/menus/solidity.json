@@ -55,6 +55,11 @@
     "keywords": [],
     "pattern_defined": true
   },
+  "debug_prints": {
+    "core": false,
+    "keywords": [],
+    "pattern_defined": true
+  },
   "doc": {
     "core": true,
     "keywords": [],
@@ -70,10 +75,7 @@
   },
   "events": {
     "core": false,
-    "keywords": [
-      "emit",
-      "event"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "explicit_casts": {
@@ -246,7 +248,6 @@
     "keywords": [
       "require",
       "assert",
-      "revert",
       "modifier",
       "nonReentrant",
       "onlyOwner"
@@ -324,13 +325,6 @@
     ],
     "pattern_defined": true
   },
-  "telemetry": {
-    "core": true,
-    "keywords": [
-      "console.log"
-    ],
-    "pattern_defined": true
-  },
   "test": {
     "core": true,
     "keywords": [
@@ -341,7 +335,8 @@
       "assertFalse",
       "assertGt",
       "assertLt",
-      "vm.expectRevert"
+      "vm.expectRevert",
+      "ds-test"
     ],
     "pattern_defined": true
   },

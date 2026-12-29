@@ -28,7 +28,6 @@
       "ELSIF",
       "ELSEIF",
       "ELSE",
-      "WHEN",
       "WHERE",
       "HAVING",
       "COALESCE",
@@ -52,7 +51,8 @@
     "keywords": [
       "VACUUM",
       "DEALLOCATE",
-      "DISCARD"
+      "DISCARD",
+      "UNLISTEN"
     ],
     "pattern_defined": true
   },

@@ -58,7 +58,8 @@
       "autorelease",
       "free",
       "NX_FREE",
-      "@autoreleasepool"
+      "@autoreleasepool",
+      "@finally"
     ],
     "pattern_defined": true
   },
@@ -94,8 +95,6 @@
   "debug_prints": {
     "core": false,
     "keywords": [
-      "printf",
-      "fprintf",
       "NXPrintf",
       "NSLog"
     ],
@@ -134,7 +133,6 @@
     "core": false,
     "keywords": [
       "NSNotificationCenter",
-      "addObserver",
       "postNotification",
       "NXApp run",
       "sendEvent"
@@ -213,10 +211,7 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [
-      "abort",
-      "exit"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "immutability_locks": {
@@ -310,10 +305,7 @@
   },
   "panics_and_aborts": {
     "core": false,
-    "keywords": [
-      "abort",
-      "exit"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "planned_debt": {
@@ -403,13 +395,6 @@
     "core": false,
     "keywords": [
       "math.h",
-      "sin",
-      "cos",
-      "tan",
-      "sqrt",
-      "exp",
-      "log",
-      "abs",
       "NSDecimalNumber",
       "CGVector",
       "CGAffineTransform",
@@ -428,7 +413,8 @@
       "NSKeyedUnarchiver",
       "NSKeyedArchiver",
       "NSXMLParser",
-      "NSPropertyListSerialization"
+      "NSPropertyListSerialization",
+      "jansson"
     ],
     "pattern_defined": true
   },
@@ -496,7 +482,12 @@
       "DDLogError",
       "DDLogWarn",
       "DDLogDebug",
-      "syslog"
+      "DDLogVerbose",
+      "syslog",
+      "log_info",
+      "log_error",
+      "log_warn",
+      "log_debug"
     ],
     "pattern_defined": true
   },
@@ -530,7 +521,6 @@
     "keywords": [
       "NSDate",
       "NSDateFormatter",
-      "NSTimer",
       "CFAbsoluteTimeGetCurrent",
       "NSDateComponents"
     ],

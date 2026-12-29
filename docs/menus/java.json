@@ -360,10 +360,24 @@
       "BigInteger",
       "Random",
       "SecureRandom",
-      "StrictMath",
+      "ThreadLocalRandom",
+      "SplittableRandom",
       "VectorSpecies",
-      "FloatVector",
-      "IntVector"
+      "MatrixUtils",
+      "RealMatrix",
+      "RealVector",
+      "Array2DRowRealMatrix",
+      "BlockRealMatrix",
+      "ArrayRealVector",
+      "OpenMapRealMatrix",
+      "DescriptiveStatistics",
+      "SummaryStatistics",
+      "SimpleRegression",
+      "OLSMultipleLinearRegression",
+      "PearsonsCorrelation",
+      "NormalDistribution",
+      "Nd4j",
+      "INDArray"
     ],
     "pattern_defined": true
   },
@@ -393,12 +407,6 @@
   "ssr_boundaries": {
     "core": false,
     "keywords": [
-      "ModelAndView",
-      "FacesServlet",
-      "HttpServletRequest",
-      "HttpServletResponse",
-      "JspWriter",
-      "ThymeleafViewResolver",
       "@ResponseBody",
       "@ResponseStatus"
     ],
@@ -462,8 +470,7 @@
   "thread_sleeps": {
     "core": false,
     "keywords": [
-      "Thread.sleep",
-      "delay"
+      "Thread.sleep"
     ],
     "pattern_defined": true
   },

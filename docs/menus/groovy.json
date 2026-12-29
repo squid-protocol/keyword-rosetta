@@ -55,15 +55,7 @@
   },
   "concurrency": {
     "core": false,
-    "keywords": [
-      "synchronized",
-      "Thread",
-      "Runnable",
-      "Future",
-      "ExecutorService",
-      "Promise",
-      "task"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "dead_code": {
@@ -76,9 +68,7 @@
     "keywords": [
       "println",
       "print",
-      "printf",
-      "System.out.print",
-      "System.err.print"
+      "printf"
     ],
     "pattern_defined": true
   },
@@ -319,7 +309,25 @@
       "BigDecimal",
       "BigInteger",
       "Random",
-      "SecureRandom"
+      "SecureRandom",
+      "ThreadLocalRandom",
+      "SplittableRandom",
+      "StatUtils",
+      "MatrixUtils",
+      "RealMatrix",
+      "RealVector",
+      "Array2DRowRealMatrix",
+      "BlockRealMatrix",
+      "ArrayRealVector",
+      "OpenMapRealMatrix",
+      "DescriptiveStatistics",
+      "SummaryStatistics",
+      "SimpleRegression",
+      "OLSMultipleLinearRegression",
+      "PearsonsCorrelation",
+      "NormalDistribution",
+      "Nd4j",
+      "INDArray"
     ],
     "pattern_defined": true
   },

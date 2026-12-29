@@ -26,9 +26,7 @@
       "when",
       "for",
       "while",
-      "do",
-      "break",
-      "continue"
+      "do"
     ],
     "pattern_defined": true
   },
@@ -56,12 +54,10 @@
     "core": false,
     "keywords": [
       "@future",
-      "Queueable",
-      "Schedulable",
-      "Batchable",
       "System.enqueueJob",
       "Database.executeBatch",
-      "System.schedule"
+      "System.schedule",
+      "System.scheduleBatch"
     ],
     "pattern_defined": true
   },
@@ -215,9 +211,6 @@
   "io": {
     "core": true,
     "keywords": [
-      "Http",
-      "HttpRequest",
-      "HttpResponse",
       "Database.executeBatch",
       "HTLoad",
       "HTGet",
@@ -232,10 +225,7 @@
   },
   "memory_alloc": {
     "core": false,
-    "keywords": [
-      "Limits.getHeapSize",
-      "Limits.getLimitHeapSize"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ownership": {
@@ -248,7 +238,8 @@
     "keywords": [
       "throw",
       "Database.rollback",
-      "purgeOldAsyncJobs"
+      "purgeOldAsyncJobs",
+      "Assert.fail"
     ],
     "pattern_defined": true
   },
@@ -308,7 +299,6 @@
       "StripInaccessible",
       "try",
       "catch",
-      "finally",
       "Security.stripInaccessible"
     ],
     "pattern_defined": true
@@ -325,7 +315,6 @@
   "scientific": {
     "core": false,
     "keywords": [
-      "Decimal",
       "setScale",
       "setRoundingMode"
     ],
@@ -377,7 +366,9 @@
       "extends",
       "virtual",
       "abstract",
-      "return"
+      "return",
+      "break",
+      "continue"
     ],
     "pattern_defined": true
   },
