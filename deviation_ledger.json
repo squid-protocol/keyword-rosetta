@@ -2870,6 +2870,34 @@
       "validated_at": "2026-12-27",
       "still_reproduces": false,
       "resolved_by": "squid-protocol/gitgalaxy#12293"
+    },
+    {
+      "id": "solidity-telemetry-stated-absence",
+      "signal": "telemetry",
+      "verdict": "solidity.py (gitgalaxy#12484, Part of gitgalaxy#12170) sets telemetry to None for a language reason, not an engine gap. Solidity has no logging framework: a contract reports through events, which the events signal counts. The old rule matched only Hardhat's console.log, a bare console print that a deployed contract does not carry, and debug_prints now counts it. b.sol's two console.log plants therefore read telemetry 0.",
+      "languages_seen": [
+        "solidity"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-29",
+      "still_reproduces": true
+    },
+    {
+      "id": "sqlite-concurrency-stated-absence",
+      "signal": "concurrency",
+      "verdict": "sqlite.py (gitgalaxy#12484, Part of gitgalaxy#12170) sets concurrency to None for a language reason, not an engine gap. SQL text starts, schedules and awaits no work. BEGIN IMMEDIATE and BEGIN EXCLUSIVE take a lock, which sync_locks alone counts, and PRAGMA journal_mode, synchronous and busy_timeout are settings.",
+      "languages_seen": [
+        "sqlite"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-29",
+      "still_reproduces": true
     }
   ]
 }

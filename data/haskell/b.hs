@@ -6,7 +6,7 @@ module B (probeBypass, probeTelemetry, probeState) where
 import C
 
 probeBypass :: Int -> Int
-probeBypass shape = fromJust undefined
+probeBypass shape = fromJust (head shape)
 
 probeTelemetry :: Int -> Int
 probeTelemetry msg = logInfo logError

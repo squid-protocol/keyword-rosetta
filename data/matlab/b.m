@@ -9,7 +9,7 @@ out = shape;
 end
 
 function out = probe_telemetry(msg)
-log4m(msg);
+logWarn(msg);
 logInfo(msg);
 out = msg;
 end

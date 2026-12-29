@@ -7,7 +7,7 @@ sqlite_schema;
 
 CREATE TRIGGER probe_test ON corpus (kit);
 .testcase one
-PRAGMA integrity_check;
+.lint fkey-indexes
 
 CREATE TRIGGER probe_safety ON corpus (value);
 BEGIN TRANSACTION;

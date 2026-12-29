@@ -23,8 +23,8 @@ phantom_decoy_call();
 
 (define (probe-io route)
   (read route)
-  (write route)
-  (display route))
+  (read-char route)
+  (peek-char route))
 
 (define (probe-risk payload)
   (eval payload)

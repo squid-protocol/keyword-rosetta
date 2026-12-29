@@ -7,7 +7,8 @@ let probeBypass shape =
     Option.get Unchecked.defaultof
 
 let probeTelemetry msg =
-    ILogger LogInformation
+    logger.LogInformation(msg)
+    logger.LogWarning(msg)
 
 let probeState cell =
     let message = "plain exit decoy text"
