@@ -324,7 +324,6 @@
   "pointers": {
     "core": false,
     "keywords": [
-      "Pointer",
       "pointerof",
       "to_unsafe"
     ],

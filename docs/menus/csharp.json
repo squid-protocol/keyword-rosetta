@@ -194,13 +194,7 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [
-      "Thread.Abort",
-      "Process.Start",
-      "Environment.FailFast",
-      "Environment.Exit",
-      "Application.Exit"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "immutability_locks": {

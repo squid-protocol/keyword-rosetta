@@ -177,10 +177,7 @@
   },
   "high_risk_execution": {
     "core": true,
-    "keywords": [
-      "abort",
-      "Command::new"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "immutability_locks": {

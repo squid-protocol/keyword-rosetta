@@ -130,15 +130,7 @@
   },
   "events": {
     "core": false,
-    "keywords": [
-      "EventDispatcher",
-      "dispatchEvent",
-      "Listener",
-      "dispatch",
-      "broadcast",
-      "notify",
-      "listen"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "explicit_casts": {
@@ -307,12 +299,7 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [
-      "FFI::cast",
-      "FFI::addr",
-      "FFI::scope",
-      "FFI::new"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {

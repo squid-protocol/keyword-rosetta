@@ -203,13 +203,7 @@
     "keywords": [
       "eval",
       "exec",
-      "os.system",
-      "os.exec p",
-      "pickle.loads",
-      "yaml.unsafe_load",
-      "sys.exit",
-      "os._exit",
-      "os.abort"
+      "os.exec p"
     ],
     "pattern_defined": true
   },
@@ -238,7 +232,11 @@
       "socket",
       "sqlalchemy",
       "psycopg2",
-      "asyncpg"
+      "asyncpg",
+      "sys.stdout",
+      "sys.stderr",
+      "sys.stdout.buffer",
+      "sys.stderr.buffer"
     ],
     "pattern_defined": true
   },

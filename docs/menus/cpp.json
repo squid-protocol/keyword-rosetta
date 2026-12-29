@@ -94,18 +94,7 @@
   },
   "debug_prints": {
     "core": false,
-    "keywords": [
-      "std::cout",
-      "std::cerr",
-      "std::clog",
-      "printf",
-      "fprintf",
-      "vprintf",
-      "puts",
-      "putchar",
-      "std::print",
-      "std::println"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "decorators": {
@@ -141,14 +130,7 @@
   },
   "events": {
     "core": false,
-    "keywords": [
-      "emit",
-      "slot",
-      "notify",
-      "publish",
-      "subscribe",
-      "boost::signals2"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "explicit_casts": {
@@ -254,13 +236,13 @@
   "io": {
     "core": true,
     "keywords": [
+      "fwrite",
       "std::fstream",
       "std::ifstream",
       "std::ofstream",
       "std::filesystem",
       "fopen",
       "fread",
-      "fwrite",
       "socket",
       "recv",
       "send",

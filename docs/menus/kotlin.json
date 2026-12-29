@@ -113,12 +113,7 @@
   },
   "events": {
     "core": false,
-    "keywords": [
-      "LiveData",
-      "Observer",
-      "Observable",
-      "FlowCollector"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "explicit_casts": {

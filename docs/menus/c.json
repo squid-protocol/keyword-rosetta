@@ -62,13 +62,7 @@
   },
   "debug_prints": {
     "core": false,
-    "keywords": [
-      "printf",
-      "vprintf",
-      "puts",
-      "putchar",
-      "perror"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "decorators": {

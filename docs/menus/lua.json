@@ -293,18 +293,7 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [
-      "ffi.cast",
-      "ffi.new",
-      "ffi.cdef",
-      "ffi.typeof",
-      "ffi.sizeof",
-      "ffi.alignof",
-      "ffi.offsetof",
-      "ffi.string",
-      "ffi.copy",
-      "ffi.fill"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {

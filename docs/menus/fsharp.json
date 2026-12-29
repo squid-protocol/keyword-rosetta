@@ -367,15 +367,11 @@
       "nativeptr",
       "NativePtr",
       "nativeint",
-      "byref",
-      "inref",
-      "outref",
+      "unativeint",
       "voidptr",
       "IntPtr",
       "UIntPtr",
-      "Marshal",
-      "fixed",
-      "stackalloc"
+      "fixed"
     ],
     "pattern_defined": true
   },

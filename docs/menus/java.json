@@ -346,6 +346,7 @@
   "safety_bypasses": {
     "core": true,
     "keywords": [
+      "@SafeVarargs",
       "return null",
       "@SuppressWarnings",
       "@SneakyThrows"

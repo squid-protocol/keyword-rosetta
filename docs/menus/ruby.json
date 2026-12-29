@@ -107,13 +107,7 @@
   },
   "events": {
     "core": false,
-    "keywords": [
-      "Wisper",
-      "broadcast",
-      "subscribe",
-      "ActiveSupport::Notifications.instrument",
-      "publish"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "explicit_casts": {
@@ -254,7 +248,10 @@
     "keywords": [
       "raise",
       "fail",
-      "abort"
+      "abort",
+      "exit",
+      "flunk",
+      "T.absurd"
     ],
     "pattern_defined": true
   },

@@ -341,10 +341,7 @@
   },
   "pointers": {
     "core": false,
-    "keywords": [
-      "scala.scalanative.unsafe",
-      "CFuncPtr"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "reflection_metaprogramming": {
@@ -382,11 +379,10 @@
   "safety_bypasses": {
     "core": true,
     "keywords": [
-      "null",
       "asInstanceOf",
-      "isInstanceOf",
       "Any",
       "AnyRef",
+      "unsafeNulls",
       "@unchecked"
     ],
     "pattern_defined": true
