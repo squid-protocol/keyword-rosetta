@@ -45,31 +45,7 @@
   },
   "batch": {
     "unused": {},
-    "why": "Every label is called. Each file's top-level code calls its own labels.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "calls from top-level code are not seen",
-      "wrongly_flagged": {
-        "a.bat": [
-          "probe_globals",
-          "probe_safety",
-          "probe_test"
-        ],
-        "b.bat": [
-          "probe_bypass",
-          "probe_state",
-          "probe_telemetry"
-        ],
-        "c.bat": [
-          "probe_cleanup",
-          "probe_debt",
-          "probe_todo"
-        ],
-        "main.bat": [
-          "dispatch"
-        ]
-      }
-    }
+    "why": "Every label is called. Each file's top-level code calls its own labels."
   },
   "bms": {
     "unused": {},
@@ -82,71 +58,31 @@
   "clist": {
     "unused": {
       "a.clist": [
-        "PROBE_GLOBALS",
         "PROBE_SAFETY",
         "PROBE_TEST"
       ],
       "b.clist": [
-        "PROBE_BYPASS",
         "PROBE_STATE",
         "PROBE_TELEMETRY"
       ],
       "c.clist": [
-        "PROBE_CLEANUP",
         "PROBE_DEBT",
         "PROBE_TODO"
       ]
     },
-    "why": "CLIST has no public or exported form, so every procedure nothing calls is unused: the nine in a, b and c, because main only reaches its own three.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "the first PROC is not an entry point",
-      "wrongly_flagged": {
-        "main.clist": [
-          "DISPATCH"
-        ]
-      }
-    }
+    "why": "CLIST has no public or exported form, so a procedure nothing calls is unused. The exception is a file's first PROC, where the CLIST starts when it is run by name: DISPATCH in main, and PROBE_GLOBALS, PROBE_BYPASS and PROBE_CLEANUP in a, b and c. The other six in a, b and c are unused, because main only reaches its own three."
   },
   "cobol": {
     "unused": {},
-    "why": "DISPATCH-PARA is the first paragraph, where the program starts. PROBE-BRANCH is reached by falling through from it, and is the ALTER target.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "the first paragraph is not an entry point, and fall-through and ALTER are not read",
-      "wrongly_flagged": {
-        "main.cbl": [
-          "DISPATCH-PARA",
-          "PROBE-BRANCH"
-        ]
-      }
-    }
+    "why": "DISPATCH-PARA is the first paragraph, where the program starts. PROBE-BRANCH is reached by falling through from it, and is the ALTER target."
   },
   "cpp": {
     "unused": {},
-    "why": "A function that is not `static` has external linkage, so `entry` may be used from another file.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "no modifier is read as private",
-      "wrongly_flagged": {
-        "main.cpp": [
-          "entry"
-        ]
-      }
-    }
+    "why": "A function that is not `static` has external linkage, so `entry` may be used from another file."
   },
   "crystal": {
     "unused": {},
-    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "no modifier is read as private",
-      "wrongly_flagged": {
-        "main.cr": [
-          "entry"
-        ]
-      }
-    }
+    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file."
   },
   "csd": {
     "unused": {},
@@ -166,19 +102,7 @@
         "probe-dispatch"
       ]
     },
-    "why": "Only `probe-dispatch` is unused: no animation names that @keyframes block.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "at-rule blocks are not functions, and `animation:` is not read as a use",
-      "wrongly_flagged": {
-        "main.css": [
-          "container",
-          "media",
-          "probe-io",
-          "supports"
-        ]
-      }
-    }
+    "why": "Only `probe-dispatch` is unused: no animation names that @keyframes block."
   },
   "dart": {
     "unused": {},
@@ -202,30 +126,7 @@
   },
   "fsharp": {
     "unused": {},
-    "why": "A module-level `let` is public unless marked private or internal, so every function can be used from outside.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "module-level `let` is read as private",
-      "wrongly_flagged": {
-        "a.fs": [
-          "probeGlobals",
-          "probeSafety"
-        ],
-        "b.fs": [
-          "probeBypass",
-          "probeState",
-          "probeTelemetry"
-        ],
-        "c.fs": [
-          "probeCleanup",
-          "probeDebt",
-          "probeTodo"
-        ],
-        "main.fs": [
-          "entry"
-        ]
-      }
-    }
+    "why": "A module-level `let` is public unless marked private or internal, so every function can be used from outside."
   },
   "go": {
     "unused": {
@@ -240,16 +141,7 @@
   },
   "groovy": {
     "unused": {},
-    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "no modifier is read as private",
-      "wrongly_flagged": {
-        "main.groovy": [
-          "entry"
-        ]
-      }
-    }
+    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file."
   },
   "haskell": {
     "unused": {
@@ -296,16 +188,7 @@
   },
   "kotlin": {
     "unused": {},
-    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "no modifier is read as private",
-      "wrongly_flagged": {
-        "main.kt": [
-          "entry"
-        ]
-      }
-    }
+    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file."
   },
   "livecode": {
     "unused": {},
@@ -353,16 +236,7 @@
   },
   "php": {
     "unused": {},
-    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "no modifier is read as private",
-      "wrongly_flagged": {
-        "main.php": [
-          "probe_dispatch"
-        ]
-      }
-    }
+    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file."
   },
   "pli": {
     "unused": {},
@@ -386,16 +260,7 @@
   },
   "rexx": {
     "unused": {},
-    "why": "`dispatch` is the first label, and the program falls into it from the top of the file.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "the first label is not an entry point",
-      "wrongly_flagged": {
-        "main.rexx": [
-          "dispatch"
-        ]
-      }
-    }
+    "why": "`dispatch` is the first label, and the program falls into it from the top of the file."
   },
   "ruby": {
     "unused": {
@@ -471,19 +336,7 @@
   },
   "yacc": {
     "unused": {},
-    "why": "The start rule `dispatch` uses the other three rules in main.y.",
-    "engine_gap": {
-      "issue": "squid-protocol/gitgalaxy#12569",
-      "what": "rule names on a right-hand side are not read as uses, and the start symbol is not an entry point",
-      "wrongly_flagged": {
-        "main.y": [
-          "dispatch",
-          "probe_branch",
-          "probe_io",
-          "probe_risk"
-        ]
-      }
-    }
+    "why": "The start rule `dispatch` uses the other three rules in main.y."
   },
   "yaml": {
     "unused": {},
