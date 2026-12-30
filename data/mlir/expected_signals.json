@@ -28,7 +28,8 @@
       "spec_exposure": 0,
       "ui_framework": 0,
       "units_public": 0,
-      "units_documented": 0
+      "units_documented": 0,
+      "unreferenced_functions": []
     },
     "a.mlir": {
       "branch": 0,
@@ -55,7 +56,8 @@
       "spec_exposure": 0,
       "ui_framework": 0,
       "units_public": 0,
-      "units_documented": 0
+      "units_documented": 0,
+      "unreferenced_functions": []
     },
     "b.mlir": {
       "branch": 0,
@@ -82,7 +84,8 @@
       "spec_exposure": 0,
       "ui_framework": 0,
       "units_public": 0,
-      "units_documented": 0
+      "units_documented": 0,
+      "unreferenced_functions": []
     },
     "c.mlir": {
       "branch": 0,
@@ -109,7 +112,8 @@
       "spec_exposure": 0,
       "ui_framework": 0,
       "units_public": 0,
-      "units_documented": 0
+      "units_documented": 0,
+      "unreferenced_functions": []
     }
   },
   "decoys": [
@@ -137,5 +141,5 @@
       "outcome": "contributes 0: mlir has no fragile_debt rule (stated absence, ledger mlir-profile-calls-out-only)."
     }
   ],
-  "notes": "MLIR (languages/mlir.py, gitgalaxy#3264 Phase 3) declares one rule, calls_out (`call @name`), and no func_start, so the engine extracts no unit and records no calls_out_to anywhere (calls_out_truth: expect_empty). The shell still plants real structure for the day it does: 13 `func.func` definitions (12 probes + @dispatch), one i32 argument each, @dispatch calling its three probes, and the main->a->b->c chain as a `func.func private` declaration plus a `func.call` (MLIR has no import statement). Probe bodies are intentionally near-empty; probe_debt / probe_todo carry `// HACK:` / `// TODO:` comments the profile does not read. The engine-lens secret plant sits on c.mlir (sec_hardcoded_secrets 1, report-confirmed). Locked 2026-12-07 against gitgalaxy origin/main 88ff2d7e19: verify_language.py mlir --report shows only indent_spaces and sec_hardcoded_secrets."
+  "notes": "MLIR (languages/mlir.py, gitgalaxy#3264 Phase 3) declares one rule, calls_out (`call @name`), and no func_start, so the engine extracts no unit and records no calls_out_to anywhere (calls_out_truth: expect_empty). The shell still plants real structure for the day it does: 13 `func.func` definitions (12 probes + @dispatch), one i32 argument each, @dispatch calling its three probes, and the main->a->b->c chain as a `func.func private` declaration plus a `func.call` (MLIR has no import statement). Probe bodies are intentionally near-empty; probe_debt / probe_todo carry `// HACK:` / `// TODO:` comments the profile does not read. The engine-lens secret plant sits on c.mlir (sec_hardcoded_secrets 1, report-confirmed). Locked 2026-12-07 against gitgalaxy origin/main 88ff2d7e19: verify_language.py mlir --report shows only indent_spaces and sec_hardcoded_secrets. 2026-12-30: unreferenced_functions added, the functions the engine flags as never referenced (gitgalaxy#3266, the input of risk_dead_code). Expected list and reason: docs/unreferenced_truth.json."
 }

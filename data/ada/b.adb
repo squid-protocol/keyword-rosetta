@@ -2,6 +2,8 @@
 -- decoy: nothing risky lives here and the exception word stays in prose
 with c;
 
+package body b is
+
 procedure Probe_Bypass (Shape : Integer) is
    X : Unchecked_Conversion;
 begin
@@ -19,3 +21,5 @@ begin
    Count := 1;
    Note := "plain OS_Exit decoy text";
 end Probe_State;
+
+end b;

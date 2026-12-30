@@ -1,5 +1,7 @@
 -- Keyword Rosetta control shell: ada / c
 -- decoy: tidy remarks stay in prose and the work happens elsewhere
+package body c is
+
 procedure Probe_Cleanup (Conn : Integer) is
 begin
    Finalize (Conn);
@@ -18,4 +20,6 @@ begin
    -- TODO: fill in the probe body later
    null;
 end Probe_Todo;
+
+end c;
 -- api_key = "R0SETTA-PLANT-SECRET-2026"
