@@ -140,11 +140,10 @@
     "core": false,
     "keywords": [
       "Event",
+      "Observable",
       "IEvent",
       "DelegateEvent",
       "IObservable",
-      "Observable",
-      "AddHandler",
       "RemoveHandler",
       "CLIEvent",
       "MailboxProcessor",
@@ -288,10 +287,7 @@
     "core": false,
     "keywords": [
       "AddHandler",
-      "RemoveHandler",
       "Subscribe",
-      "SubscribeOn",
-      "ObserveOn",
       "addEventListener"
     ],
     "pattern_defined": true

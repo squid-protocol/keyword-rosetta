@@ -316,12 +316,7 @@
   },
   "listeners": {
     "core": false,
-    "keywords": [
-      "subscribe",
-      "onEvent",
-      "addEventListener",
-      "watch"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "macros": {

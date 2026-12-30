@@ -10,6 +10,7 @@
   "bms-maps-have-no-invocation-by-name/risk_documentation",
   "clist-stated-absences/encapsulation",
   "csd-declarative-resource-morphology/encapsulation",
+  "dead-code-nothing-to-flag/risk_dead_code",
   "encapsulation-no-visibility-construct/encapsulation",
   "encapsulation-ratio-tracks-unplanted-local-declarations/encapsulation_ratio",
   "encapsulation-scope-is-not-visibility/encapsulation",

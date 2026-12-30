@@ -13,15 +13,15 @@
    "title": "Keyword depth: common forms the rules miss, by family and language (blind-measured checklist)"
   },
   "squid-protocol/gitgalaxy#12569": {
-   "state": "OPEN",
+   "state": "CLOSED",
    "title": "Dead-code detection flags reachable functions: default-public languages, top-level callers, first-unit entry points"
   },
   "squid-protocol/gitgalaxy#12570": {
-   "state": "OPEN",
+   "state": "CLOSED",
    "title": "db2_sql state_mutation misses FETCH ... INTO a local variable"
   },
   "squid-protocol/gitgalaxy#12571": {
-   "state": "OPEN",
+   "state": "CLOSED",
    "title": "html high_risk_execution counts srcdoc= written in page text"
   },
   "squid-protocol/gitgalaxy#2503": {

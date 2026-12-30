@@ -496,10 +496,7 @@
   },
   "time_date_logic": {
     "core": false,
-    "keywords": [
-      "std::time_t",
-      "std::localtime"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ui_framework": {

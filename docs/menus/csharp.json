@@ -452,8 +452,7 @@
   "time_date_logic": {
     "core": false,
     "keywords": [
-      "DateTimeOffset",
-      "TimeSpan"
+      "SystemClock.Instance"
     ],
     "pattern_defined": true
   },

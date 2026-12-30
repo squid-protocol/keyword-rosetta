@@ -442,13 +442,7 @@
   },
   "time_date_logic": {
     "core": false,
-    "keywords": [
-      "strtotime",
-      "DateTime",
-      "DateInterval",
-      "DatePeriod",
-      "date_create"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ui_framework": {

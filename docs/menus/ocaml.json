@@ -228,7 +228,11 @@
     "keywords": [
       "Dream.run",
       "Lwt_io.establish_server",
-      "Cohttp_lwt_unix.Server.create"
+      "Cohttp_lwt_unix.Server.create",
+      "Lwt_unix.on_signal",
+      "Printexc.set_uncaught_exception_handler",
+      "Shutdown.at_shutdown",
+      "addEventListener"
     ],
     "pattern_defined": true
   },

@@ -417,13 +417,7 @@
   },
   "time_date_logic": {
     "core": false,
-    "keywords": [
-      "std::time::Duration",
-      "std::time::Instant",
-      "std::time::SystemTime",
-      "chrono::Utc::now",
-      "chrono::Local::now"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ui_framework": {
