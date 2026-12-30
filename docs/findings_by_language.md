@@ -8,67 +8,67 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 | language | red-zone metrics | amber | n/a cells | ledgered shapes | upstream issues |
 |---|---|---|---|---|---|
-| [abap](#abap) | 1 | 0 | 0 | 8 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
-| [acs](#acs) | 4 | 0 | 7 | 4 | #5782 |
-| [ada](#ada) | 6 | 0 | 0 | 6 | #2535 #2546 #2822 #9659 |
-| [agc_assembly](#agc_assembly) | 5 | 1 | 2 | 11 | #2650 #2659 #2729 #2764 #2766 |
-| [apex](#apex) | 4 | 0 | 0 | 13 | #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
-| [assembly](#assembly) | 1 | 0 | 0 | 8 | #2535 #2727 #2764 #2858 #2869 #9659 |
-| [batch](#batch) | 15 | 0 | 24 | 3 | #3264 |
-| [bms](#bms) | 6 | 0 | 16 | 7 | #2503 #2505 #3077 |
-| [c](#c) | 1 | 1 | 0 | 14 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
-| [clist](#clist) | 10 | 1 | 7 | 2 | — |
-| [cobol](#cobol) | 1 | 1 | 0 | 22 | #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
-| [cpp](#cpp) | 1 | 1 | 0 | 12 | #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
-| [crystal](#crystal) | 7 | 2 | 0 | 6 | #2772 #2817 #9659 |
-| [csd](#csd) | 6 | 0 | 16 | 7 | #10245 #2503 #2505 #3077 #3251 |
-| [csharp](#csharp) | 6 | 0 | 0 | 12 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
-| [css](#css) | 5 | 3 | 5 | 21 | #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 #9659 |
-| [dart](#dart) | 1 | 0 | 0 | 9 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
-| [db2_sql](#db2_sql) | 13 | 1 | 1 | 8 | #2511 #2655 #2730 #2866 #9659 |
-| [dockerfile](#dockerfile) | 4 | 4 | 1 | 22 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 #9659 |
-| [embedded_python](#embedded_python) | 8 | 0 | 0 | 16 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 #9659 |
-| [fortran](#fortran) | 1 | 2 | 0 | 16 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 #9659 |
-| [fsharp](#fsharp) | 9 | 0 | 0 | 6 | #2729 #5780 #9659 |
-| [go](#go) | 7 | 5 | 0 | 16 | #12170 #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 #9879 |
-| [groovy](#groovy) | 1 | 1 | 0 | 8 | #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
-| [haskell](#haskell) | 3 | 1 | 0 | 16 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
-| [hlasm](#hlasm) | 3 | 0 | 1 | 5 | #2503 #9659 |
-| [hlo](#hlo) | 14 | 0 | 28 | 3 | #3264 |
-| [html](#html) | 10 | 4 | 4 | 18 | #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
-| [java](#java) | 1 | 1 | 0 | 10 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
-| [javascript](#javascript) | 2 | 1 | 0 | 17 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
-| [jcl](#jcl) | 11 | 3 | 3 | 21 | #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
-| [kotlin](#kotlin) | 1 | 0 | 1 | 14 | #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
-| [livecode](#livecode) | 1 | 0 | 0 | 14 | #12095 #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
-| [lua](#lua) | 1 | 2 | 0 | 16 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
-| [m4](#m4) | 1 | 1 | 3 | 13 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
-| [makefile](#makefile) | 4 | 0 | 2 | 20 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
-| [markdown](#markdown) | 9 | 0 | 28 | 11 | #2549 #2638 #2655 #2689 #2770 #2866 |
-| [matlab](#matlab) | 1 | 0 | 0 | 6 | #2535 #2547 #2730 #2731 #2765 #9659 |
-| [mlir](#mlir) | 14 | 0 | 28 | 3 | #3264 |
-| [objective-c](#objective-c) | 1 | 0 | 0 | 8 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
-| [perl](#perl) | 7 | 0 | 0 | 13 | #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
-| [php](#php) | 1 | 0 | 0 | 12 | #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
-| [pli](#pli) | 1 | 0 | 0 | 3 | #9659 |
-| [postgresql](#postgresql) | 7 | 2 | 1 | 7 | #2655 #2730 #2866 #9659 |
-| [powershell](#powershell) | 3 | 0 | 0 | 11 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
-| [python](#python) | 7 | 1 | 0 | 15 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
-| [rexx](#rexx) | 2 | 1 | 2 | 4 | #2503 #2504 #2730 |
-| [ruby](#ruby) | 6 | 1 | 0 | 11 | #2535 #2546 #2547 #2727 #2731 #2817 #2822 #2878 |
-| [rust](#rust) | 5 | 1 | 0 | 12 | #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
-| [scala](#scala) | 1 | 0 | 0 | 11 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
-| [scheme](#scheme) | 1 | 0 | 0 | 11 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
-| [shell](#shell) | 1 | 0 | 2 | 14 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
-| [solidity](#solidity) | 1 | 0 | 3 | 13 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
-| [sqlite](#sqlite) | 10 | 2 | 3 | 20 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
-| [swift](#swift) | 6 | 0 | 0 | 15 | #12170 #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
-| [tcl](#tcl) | 1 | 0 | 0 | 11 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
-| [typescript](#typescript) | 1 | 1 | 0 | 15 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
-| [yacc](#yacc) | 6 | 0 | 2 | 11 | #2644 #2689 #2729 #2770 #9659 |
-| [yaml](#yaml) | 3 | 3 | 1 | 17 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
-| [zig](#zig) | 1 | 1 | 0 | 11 | #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
-| [zscript](#zscript) | 2 | 0 | 5 | 4 | — |
+| [abap](#abap) | 1 | 0 | 0 | 9 | #2535 #2650 #2659 #2730 #2731 #2765 #2824 #9659 |
+| [acs](#acs) | 4 | 0 | 7 | 5 | #5782 |
+| [ada](#ada) | 1 | 0 | 0 | 8 | #2535 #2546 #2822 #9659 |
+| [agc_assembly](#agc_assembly) | 5 | 1 | 2 | 13 | #2650 #2659 #2729 #2764 #2766 |
+| [apex](#apex) | 4 | 0 | 0 | 15 | #12170 #2535 #2536 #2545 #2546 #2671 #2730 #2731 #2765 #2782 #2783 #2878 #9659 |
+| [assembly](#assembly) | 1 | 0 | 0 | 9 | #2535 #2727 #2764 #2858 #2869 #9659 |
+| [batch](#batch) | 15 | 0 | 24 | 4 | #12569 #3264 |
+| [bms](#bms) | 6 | 0 | 16 | 8 | #2503 #2505 #3077 |
+| [c](#c) | 1 | 1 | 0 | 15 | #2535 #2546 #2655 #2689 #2729 #2730 #2731 #2765 #2841 #2852 #2878 #9659 |
+| [clist](#clist) | 10 | 1 | 7 | 5 | #12569 |
+| [cobol](#cobol) | 1 | 1 | 0 | 23 | #12569 #2535 #2537 #2538 #2655 #2661 #2689 #2729 #2770 #2798 #2805 #2822 #2827 #2852 #2863 #9659 |
+| [cpp](#cpp) | 1 | 1 | 0 | 13 | #12569 #2535 #2546 #2655 #2730 #2731 #2765 #2822 #2878 #9659 |
+| [crystal](#crystal) | 7 | 2 | 0 | 8 | #12170 #12569 #2772 #2817 #9659 |
+| [csd](#csd) | 6 | 0 | 16 | 8 | #10245 #2503 #2505 #3077 #3251 |
+| [csharp](#csharp) | 6 | 0 | 0 | 14 | #2535 #2546 #2730 #2731 #2822 #2858 #2878 #2882 #9659 |
+| [css](#css) | 5 | 3 | 5 | 22 | #12569 #2549 #2655 #2689 #2729 #2752 #2766 #2770 #2866 #2878 #9659 |
+| [dart](#dart) | 1 | 0 | 0 | 10 | #2535 #2651 #2689 #2730 #2731 #2852 #2878 #9659 |
+| [db2_sql](#db2_sql) | 13 | 1 | 1 | 10 | #12570 #2511 #2655 #2730 #2866 #9659 |
+| [dockerfile](#dockerfile) | 4 | 4 | 1 | 23 | #2535 #2546 #2547 #2549 #2689 #2728 #2729 #2730 #2731 #2765 #2766 #2770 #2792 #2798 #2822 #2856 #2866 #2875 #9659 |
+| [embedded_python](#embedded_python) | 8 | 0 | 0 | 17 | #2535 #2548 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2852 #2869 #2875 #9659 |
+| [fortran](#fortran) | 1 | 2 | 0 | 17 | #2535 #2540 #2546 #2650 #2659 #2729 #2730 #2731 #2765 #2822 #2858 #2878 #9659 |
+| [fsharp](#fsharp) | 9 | 0 | 0 | 7 | #12569 #2729 #5780 #9659 |
+| [go](#go) | 7 | 5 | 0 | 19 | #12170 #2535 #2542 #2546 #2655 #2689 #2730 #2731 #2765 #2869 #9345 #9659 #9879 |
+| [groovy](#groovy) | 1 | 1 | 0 | 9 | #12569 #2535 #2689 #2730 #2731 #2770 #2782 #2783 #2869 #2878 |
+| [haskell](#haskell) | 3 | 1 | 0 | 17 | #2535 #2689 #2729 #2765 #2770 #2772 #2822 #2869 #2871 #9659 |
+| [hlasm](#hlasm) | 3 | 0 | 1 | 6 | #2503 #9659 |
+| [hlo](#hlo) | 14 | 0 | 28 | 4 | #3264 |
+| [html](#html) | 10 | 4 | 4 | 20 | #12571 #2549 #2645 #2650 #2655 #2659 #2689 #2729 #2766 #2770 #2866 |
+| [java](#java) | 1 | 1 | 0 | 12 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2878 #9659 |
+| [javascript](#javascript) | 2 | 1 | 0 | 19 | #2535 #2539 #2655 #2689 #2730 #2731 #2765 #2770 #2841 #2878 #9659 |
+| [jcl](#jcl) | 11 | 3 | 3 | 23 | #12170 #2610 #2655 #2689 #2729 #2732 #2733 #2770 #2798 #2806 #2822 #2841 |
+| [kotlin](#kotlin) | 1 | 0 | 1 | 15 | #12569 #2535 #2545 #2546 #2689 #2730 #2731 #2765 #2770 #2798 #9659 |
+| [livecode](#livecode) | 1 | 0 | 0 | 15 | #12095 #2535 #2546 #2547 #2650 #2659 #2729 #2731 #2765 #2822 #2869 #2878 #9659 |
+| [lua](#lua) | 1 | 2 | 0 | 17 | #2535 #2546 #2547 #2657 #2689 #2729 #2730 #2731 #2766 #2770 #2822 #2841 #2852 #2878 #9659 |
+| [m4](#m4) | 1 | 1 | 3 | 14 | #2535 #2689 #2731 #2765 #2766 #2770 #2872 |
+| [makefile](#makefile) | 4 | 0 | 2 | 21 | #2535 #2546 #2648 #2655 #2729 #2730 #2731 #2822 #2851 #2872 #2888 #2918 #9659 |
+| [markdown](#markdown) | 9 | 0 | 28 | 12 | #2549 #2638 #2655 #2689 #2770 #2866 |
+| [matlab](#matlab) | 1 | 0 | 0 | 7 | #2535 #2547 #2730 #2731 #2765 #9659 |
+| [mlir](#mlir) | 14 | 0 | 28 | 4 | #3264 |
+| [objective-c](#objective-c) | 1 | 0 | 0 | 9 | #2535 #2545 #2546 #2765 #2773 #2882 #9659 |
+| [perl](#perl) | 2 | 0 | 0 | 16 | #12170 #2535 #2546 #2670 #2689 #2730 #2731 #2765 #2766 #2770 #2852 #2878 |
+| [php](#php) | 1 | 0 | 0 | 13 | #12569 #2535 #2541 #2546 #2689 #2730 #2731 #2770 #2852 #2878 #9659 |
+| [pli](#pli) | 1 | 0 | 0 | 4 | #9659 |
+| [postgresql](#postgresql) | 7 | 2 | 1 | 9 | #12170 #2655 #2730 #2866 #9659 |
+| [powershell](#powershell) | 3 | 0 | 0 | 12 | #2535 #2545 #2546 #2547 #2656 #2727 #2765 #2822 #9659 |
+| [python](#python) | 7 | 1 | 0 | 17 | #2535 #2536 #2655 #2658 #2689 #2729 #2730 #2731 #2770 #2817 #2878 #9659 |
+| [rexx](#rexx) | 2 | 1 | 2 | 6 | #12569 #2503 #2504 #2730 |
+| [ruby](#ruby) | 6 | 1 | 0 | 12 | #2535 #2546 #2547 #2727 #2731 #2817 #2822 #2878 |
+| [rust](#rust) | 5 | 1 | 0 | 13 | #2535 #2655 #2689 #2730 #2731 #2765 #2770 #2869 #2878 #9659 |
+| [scala](#scala) | 1 | 0 | 0 | 12 | #2535 #2689 #2729 #2730 #2731 #2765 #2770 #2869 #9659 |
+| [scheme](#scheme) | 1 | 0 | 0 | 12 | #2535 #2537 #2689 #2730 #2731 #2765 #2770 #2827 #9659 |
+| [shell](#shell) | 1 | 0 | 2 | 15 | #2535 #2547 #2727 #2731 #2766 #2822 #2858 #2888 #9659 |
+| [solidity](#solidity) | 1 | 0 | 3 | 14 | #2535 #2545 #2689 #2730 #2731 #2765 #2770 #2882 #9659 |
+| [sqlite](#sqlite) | 10 | 2 | 3 | 21 | #2535 #2547 #2549 #2655 #2730 #2765 #2772 #2792 #2822 #2841 #2866 #9659 |
+| [swift](#swift) | 6 | 0 | 0 | 16 | #12170 #2535 #2543 #2546 #2730 #2731 #2765 #2772 #2822 #2858 #9659 |
+| [tcl](#tcl) | 1 | 0 | 0 | 12 | #2535 #2546 #2727 #2731 #2765 #2766 #2822 #2841 #9659 |
+| [typescript](#typescript) | 1 | 1 | 0 | 17 | #2535 #2546 #2655 #2689 #2730 #2731 #2765 #2770 #2773 #2822 #2878 #9659 |
+| [yacc](#yacc) | 6 | 0 | 2 | 12 | #12569 #2644 #2689 #2729 #2770 #9659 |
+| [yaml](#yaml) | 3 | 3 | 1 | 18 | #2549 #2646 #2647 #2689 #2729 #2732 #2770 #2822 #2866 #9659 |
+| [zig](#zig) | 1 | 1 | 0 | 13 | #12170 #2535 #2545 #2651 #2730 #2731 #2765 #2766 #2772 #9659 |
+| [zscript](#zscript) | 2 | 0 | 5 | 5 | — |
 
 ## abap
 
@@ -82,6 +82,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.abap | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `abap-args-counts-call-site-keywords` | upstream-bug | [#2824](https://github.com/squid-protocol/gitgalaxy/issues/2824) | (notes) | main.abap records args 7 for 4 declared parameters |
 | `doc-ownership-author-collision-batch2` | upstream-bug | [#2650](https://github.com/squid-protocol/gitgalaxy/issues/2650) [#2659](https://github.com/squid-protocol/gitgalaxy/issues/2659) | — | each language's doc rule included a bare AUTHOR/Author:/meta-name=author alternative that the ownership rule already owns exclusively, so every header author line double… |
@@ -111,6 +112,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `acs-sandboxed-vm-stated-absences` | intended-morphology | [#5782](https://github.com/squid-protocol/gitgalaxy/issues/5782) | — | acs (Action Code Script, the Hexen/ZDoom map-scripting language) defines no rule for class_start, doc, encapsulation, high_risk_execution, immutability_locks, safety_byp… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | (notes) | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `sandboxed-vm-safety-score-without-high-risk-execution` | intended-morphology | — | (notes) | acs scores risk_safety_score 12.860 (-58%) and zscript scores 13.920 (-54%) against the irc0 stratum median of 30.583 |
 
@@ -126,11 +128,6 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
-- 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
-- 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
-- 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
-- 🔴 `popularity`: 0 vs median 0.75 (-100%)
-- 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -139,6 +136,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.adb | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.adb | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `ada-perl-imports-resolved-to-no-file` | intended-morphology | — | (notes) | The shells did not follow SPEC's rule that the import chain be resolvable |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `ada-end-if-branch-inflation` | keyword-overlap | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | (notes) | ada's closing 'end if' re-matches \bif\b: every well-formed if statement counts branch at least twice (if + end if) |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
 
@@ -171,6 +170,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `units-public-main-outside-api-contract` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D2: is_public per function is the union of three sources -- A) the unit's own header matches the language's api rule, B) the unit's name appears i… |
 | `agc-assembly-class-start-no-struct-pseudoop` | intended-morphology | — | — | AGC's real 1960s YUL/GAP instruction set (agc_assembly.py:99-101, comment: 'AGC lacks native objects') has no struct/record-defining pseudo-op -- its data/memory constru… |
+| `agc-dispatch-calls-every-probe` | intended-morphology | — | — | DISPATCH in main.agc transfers (TC) to all 12 probes, not only its own three, so main.agc has call edges to b.agc and c.agc on top of the a, b, c chain: five edges where… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
 | `encapsulation-no-visibility-construct` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | Under the gitgalaxy#2766 contract these languages have no per-name non-public marker at all: zig's hiding is the unmarked default (no private keyword; the old rule's 154… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
@@ -204,7 +205,9 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.cls | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.cls | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
+| `apex-dml-is-io-and-state` | keyword-overlap | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | io 5 against 3: `insert items;` and `update items;`, planted for state_mutation in b.cls, are database writes |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `args-call-site-counting-apex-groovy` | upstream-bug | [#2783](https://github.com/squid-protocol/gitgalaxy/issues/2783) [#2782](https://github.com/squid-protocol/gitgalaxy/issues/2782) | (notes) | Split out of ts-callparen-args on 2026-09-06 when squid-protocol/gitgalaxy#2773 fixed that entry's typescript and objective-c arms but not these two |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
@@ -231,6 +234,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.asm | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `globals-contract-2858` | upstream-bug | [#2858](https://github.com/squid-protocol/gitgalaxy/issues/2858) | — | The globals rule had no stated contract; its two open-defect cells were two one-owner/ambiguity misfires (csharp's `Environment.` prefix counting the planted `Environmen… |
 | `safety-contract-2869` | upstream-bug | [#2869](https://github.com/squid-protocol/gitgalaxy/issues/2869) | — | The safety rule had no stated contract; its two open-defect cells were two diseases each |
 | `api-export-names-suppress-orphan-credit` | upstream-question | [#2727](https://github.com/squid-protocol/gitgalaxy/issues/2727) | — | In these four the api plant NAMES the probe functions -- `global probe_x` (NASM), `Export-ModuleMember -Function probe_x`, `module_function :probe_x`, `namespace export … |
@@ -272,6 +276,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `batch-derived-metrics-from-unmodelled-rules` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | — | These eleven batch cells are downstream of the stated absences in batch-profile-calls-and-labels-only, not independent findings |
 | `batch-profile-calls-and-labels-only` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | main.bat | languages/batch.py (gitgalaxy#3264 Phase 3, #3338) declares two code-stream rules, calls_out (line-start `call [:]name`) and func_start (a `:label` that is the target of… |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
@@ -302,6 +307,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `encapsulation-ratio-tracks-unplanted-local-declarations` | engine-semantic | — | — | signal_processor.py L515-L522: encapsulation_ratio = 1 - globals / (core_var_decl + globals), and 1.0 by definition when both are zero |
 | `bms-declarative-screen-morphology` | intended-morphology | [#2505](https://github.com/squid-protocol/gitgalaxy/issues/2505) | (notes) | BMS (gitgalaxy#2505, PR #3074: .bms divorced from jcl into its own profile) is a purely declarative CICS 3270 screen definition in HLASM macro form -- the DFHMSD/DFHMDI/… |
 | `bms-maps-have-zero-cyclomatic-complexity` | intended-morphology | [#3077](https://github.com/squid-protocol/gitgalaxy/issues/3077) | — | Surfaced the moment gitgalaxy#3077 routed bms through Mode A: once the 13 named DFHMDI maps extract as function-units (functions_found 0 -> 13), their per-function compl… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `planted-comment-tags-exceed-zero-median` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposur… |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
@@ -328,6 +334,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.c | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.c | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `assert-overlaps-safety-and-test` | keyword-overlap | [#2852](https://github.com/squid-protocol/gitgalaxy/issues/2852) | (notes) | python's test rule includes \bassert\b and the safety rule includes assert: one planted assert counts both |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
@@ -366,7 +373,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `clist-derived-metrics-from-stated-absences` | intended-morphology | — | — | These follow from clist-stated-absences |
 | `clist-stated-absences` | intended-morphology | — | (notes) | clist.py (gitgalaxy#8625) sets these ten keys to None, each for a language reason, not an engine gap |
+| `clist-string-decoy-needs-a-set` | intended-morphology | — | — | state_mutation 3 against 2: the third is `SET &NOTE = &STR(plain EXIT decoy text)` in main.clist |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
@@ -405,6 +415,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
 | `cobol-2661-author-doc-collision` | upstream-bug | [#2661](https://github.com/squid-protocol/gitgalaxy/issues/2661) | (notes) | cobol's doc rule lists AUTHOR in the same bare-tag alternative that its ownership rule owns exclusively -- the shape gitgalaxy#2659 fixed for agc_assembly/fortran/liveco… |
 | `cobol-hyphen-identifier-debt-leak` | upstream-bug | [#2537](https://github.com/squid-protocol/gitgalaxy/issues/2537) | c.cpy | Debt rules are whole-text, not comment-anchored, and '-' is a regex word boundary: HACK-LEVEL (data item, 2 code occurrences) counts fragile_debt, PROBE-TODO (paragraph … |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `test-contract-2852` | upstream-bug | [#2852](https://github.com/squid-protocol/gitgalaxy/issues/2852) | — | The test rule had no stated contract and its three open-defect cells were two diseases: c and embedded_python counted safety's planted runtime assert (C1 -- c's rule end… |
 | `cobol-area-b-bare-token-paragraph` | upstream-question | [#2538](https://github.com/squid-protocol/gitgalaxy/issues/2538) | (notes) | A bare token + period in Area B (CEE3DMP |
 | `cobol-entry-args-outside-mode-a-window` | upstream-question | [#2863](https://github.com/squid-protocol/gitgalaxy/issues/2863) | (notes) | cobol avg_func_args reads 0.0 against a median 1.0 (-100%) even though all nine probe paragraphs in a/b/c declare a parameter (`ENTRY 'PROBE-X' USING ARGV-BLOCK`, plante… |
@@ -436,6 +447,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
 | `branch-counts-non-decision-keywords` | upstream-question | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | The branch rule counts a keyword that is not a runtime decision, one per language, each documented in the manifest notes and each a corollary of the branch contract gitg… |
@@ -470,6 +482,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
 | `package-manifest-adds-a-graph-node` | intended-morphology | — | (notes) | betweenness_score javascript and python 0.05 against a median of 0.0833335, with identical dependency_links (3) and popularity (0.75) -- so the DAG's edges are right and… |
+| `ensure-and-errdefer-are-also-cleanup` | keyword-overlap | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | cleanup 3 against 2: the third is in the safety probe, crystal `ensure` and zig `errdefer` |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `crystal-api-rule-top-level-def` | upstream-question | — | (notes) | crystal's api rule matches only a column-0 `fun` (a C-callable export) and the web frameworks' `get|post|put|patch|delete "/path"` route macros |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
@@ -501,6 +515,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `encapsulation-ratio-tracks-unplanted-local-declarations` | engine-semantic | — | — | signal_processor.py L515-L522: encapsulation_ratio = 1 - globals / (core_var_decl + globals), and 1.0 by definition when both are zero |
 | `bms-maps-have-zero-cyclomatic-complexity` | intended-morphology | [#3077](https://github.com/squid-protocol/gitgalaxy/issues/3077) | — | Surfaced the moment gitgalaxy#3077 routed bms through Mode A: once the 13 named DFHMDI maps extract as function-units (functions_found 0 -> 13), their per-function compl… |
 | `csd-declarative-resource-morphology` | intended-morphology | [#3251](https://github.com/squid-protocol/gitgalaxy/issues/3251) | (notes) | CSD (gitgalaxy#3251, languages/csd.py) is the CICS resource-definition language: a deck of DEFINE TRANSACTION / DEFINE PROGRAM / DEFINE FILE .. |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `planted-comment-tags-exceed-zero-median` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposur… |
 | `csd-args-rule-has-no-capture-group-header-split` | upstream-bug | [#10245](https://github.com/squid-protocol/gitgalaxy/issues/10245) | (notes) | RESOLVED by gitgalaxy#10327 (captures the declared value in the args rule so a record reads 1 arg; avg_func_args 1.0, in band) |
 
@@ -526,9 +541,11 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 |---|---|---|---|---|
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `csharp-namespace-using-names-no-file` | engine-semantic | — | — | `using a;` imports a namespace, and a C# namespace has no file of its own, so the engine draws no edge (import contract C7, engine core/csharp_namespaces.py, gitgalaxy#9… |
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.cs | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.cs | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `csharp-environment-exit-is-global-and-danger` | keyword-overlap | [#2858](https://github.com/squid-protocol/gitgalaxy/issues/2858) | (notes) | csharp globals 3 vs a median of 2 |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
@@ -581,6 +598,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `no-lock-construct-sync-locks` | intended-morphology | — | — | No lock/serialization construct exists, per-language: css and html -- markup and styling have no shared mutable state to serialize (html's closest stability idioms reado… |
 | `batch5-tier2-morphology-shapes` | keyword-overlap | — | (notes) | Collective entry for Tier-2 finditer/report-confirmed shapes, detailed per-manifest: css at-rules triple-count (func+branch, @supports also safety; args tracks @import u… |
 | `css-import-url-io-triple-overlap` | keyword-overlap | [#2752](https://github.com/squid-protocol/gitgalaxy/issues/2752) | (notes) | io stays None correctly, but css.py's inline comment gives the wrong reason ('url()/@import don't block a computational thread'); that doesn't hold against html's own io… |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
 | `orphan-detection-is-name-recurrence` | upstream-bug | [#2549](https://github.com/squid-protocol/gitgalaxy/issues/2549) [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | detector.py L1383 is the whole definition of orphaned_logic: `elif len(func_name) > 3 and token_counts[func_name] <= 1` -- a function is an orphan when its identifier ap… |
 | `api-column-is-rule-hits-only` | upstream-question | [#2729](https://github.com/squid-protocol/gitgalaxy/issues/2729) | — | raw_arch_api is the api RULE count, snapshotted before galaxyscope.py L2228's Contextual Baseline Fix converts orphans into api (#2536 added the snapshot; see the api-co… |
@@ -607,6 +625,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `composite-nonlinearity-amplifies-in-band-inputs` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) | — | These are the shape cells that survive every other explanation, and they are the interesting ones: mainstream procedural languages whose every INPUT is in band -- branch… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.dart | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
 | `test-contract-2852` | upstream-bug | [#2852](https://github.com/squid-protocol/gitgalaxy/issues/2852) | — | The test rule had no stated contract and its three open-defect cells were two diseases: c and embedded_python counted safety's planted runtime assert (C1 -- c's rule end… |
@@ -650,6 +669,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | — | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
 | `db2-sql-connect-to-resolves-no-file` | intended-morphology | [#2511](https://github.com/squid-protocol/gitgalaxy/issues/2511) | — | DB2 SQL has no file-include construct: SPUFI/DSNTEP2/the CLP execute one script top to bottom, and the language's only real dependency form is CONNECT TO <database> -- w… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
+| `db2-sql-writes-counted-and-fetch-into-missed` | upstream-bug | [#12570](https://github.com/squid-protocol/gitgalaxy/issues/12570) | — | state_mutation 6 against 2 |
 | `sql-procedure-header-unwrapped-args-split` | upstream-bug | — | (notes) | db2_sql measures avg_func_args 5.0 and postgresql measures avg_func_args 3.0 against the corpus median 1.0 (+400% and +200%) while planting exactly one parameter per rou… |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
@@ -691,6 +712,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `tech-debt-floor-census-rebased-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | With the census layer honest (gitgalaxy#2866), these four tech-debt cells stopped inheriting their explanation from raw_state_unreferenced (the cells were out of band be… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `encapsulation-no-visibility-construct` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | Under the gitgalaxy#2766 contract these languages have no per-name non-public marker at all: zig's hiding is the unmarked default (no private keyword; the old rule's 154… |
 | `func-start-dockerfile-instruction-blocks` | intended-morphology | [#2856](https://github.com/squid-protocol/gitgalaxy/issues/2856) | — | dockerfile reads func_start 17 against a corpus median of 13 because a Dockerfile is a sequence of build instructions, not a twelve-probe function file: RUN/CMD/ENTRYPOI… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
@@ -733,6 +755,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-mutation-2817-plain-reassignment` | engine-semantic | [#2817](https://github.com/squid-protocol/gitgalaxy/issues/2817) | (notes) | gitgalaxy#2817 (deferred from #2765): state_mutation now counts a plain assignment statement -- `x = v`, `obj.attr = v`, `d[k] = v` -- in python, embedded_python and rub… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.py | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `embedded-python-classifier-import-floor` | intended-morphology | [#2875](https://github.com/squid-protocol/gitgalaxy/issues/2875) | — | embedded_python import reads 7 against the cross-language median of 3, and cannot read less than 4: the language IS its import |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
 | `batch4-dual-keyword-overlaps` | keyword-overlap | — | — | Collective entry for batch 4's finditer-confirmed dual-rule keywords, each detailed in its language's manifest notes: agc RESUME (cleanup+branch), livecode global (globa… |
@@ -765,6 +788,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | (notes) | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | — | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `fortran-common-globals-safety-dual-classification` | intended-morphology | — | — | fortran reads safety_bypasses 3 against a planted 2 because probe_globals plants a COMMON block, which legitimately fires BOTH rules |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `fortran-goto-dual-branch-highrisk` | keyword-overlap | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | (notes) | GOTO is in both fortran's branch rule and its high_risk_execution rule — one planted GOTO counts both |
@@ -805,6 +829,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `fsharp-api-needs-module-header` | engine-semantic | [#2729](https://github.com/squid-protocol/gitgalaxy/issues/2729) | (notes) | fsharp's api rule matches only a column-0 `module X` / `namespace X` header or a signature file's `val x :` |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `fsharp-juxtaposed-call-invisible` | upstream-bug | [#5780](https://github.com/squid-protocol/gitgalaxy/issues/5780) | (notes) | F# applies a function by juxtaposition (`probeBranch argv`); the shared C-style calls_out rule needs `name(` or `name (` |
 | `fsharp-nested-block-comment-not-stripped` | upstream-bug | [#5780](https://github.com/squid-protocol/gitgalaxy/issues/5780) | main.fs | The lexical family for fsharp is recursive_block but no family handles the `(* *)` pair, so a `(* .. |
 | `fsharp-open-module-not-resolved-to-file` | upstream-bug | [#5780](https://github.com/squid-protocol/gitgalaxy/issues/5780) | (notes) | `open A` names the implicit module of a.fs (F# capitalises the file stem), but fsharp is not in CASE_INSENSITIVE_IMPORT_LANGS and the stem fallback rejects stems under 3… |
@@ -848,7 +873,10 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.go | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `visibility-morphology-encapsulation` | engine-semantic | — | (notes) | Languages whose visibility IS a naming/declaration convention count it wholesale: go's encapsulation rule counts every lowercase top-level symbol (7-9 per corpus file), … |
+| `bounds-file-lowers-pagerank-go` | intended-morphology | — | — | pagerank 0.1667 against 0.224: go's flat shell draws no import edge (module-tree-import-resolvers-flat-shell-layout), so rank is spread evenly, and bounds.go makes it on… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
+| `go-package-comment-is-doc` | intended-morphology | — | — | doc 5 against 1: in Go, a comment block directly above `package main` is the package's doc comment, and each file opens with one |
 | `go-log-fatal-is-also-a-log-call` | keyword-overlap | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | (notes) | The 12-27 keyword-depth rulings (gitgalaxy#12170; holdout case go-telemetry-holdout-02 'log.Fatalf fatal log call: counted') make log.Fatal/log.Panic (and the f/ln forms… |
 | `safety-contract-2869` | upstream-bug | [#2869](https://github.com/squid-protocol/gitgalaxy/issues/2869) | — | The safety rule had no stated contract; its two open-defect cells were two diseases each |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
@@ -878,6 +906,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.groovy | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `args-call-site-counting-apex-groovy` | upstream-bug | [#2783](https://github.com/squid-protocol/gitgalaxy/issues/2783) [#2782](https://github.com/squid-protocol/gitgalaxy/issues/2782) | (notes) | Split out of ts-callparen-args on 2026-09-06 when squid-protocol/gitgalaxy#2773 fixed that entry's typescript and objective-c arms but not these two |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
 | `safety-contract-2869` | upstream-bug | [#2869](https://github.com/squid-protocol/gitgalaxy/issues/2869) | — | The safety rule had no stated contract; its two open-defect cells were two diseases each |
 
@@ -908,6 +937,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.hs | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `units-documented-structural-absences` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D3: units_documented cannot read 1 for jcl -- it declares NO `doc` rule at all (same shape as the pre-existing api-no-rule-defined entry), so doc_… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
 | `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
 | `probe-idiom-collides-with-measured-signal` | intended-morphology | — | — | A probe's required idiom is legitimately also the signal being measured, so the surplus cannot be authored away without breaking the probe it belongs to |
@@ -941,6 +971,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | — | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `hlasm-stated-absences` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | Both rules are None by real morphology, not engine gap (gitgalaxy#2503's landing; the profile documents each inline) |
 | `planted-comment-tags-exceed-zero-median` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposur… |
 
@@ -979,6 +1010,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `hlo-derived-metrics-from-unmodelled-rules` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | — | These seven hlo cells are downstream of the stated absences in hlo-profile-calls-out-only, not independent findings |
 | `hlo-profile-calls-out-only` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | main.hlo | languages/hlo.py (gitgalaxy#3264) declares exactly one rule, calls_out (`calls=` / `to_apply=`), and analysis_lens.py lists hlo among STRUCTURAL_ASSETS with no strictnes… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
@@ -1019,6 +1051,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `encapsulation-no-visibility-construct` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | Under the gitgalaxy#2766 contract these languages have no per-name non-public marker at all: zig's hiding is the unmarked default (no private keyword; the old rule's 154… |
 | `html-2578-declarative-globals-state-mutation-morphology` | intended-morphology | — | — | html has no native idiom for scoped-vs-global variables or state mutation -- it is purely declarative markup; both concepts are inherently imperative/scripting concepts … |
 | `html-func-start-counts-script-elements` | intended-morphology | — | main.html | html reads func_start 9 corpus-wide (main 2, a 3, b 1, c 3) against the SPEC's planted 13 function definitions, and the gap is the language, not the plant: markup declar… |
@@ -1026,6 +1059,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `doc-ownership-author-collision-batch2` | upstream-bug | [#2650](https://github.com/squid-protocol/gitgalaxy/issues/2650) [#2659](https://github.com/squid-protocol/gitgalaxy/issues/2659) | — | each language's doc rule included a bare AUTHOR/Author:/meta-name=author alternative that the ownership rule already owns exclusively, so every header author line double… |
 | `html-script-func-start-unreachable` | upstream-bug | [#2549](https://github.com/squid-protocol/gitgalaxy/issues/2549) | main.html | html's func_start rule (<script>/<style> tags) never fires end-to-end: the polyglot splitter consumes the tags before html's rules run (micro-repro: <script>var x=1;</sc… |
+| `html-srcdoc-counted-in-page-text` | upstream-bug | [#12571](https://github.com/squid-protocol/gitgalaxy/issues/12571) | — | high_risk_execution 3 against 2: the third is `srcdoc="withheld"` in the visible text of b.html, the string decoy |
 | `html-srcdoc-invisible-execution-gap` | upstream-bug | [#2645](https://github.com/squid-protocol/gitgalaxy/issues/2645) | — | html's high_risk_execution is None and the srcdoc attribute is invisible engine-wide: a file of just <iframe srcdoc="<script>eval(1)</script>"> scores state_danger=0 (mi… |
 | `orphan-detection-is-name-recurrence` | upstream-bug | [#2549](https://github.com/squid-protocol/gitgalaxy/issues/2549) [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | detector.py L1383 is the whole definition of orphaned_logic: `elif len(func_name) > 3 and token_counts[func_name] <= 1` -- a function is an orphan when its identifier ap… |
 | `api-column-is-rule-hits-only` | upstream-question | [#2729](https://github.com/squid-protocol/gitgalaxy/issues/2729) | — | raw_arch_api is the api RULE count, snapshotted before galaxyscope.py L2228's Contextual Baseline Fix converts orphans into api (#2536 added the snapshot; see the api-co… |
@@ -1055,6 +1089,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.java | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.java | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `bounds-file-lowers-betweenness` | intended-morphology | — | — | betweenness_score 0.05 against 0.0833: bounds.<ext> is a fifth file that nothing imports, and centrality is divided by the number of files |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
@@ -1087,6 +1123,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | a.js | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `bounds-file-lowers-closeness` | intended-morphology | — | — | closeness_score 0.1597 against 0.2396: bounds.<ext> and the package manifest are two files outside the import chain, and closeness is scaled by the share of files that a… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `package-manifest-adds-a-graph-node` | intended-morphology | — | — | betweenness_score javascript and python 0.05 against a median of 0.0833335, with identical dependency_links (3) and popularity (0.75) -- so the DAG's edges are right and… |
 | `identifier-name-token-collision` | keyword-overlap | [#2841](https://github.com/squid-protocol/gitgalaxy/issues/2841) | (notes) | Token signals match ordinary identifiers that happen to spell a keyword: js probeIo's parameter named 'path' counts io +1 (path is a js io keyword) |
@@ -1141,12 +1179,14 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `jcl-sync-locks-disp-enq-question` | engine-semantic | [#2733](https://github.com/squid-protocol/gitgalaxy/issues/2733) | — | Real serialization morphology with a rule-design conflict: DISP=OLD/MOD request an exclusive system ENQ on a dataset (DISP=SHR shared) -- z/OS's native lock idiom, and t… |
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `units-documented-structural-absences` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D3: units_documented cannot read 1 for jcl -- it declares NO `doc` rule at all (same shape as the pre-existing api-no-rule-defined entry), so doc_… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `jcl-no-const-no-metaprogramming` | intended-morphology | — | — | immutability_locks: JCL has no const concept |
 | `no-async-construct-concurrency` | intended-morphology | — | — | No async-execution construct exists in these languages, per-language: css -- declarative styling; animations/transitions are declarative timelines the renderer schedules… |
 | `no-visibility-construct-encapsulation` | intended-morphology | — | — | No visibility/privacy construct: jcl -- PROCs and symbolic parameters are parameterization, not privacy; nothing in JCL syntax hides one statement from another |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `batch4-dual-keyword-overlaps` | keyword-overlap | — | (notes) | Collective entry for batch 4's finditer-confirmed dual-rule keywords, each detailed in its language's manifest notes: agc RESUME (cleanup+branch), livecode global (globa… |
 | `batch5-tier2-morphology-shapes` | keyword-overlap | — | — | Collective entry for Tier-2 finditer/report-confirmed shapes, detailed per-manifest: css at-rules triple-count (func+branch, @supports also safety; args tracks @import u… |
+| `jcl-if-and-cond-are-safety-and-branch` | keyword-overlap | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | safety 4 against 2: the two planted COND= operands, plus the two `IF (RC ...)` statements planted for branch in main.jcl |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
 | `io-contract-2841` | upstream-bug | [#2841](https://github.com/squid-protocol/gitgalaxy/issues/2841) | — | The io rule had no stated contract and its four open-defect cells were four different diseases: javascript's bare-token alternation counted probeIo's `path` parameter (C… |
 | `comment-stream-rules-missing-jcl-yaml` | upstream-question | [#2732](https://github.com/squid-protocol/gitgalaxy/issues/2732) | (notes) | RESOLVED by gitgalaxy#2732 (PR #2736); corpus plants land in this repo's companion PR |
@@ -1181,6 +1221,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `kotlin-object-dual-globals-classstart` | intended-morphology | — | (notes) | kotlin's object declaration is the globals plant AND counts class_start (a.kt class_start 2) — a documented tier-1 exception to the no-classes tripwire, like cobol's PRO… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
 | `kotlin-return-in-branch` | upstream-question | [#2545](https://github.com/squid-protocol/gitgalaxy/issues/2545) | (notes) | kotlin's branch rule counts return: every file's branch = returns + real branch keywords (main.kt 8 = 5 returns + if/else/when; files with only returns record branch 3) |
 
@@ -1205,6 +1246,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.lc | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.lc | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `livecode-sync-locks-stated-absence-12095` | intended-morphology | [#12095](https://github.com/squid-protocol/gitgalaxy/issues/12095) | — | livecode.py sets sync_locks to None by real morphology, not engine gap (gitgalaxy#12095) |
 | `batch4-dual-keyword-overlaps` | keyword-overlap | — | — | Collective entry for batch 4's finditer-confirmed dual-rule keywords, each detailed in its language's manifest notes: agc RESUME (cleanup+branch), livecode global (globa… |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
@@ -1242,6 +1284,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.lua | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.lua | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `encapsulation-scope-is-not-visibility` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | The encapsulation contract (gitgalaxy#2766, docs/encapsulation_rule_contract.md C4) states one hit as a declaration-position marker excluding a name from the public surf… |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
@@ -1276,6 +1319,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.m4 | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `units-documented-structural-absences` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D3: units_documented cannot read 1 for jcl -- it declares NO `doc` rule at all (same shape as the pre-existing api-no-rule-defined entry), so doc_… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `encapsulation-no-visibility-construct` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | Under the gitgalaxy#2766 contract these languages have no per-name non-public marker at all: zig's hiding is the unmarked default (no private keyword; the old rule's 154… |
 | `m4-class-start-no-object-concept` | intended-morphology | — | — | GNU M4 is a pure text-substitution macro processor; neither M4 nor Autoconf (the corpus's real-world use case) has any record/object/type-declaration concept |
 | `m4-macros-mutable-by-design` | intended-morphology | — | — | The engine's own registry records the rationale in-code: m4.py annotates the None rule with 'M4 macros are mutable by design' |
@@ -1316,6 +1360,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `units-documented-structural-absences` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D3: units_documented cannot read 1 for jcl -- it declares NO `doc` rule at all (same shape as the pre-existing api-no-rule-defined entry), so doc_… |
 | `units-public-main-outside-api-contract` | engine-semantic | — | — | gitgalaxy#2908 Phase 2 D2: is_public per function is the union of three sources -- A) the unit's own header matches the language's api rule, B) the unit's name appears i… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `makefile-class-start-no-entity-declaration` | intended-morphology | — | — | GNU Make's model is variables plus file/phony targets; it has no entity or type-declaration concept |
 | `makefile-gini-toplevel-conditionals-inherency` | intended-morphology | [#2918](https://github.com/squid-protocol/gitgalaxy/issues/2918) | — | GNU Make's top-level conditionals (ifeq/ifdef/else) execute at parse time and sit outside every target slice by grammar, so a per-unit inequality metric over target reci… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
@@ -1361,6 +1406,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `secrets-lens-inert-formats` | engine-semantic | — | — | The SPEC's engine-lens secret plant (one comment-form `api_key = "R0SETTA-PLANT-SECRET-2026"` in every language's c.<ext>, 46/46) reads a uniform 25.0 in 44 languages; m… |
 | `tech-debt-floor-census-rebased-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | — | With the census layer honest (gitgalaxy#2866), these four tech-debt cells stopped inheriting their explanation from raw_state_unreferenced (the cells were out of band be… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `markdown-lit-plane-morphology` | intended-morphology | [#2638](https://github.com/squid-protocol/gitgalaxy/issues/2638) | (notes) | markdown is a markup format deliberately measured on the lit_* literary plane (engine markdown.py wires ONLY lit_code_blocks/lit_diagrams/lit_headers/lit_links; detector… |
 | `markdown-prose-is-doc-morphology` | intended-morphology | — | — | markdown's entire prose content is its documentation surface: prism classifies the non-blank .md lines as doc_loc (34 across the 4 shells vs median 12, +183%) |
 | `markdown-prose-nonplanted-inputs` | intended-morphology | — | — | Markdown is prose: no execution model (concurrency, sync_locks), no visibility construct (encapsulation), no const/freeze concept (immutability_locks), no metaprogrammin… |
@@ -1384,6 +1430,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.m | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
 | `orphan-conversion-opaque-counts` | upstream-question | [#2547](https://github.com/squid-protocol/gitgalaxy/issues/2547) | — | On languages without a same-file call graph the orphan census includes non-function shapes, so the orphan->api conversion count diverges from visible function counts: sh… |
 
@@ -1421,6 +1468,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `mlir-derived-metrics-from-unmodelled-rules` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | — | These seven mlir cells are downstream of the stated absences in mlir-profile-calls-out-only, not independent findings |
 | `mlir-profile-calls-out-only` | engine-semantic | [#3264](https://github.com/squid-protocol/gitgalaxy/issues/3264) | main.mlir | languages/mlir.py (gitgalaxy#3264 Phase 3) declares exactly one rule, calls_out (`call @name`), and analysis_lens.py lists mlir among STRUCTURAL_ASSETS with no strictnes… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
@@ -1443,6 +1491,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.mm | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `ts-callparen-args` | engine-semantic | [#2773](https://github.com/squid-protocol/gitgalaxy/issues/2773) | (notes) | typescript's args rule counts statement-position call parens (describe(kit), expect(kit)) in addition to declaration params — a.ts args 5 for 3 declarations (finditer-co… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `ownership-contract-2882` | upstream-bug | [#2882](https://github.com/squid-protocol/gitgalaxy/issues/2882) | — | The ownership rule had no stated contract; its one open-defect cell (solidity 4 vs 1) was the rule reading the `// SPDX-License-Identifier:` line -- a license identifier… |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
 | `kotlin-return-in-branch` | upstream-question | [#2545](https://github.com/squid-protocol/gitgalaxy/issues/2545) | (notes) | kotlin's branch rule counts return: every file's branch = returns + real branch keywords (main.kt 8 = 5 returns + if/else/when; files with only returns record branch 3) |
@@ -1459,12 +1508,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 
 **Out-of-band metrics** (vs the cross-language median):
 
-- 🔴 `betweenness_score`: 0 vs median 0.0833335 (-100%)
-- 🔴 `closeness_score`: 0 vs median 0.239583 (-100%)
-- 🔴 `dependency_density`: 0 vs median 0.015 (-100%)
 - 🔴 `high_risk_execution`: 5 vs median 2 (+150%)
-- 🔴 `popularity`: 0 vs median 0.75 (-100%)
-- 🔴 `producer_ratio`: 0 vs median 0.5 (-100%)
 - 🔴 `risk_dead_code`: 0 vs median 5.78688 (-100%)
 
 | defect | type | issue | evidence in this folder | summary |
@@ -1472,12 +1516,15 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `api-declared-orphans-are-not-new-surface` | engine-semantic | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | api_orphan_credit drops 3 -> 0 in a/b/c (makefile 4 -> 3 in c.mk) across 25 languages, and it is the intended consequence of gitgalaxy#2731 landing as gitgalaxy#2734 |
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
-| `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.pl | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
-| `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.pl | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.pm | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
+| `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.pm | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `visibility-morphology-encapsulation` | engine-semantic | — | — | Languages whose visibility IS a naming/declaration convention count it wholesale: go's encapsulation rule counts every lowercase top-level symbol (7-9 per corpus file), … |
+| `ada-perl-imports-resolved-to-no-file` | intended-morphology | — | (notes) | The shells did not follow SPEC's rule that the import chain be resolvable |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
 | `encapsulation-scope-is-not-visibility` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | The encapsulation contract (gitgalaxy#2766, docs/encapsulation_rule_contract.md C4) states one hit as a declaration-position marker excluding a name from the public surf… |
 | `assert-overlaps-safety-and-test` | keyword-overlap | [#2852](https://github.com/squid-protocol/gitgalaxy/issues/2852) | — | python's test rule includes \bassert\b and the safety rule includes assert: one planted assert counts both |
+| `perl-string-eval-is-reflection` | keyword-overlap | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | reflection_metaprogramming 2 against 0: `eval "1"` and `eval "2"`, planted for safety_bypasses in b.pl, compile a string as code |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
 | `perl-pod-delimiter-double-count` | upstream-bug | [#2670](https://github.com/squid-protocol/gitgalaxy/issues/2670) | (notes) | perl's doc rule lists =cut in the same alternation as the POD openers and nothing pairs them, so a correctly closed POD block counts doc=2 (opener + =cut) |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
@@ -1486,8 +1533,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
 - **main.pl** · `# decoy: this suite never spawns a process and the qx word stays in prose` (comment): contributes 0 -- prism strips the comment surface. Prose fires high_risk_execution 1, ipc_rpc_bridges 1 when the marker is removed; ipc_rpc_bridges is not a manifest key, so not listed in signals. Designated comment decoy for this language (keyword-rosetta#73): the decoy: lines in a/b/c are shell furniture, not decoys.
-- **b.pl** · `my $note = "plain system() decoy text"; (probe_state)` (string): danger-only decoy (#17 redesign): "system()" COUNTS from inside the literal (+1), undampened — probe_state carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 2->0, safety 1->0, io 1->0, state_mutation 9->3. Ledger: string-literal-selective-shielding, state-flux-branch-weighting 2026-09-08 #2878: the literal carries the rule's anchored form (contract C2) so it keeps asserting the stream contract's +1.
-- **c.pl** · `my $hack_level = $level` (code): inert for debt, but the assignment counts state +1 (perl counts $var =)
+- **b.pm** · `my $note = "plain system() decoy text"; (probe_state)` (string): danger-only decoy (#17 redesign): "system()" COUNTS from inside the literal (+1), undampened — probe_state carries no safety keyword, so the Silencer Region never fires. Retiring the shared sentence also dropped branch 2->0, safety 1->0, io 1->0, state_mutation 9->3. Ledger: string-literal-selective-shielding, state-flux-branch-weighting 2026-09-08 #2878: the literal carries the rule's anchored form (contract C2) so it keeps asserting the stream contract's +1.
+- **c.pm** · `my $hack_level = $level` (code): inert for debt, but the assignment counts state +1 (perl counts $var =)
 - **main.pl** · `phantom_decoy_call` (comment): Graph Single-Comment Cluster Decoy (Rule 5 Exempt Fallback): Language lacks multi-line block comments, fell back to single-line cluster. Asserts the phantom call contributes 0 to the `calls_out_to` topology.
 
 </details>
@@ -1509,6 +1556,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
 | `test-contract-2852` | upstream-bug | [#2852](https://github.com/squid-protocol/gitgalaxy/issues/2852) | — | The test rule had no stated contract and its three open-defect cells were two diseases: c and embedded_python counted safety's planted runtime assert (C1 -- c's rule end… |
 | `php-open-tag-counts-branch` | upstream-question | [#2541](https://github.com/squid-protocol/gitgalaxy/issues/2541) | (notes) | The <?php open tag's ? matches php's branch rule bare ternary-? alternation (finditer-confirmed): EVERY php file records branch >= 1 from its own open tag |
@@ -1533,6 +1581,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `risk-safety-score-decoy-file-shortcircuit` | engine-semantic | — | — | _calc_safety returns 0.0 the moment attack_hits == 0 (signal_processor.py -- the same zero-input short-circuit family as risk-api-exposure-zero-api-shortcircuit), and th… |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
@@ -1567,6 +1616,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `tech-debt-floor-census-rebased-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | With the census layer honest (gitgalaxy#2866), these four tech-debt cells stopped inheriting their explanation from raw_state_unreferenced (the cells were out of band be… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
+| `postgresql-fetch-into-is-io-and-state` | keyword-overlap | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | state_mutation 4 against 2: the two `FETCH cur INTO v;` lines planted for io in main.sql also write the variable |
 | `sql-procedure-header-unwrapped-args-split` | upstream-bug | — | (notes) | db2_sql measures avg_func_args 5.0 and postgresql measures avg_func_args 3.0 against the corpus median 1.0 (+400% and +200%) while planting exactly one parameter per rou… |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
@@ -1592,6 +1643,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.ps1, c.ps1 | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.ps1 | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
 | `powershell-2656-param-if-switch-not-api` | upstream-bug | [#2656](https://github.com/squid-protocol/gitgalaxy/issues/2656) | — | powershell's api rule's bare-identifier alternative lacked the keyword exclusions func_start/args already carry, so param(/if(/switch( lines miscounted as API surface --… |
@@ -1634,6 +1686,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-mutation-2817-plain-reassignment` | engine-semantic | [#2817](https://github.com/squid-protocol/gitgalaxy/issues/2817) | (notes) | gitgalaxy#2817 (deferred from #2765): state_mutation now counts a plain assignment statement -- `x = v`, `obj.attr = v`, `d[k] = v` -- in python, embedded_python and rub… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | a.py | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `bounds-file-lowers-closeness` | intended-morphology | — | — | closeness_score 0.1597 against 0.2396: bounds.<ext> and the package manifest are two files outside the import chain, and closeness is scaled by the share of files that a… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
 | `package-manifest-adds-a-graph-node` | intended-morphology | — | — | betweenness_score javascript and python 0.05 against a median of 0.0833335, with identical dependency_links (3) and popularity (0.75) -- so the DAG's edges are right and… |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
@@ -1664,9 +1718,11 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `rexx-host-command-string-is-code` | engine-semantic | — | — | high_risk_execution 3 against 2: the third is the string decoy `'plain interpret decoy text'` in main.rexx |
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | — | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
 | `planted-comment-tags-exceed-zero-median` | intended-morphology | [#2503](https://github.com/squid-protocol/gitgalaxy/issues/2503) | — | dead_code and spec_exposure read 1 against a 0 cross-language median in every language whose shell PLANTS them: SPEC's api/encapsulation/ownership/dead_code/spec_exposur… |
 | `rexx-stated-absences` | intended-morphology | [#2504](https://github.com/squid-protocol/gitgalaxy/issues/2504) | (notes) | All three rules are None by real morphology, not engine gap (gitgalaxy#2504's landing; the profile documents each inline) |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
 
@@ -1695,6 +1751,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.rb | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `state-mutation-2817-plain-reassignment` | engine-semantic | [#2817](https://github.com/squid-protocol/gitgalaxy/issues/2817) | (notes) | gitgalaxy#2817 (deferred from #2765): state_mutation now counts a plain assignment statement -- `x = v`, `obj.attr = v`, `d[k] = v` -- in python, embedded_python and rub… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.rb | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
@@ -1733,6 +1790,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `path-and-extension-modifiers` | engine-semantic | [#2655](https://github.com/squid-protocol/gitgalaxy/issues/2655) | — | signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cro… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | — | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
 | `high-risk-execution-contract-2878` | upstream-bug | [#2878](https://github.com/squid-protocol/gitgalaxy/issues/2878) | — | The high_risk_execution rule had no stated contract; its one open-defect cell (agc_assembly 2 vs 3) was a ledger cross-product, not a rule defect (see string-decoy-unpla… |
 | `safety-contract-2869` | upstream-bug | [#2869](https://github.com/squid-protocol/gitgalaxy/issues/2869) | — | The safety rule had no stated contract; its two open-defect cells were two diseases each |
@@ -1761,6 +1819,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `control-flow-ratio-denominator-is-a-vocabulary-tally` | engine-semantic | [#2689](https://github.com/squid-protocol/gitgalaxy/issues/2689) [#2770](https://github.com/squid-protocol/gitgalaxy/issues/2770) | — | control_flow_ratio = branch / (branch + structural_boundaries) (gitgalaxy detector.py:1288) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.scala | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `safety-contract-2869` | upstream-bug | [#2869](https://github.com/squid-protocol/gitgalaxy/issues/2869) | — | The safety rule had no stated contract; its two open-defect cells were two diseases each |
@@ -1789,6 +1848,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `function-body-length-morphology` | engine-semantic | — | — | The residual shape cells after gitgalaxy#2689's other four mechanisms are accounted for, and they are all the same thing seen from two directions: identical planted inte… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.scm | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `api-declared-orphans-blind-to-non-word-names` | upstream-bug | [#2827](https://github.com/squid-protocol/gitgalaxy/issues/2827) | (notes) | api_orphan_credit reads 3 in a/b/c for both languages where it should read 0 |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
@@ -1818,6 +1878,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `shell-test-brackets-in-branch` | engine-semantic | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | (notes) | shell's branch rule counts the test brackets [ and ] as branch tokens (finditer on main.sh: if,[,],then,fi = 5 for one conditional) — every bracketed test costs +2 branc… |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.sh | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `encapsulation-scope-is-not-visibility` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | The encapsulation contract (gitgalaxy#2766, docs/encapsulation_rule_contract.md C4) states one hit as a declaration-position marker excluding a name from the public surf… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `shell-class-start-no-oop-morphology` | intended-morphology | — | — | Comment at shell.py:119-121: 'Shell is strictly procedural.' The one candidate construct, associative arrays (`declare -A`), is a data-structure instance, not a type/ent… |
@@ -1854,6 +1915,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `solidity-io-observable-output-via-events` | engine-semantic | — | — | solidity.py's io rule is None with an explicit comment ('EVM blockchains are closed systems') |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.sol | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `no-async-construct-concurrency` | intended-morphology | — | — | No async-execution construct exists in these languages, per-language: css -- declarative styling; animations/transitions are declarative timelines the renderer schedules… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `solidity-telemetry-stated-absence` | intended-morphology | — | (notes) | solidity.py (gitgalaxy#12484, Part of gitgalaxy#12170) sets telemetry to None for a language reason, not an engine gap |
@@ -1902,6 +1964,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `api-no-plantable-idiom` | intended-morphology | [#2730](https://github.com/squid-protocol/gitgalaxy/issues/2730) | (notes) | Seven languages define an api rule and still record 0 after the gitgalaxy#2729 wave, for two distinct reasons, both measured in the real pipeline before the plant was re… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
 | `sqlite-concurrency-stated-absence` | intended-morphology | — | (notes) | sqlite.py (gitgalaxy#12484, Part of gitgalaxy#12170) sets concurrency to None for a language reason, not an engine gap |
 | `sqlite-dot-read-dual-import-io` | keyword-overlap | [#2841](https://github.com/squid-protocol/gitgalaxy/issues/2841) | (notes) | ^.read counts BOTH import and io (finditer-confirmed) — every corpus chain link adds +1 io in sqlite |
@@ -1941,6 +2004,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.swift | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.swift | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `swift-logger-constructor-is-not-a-log-call` | intended-morphology | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | (notes) | The 12-27 keyword-depth telemetry rule (gitgalaxy#12194/#12170, engine #12293) counts a log CALL, never a declaration or a construction: os_log, os_signpost, `Logger(..)… |
@@ -1973,6 +2037,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `state-flux-branch-weighting` | engine-semantic | [#2546](https://github.com/squid-protocol/gitgalaxy/issues/2546) | b.tcl | state_mutation is recorded x3 when branch context exists in the file ('flux' semantics, matching the state_flux column name) |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.tcl | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `encapsulation-scope-is-not-visibility` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | The encapsulation contract (gitgalaxy#2766, docs/encapsulation_rule_contract.md C4) states one hit as a declaration-position marker excluding a name from the public surf… |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
@@ -2006,6 +2071,8 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.ts | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `ts-callparen-args` | engine-semantic | [#2773](https://github.com/squid-protocol/gitgalaxy/issues/2773) | (notes) | typescript's args rule counts statement-position call parens (describe(kit), expect(kit)) in addition to declaration params — a.ts args 5 for 3 declarations (finditer-co… |
+| `bounds-file-lowers-betweenness` | intended-morphology | — | — | betweenness_score 0.05 against 0.0833: bounds.<ext> is a fifth file that nothing imports, and centrality is divided by the number of files |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
 | `api-double-count-inflates-scored-api` | upstream-bug | [#2731](https://github.com/squid-protocol/gitgalaxy/issues/2731) | — | `_calc_api_exposure` and `_calc_documentation` read the ADJUSTED api (`arch_api` = rule hits + converted orphans); the report measures the RAW rule count, so no derivati… |
 | `branch-contract-2822` | upstream-bug | [#2822](https://github.com/squid-protocol/gitgalaxy/issues/2822) | — | gitgalaxy#2822 gave branch a stated contract (docs/branch_rule_contract.md): one hit is a keyword or operator that opens a runtime choice between control-flow paths -- t… |
@@ -2047,6 +2114,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `no-async-construct-concurrency` | intended-morphology | — | — | No async-execution construct exists in these languages, per-language: css -- declarative styling; animations/transitions are declarative timelines the renderer schedules… |
 | `no-lock-construct-sync-locks` | intended-morphology | — | — | No lock/serialization construct exists, per-language: css and html -- markup and styling have no shared mutable state to serialize (html's closest stability idioms reado… |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
+| `dead-code-flags-reachable-functions` | upstream-bug | [#12569](https://github.com/squid-protocol/gitgalaxy/issues/12569) | — | The engine flags functions the program does reach |
 | `yacc-union-class-start-gap` | upstream-question | [#2644](https://github.com/squid-protocol/gitgalaxy/issues/2644) | — | yacc's class_start is None, but bison's %union { .. |
 
 <details><summary>Decoy outcomes (file-level evidence)</summary>
@@ -2080,6 +2148,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
 | `unreferenced-census-contract-2866` | engine-semantic | [#2866](https://github.com/squid-protocol/gitgalaxy/issues/2866) | (notes) | These four languages declare invocation_model: positional (gitgalaxy#2866, joining jcl's #2806 declaration), so the unreferenced_by_name census is not computed and the c… |
 | `args-no-parameter-surface-morphology` | intended-morphology | — | (notes) | The corpus's function construct takes no parameter list in these languages, so `args` and `avg_func_args` read low by morphology, not by an authoring gap |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `no-lock-construct-sync-locks` | intended-morphology | — | — | No lock/serialization construct exists, per-language: css and html -- markup and styling have no shared mutable state to serialize (html's closest stability idioms reado… |
 | `no-visibility-construct-encapsulation` | intended-morphology | — | — | No visibility/privacy construct: jcl -- PROCs and symbolic parameters are parameterization, not privacy; nothing in JCL syntax hides one statement from another |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
@@ -2111,10 +2180,12 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
 | `string-literal-selective-shielding` | engine-semantic | [#2535](https://github.com/squid-protocol/gitgalaxy/issues/2535) | b.zig | Keywords inside one string literal ('if eval fails, try open') count toward branch (+2), safety (+1), io (+1) but eval does NOT count toward high_risk_execution (routes … |
 | `string-literals-masked-decoy-inert-2026-11` | engine-semantic | [#9659](https://github.com/squid-protocol/gitgalaxy/issues/9659) | — | gitgalaxy#9628 (python + 18 brace languages) and #9659 (ruby, shell, perl, r, julia, lua, powershell, elixir, erlang, haskell, ocaml, fsharp, scheme, matlab) mask string… |
+| `dead-code-private-entry-is-unused` | intended-morphology | — | — | The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct |
 | `encapsulation-is-language-idiom` | intended-morphology | — | — | The SPEC probe table does not plant `encapsulation`: it appears in 8 of 46 manifests, and only because the rule fires on constructs the probes write for other reasons |
 | `encapsulation-no-visibility-construct` | intended-morphology | [#2766](https://github.com/squid-protocol/gitgalaxy/issues/2766) | — | Under the gitgalaxy#2766 contract these languages have no per-name non-public marker at all: zig's hiding is the unmarked default (no private keyword; the old rule's 154… |
 | `immutability-locks-contract-2772` | intended-morphology | [#2772](https://github.com/squid-protocol/gitgalaxy/issues/2772) | — | Rule-absence declaration (docs/GATING.md n/a semantics, the html/globals precedent) plus the contract record |
 | `non-planted-rules-match-idiom-and-planted-tokens` | intended-morphology | — | — | The 'non-planted keyword extraction' group scores the registry signals the risk formulas read that the SPEC probe table never plants |
+| `ensure-and-errdefer-are-also-cleanup` | keyword-overlap | [#12170](https://github.com/squid-protocol/gitgalaxy/issues/12170) | — | cleanup 3 against 2: the third is in the safety probe, crystal `ensure` and zig `errdefer` |
 | `state-mutation-contract-2765` | upstream-bug | [#2765](https://github.com/squid-protocol/gitgalaxy/issues/2765) | — | gitgalaxy#2765 gave state_mutation a stated contract (docs/state_mutation_rule_contract.md): one hit is a statement that writes a new value into state that already exist… |
 | `indented-declaration-globals` | upstream-question | [#2651](https://github.com/squid-protocol/gitgalaxy/issues/2651) | — | dart's and zig's globals rules match final/const/var initializations at ANY indentation — function-local declarations count as globals (dart b/c +1 each from local final… |
 | `kotlin-return-in-branch` | upstream-question | [#2545](https://github.com/squid-protocol/gitgalaxy/issues/2545) | — | kotlin's branch rule counts return: every file's branch = returns + real branch keywords (main.kt 8 = 5 returns + if/else/when; files with only returns record branch 3) |
@@ -2139,6 +2210,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 | defect | type | issue | evidence in this folder | summary |
 |---|---|---|---|---|
 | `census-requires-git-tracked` | engine-semantic | — | — | GalaxyScope's census enumerates git-tracked files only; an untracked folder scans as '0 files mapped' with no per-file warning |
+| `dead-code-nothing-to-flag` | intended-morphology | — | — | The engine flags no function, so the score is 0 |
 | `sandboxed-vm-safety-score-without-high-risk-execution` | intended-morphology | — | (notes) | acs scores risk_safety_score 12.860 (-58%) and zscript scores 13.920 (-54%) against the irc0 stratum median of 30.583 |
 | `zscript-no-doc-test-telemetry-convention` | intended-morphology | — | — | zscript.py sets doc, telemetry and test to None |
 | `zscript-sandboxed-vm-no-process-or-thread-surface` | intended-morphology | — | — | zscript.py sets concurrency, high_risk_execution and sync_locks to None |
