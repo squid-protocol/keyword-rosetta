@@ -2902,12 +2902,14 @@
     {
       "id": "dead-code-private-entry-is-unused",
       "signal": "risk_dead_code",
-      "verdict": "The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct. The score differs between these languages because it divides by file length and applies the path multiplier (path-and-extension-modifiers). risk_dead_code scores functions nothing in the program calls (gitgalaxy#3266, engine #12286, 2026-12-27); before that it scored commented-out code. The right answer is 0 or a few functions, so the corpus median falls between two groups and most languages sit outside its band whichever group they are in. The reason per language is in docs/unreferenced_truth.json, and tools/check_unreferenced_truth.py holds each manifest's unreferenced_functions to it by name.",
+      "verdict": "The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct. The score differs between these languages because it divides by file length and applies the path multiplier (path-and-extension-modifiers). risk_dead_code scores functions nothing in the program calls (gitgalaxy#3266, engine #12286, 2026-12-27); before that it scored commented-out code. The right answer is 0 or a few functions, so the corpus median falls between two groups and most languages sit outside its band whichever group they are in. The reason per language is in docs/unreferenced_truth.json, and tools/check_unreferenced_truth.py holds each manifest's unreferenced_functions to it by name. css and clist (since engine #12605) have no private marker: the flags there are the @keyframes block no animation names, and the six CLIST procedures nothing calls.",
       "languages_seen": [
         "agc_assembly",
         "apex",
         "assembly",
+        "clist",
         "csharp",
+        "css",
         "go",
         "haskell",
         "java",
@@ -2940,18 +2942,25 @@
         "abap",
         "acs",
         "ada",
+        "batch",
         "bms",
         "c",
+        "cobol",
+        "cpp",
+        "crystal",
         "csd",
         "dart",
         "db2_sql",
         "dockerfile",
         "embedded_python",
         "fortran",
+        "fsharp",
+        "groovy",
         "hlasm",
         "hlo",
         "html",
         "jcl",
+        "kotlin",
         "livecode",
         "lua",
         "markdown",
@@ -2959,11 +2968,14 @@
         "mlir",
         "objective-c",
         "perl",
+        "php",
         "pli",
         "postgresql",
         "python",
+        "rexx",
         "scala",
         "sqlite",
+        "yacc",
         "yaml",
         "zscript"
       ],
@@ -2977,7 +2989,7 @@
     {
       "id": "dead-code-flags-reachable-functions",
       "signal": "risk_dead_code",
-      "verdict": "The engine flags functions the program does reach. batch: calls made from top-level code are not seen. cobol, rexx, clist: the first paragraph, label or PROC, where the program starts, is not treated as an entry point (cobol also falls through to PROBE-BRANCH, which ALTER targets). yacc: rule names on a right-hand side are not read as uses, and the start symbol is not an entry point. css: at-rule blocks are counted as functions, and `animation:` is not read as a use. kotlin, groovy, php, crystal, cpp, fsharp: a function with no modifier is public, but only a written-out marker is read as public. The names are in docs/unreferenced_truth.json under engine_gap. In clist nine of the ten flags are right. risk_dead_code scores functions nothing in the program calls (gitgalaxy#3266, engine #12286, 2026-12-27); before that it scored commented-out code. The right answer is 0 or a few functions, so the corpus median falls between two groups and most languages sit outside its band whichever group they are in. The reason per language is in docs/unreferenced_truth.json, and tools/check_unreferenced_truth.py holds each manifest's unreferenced_functions to it by name.",
+      "verdict": "The engine flags functions the program does reach. batch: calls made from top-level code are not seen. cobol, rexx, clist: the first paragraph, label or PROC, where the program starts, is not treated as an entry point (cobol also falls through to PROBE-BRANCH, which ALTER targets). yacc: rule names on a right-hand side are not read as uses, and the start symbol is not an entry point. css: at-rule blocks are counted as functions, and `animation:` is not read as a use. kotlin, groovy, php, crystal, cpp, fsharp: a function with no modifier is public, but only a written-out marker is read as public. The names are in docs/unreferenced_truth.json under engine_gap. In clist nine of the ten flags are right. risk_dead_code scores functions nothing in the program calls (gitgalaxy#3266, engine #12286, 2026-12-27); before that it scored commented-out code. The right answer is 0 or a few functions, so the corpus median falls between two groups and most languages sit outside its band whichever group they are in. The reason per language is in docs/unreferenced_truth.json, and tools/check_unreferenced_truth.py holds each manifest's unreferenced_functions to it by name. FIXED 2026-12-30 by engine #12605: all of these names are cleared, and docs/unreferenced_truth.json has no engine_gap left.",
       "languages_seen": [
         "batch",
         "clist",
@@ -2997,7 +3009,8 @@
       "upstream_issue": "squid-protocol/gitgalaxy#12569",
       "investigated_by": "claude-opus-5-6",
       "validated_at": "2026-12-30",
-      "still_reproduces": true
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12605"
     },
     {
       "id": "bounds-file-lowers-betweenness",
@@ -3201,7 +3214,7 @@
     {
       "id": "html-srcdoc-counted-in-page-text",
       "signal": "high_risk_execution",
-      "verdict": "high_risk_execution 3 against 2: the third is `srcdoc=\"withheld\"` in the visible text of b.html, the string decoy. It is not an attribute there and creates no document. The rule does not check that it is inside a tag.",
+      "verdict": "high_risk_execution 3 against 2: the third is `srcdoc=\"withheld\"` in the visible text of b.html, the string decoy. It is not an attribute there and creates no document. The rule does not check that it is inside a tag. FIXED 2026-12-30 by engine #12605: the attribute must sit inside an open tag, so the decoy reads 0.",
       "languages_seen": [
         "html"
       ],
@@ -3210,16 +3223,17 @@
       "upstream_issue": "squid-protocol/gitgalaxy#12571",
       "investigated_by": "claude-opus-5-6",
       "validated_at": "2026-12-30",
-      "still_reproduces": true
+      "still_reproduces": false,
+      "resolved_by": "squid-protocol/gitgalaxy#12605"
     },
     {
       "id": "db2-sql-writes-counted-and-fetch-into-missed",
       "signal": "state_mutation",
-      "verdict": "state_mutation 6 against 2. The four extra are real writes planted for other signals: two `VALUES (...) INTO HACK_LEVEL` (globals), `DELETE FROM` (cleanup) and `TRUNCATE TABLE` (high_risk_execution). The rule also misses the two `FETCH C1 INTO V;` lines in main.sql, which postgresql counts, so the right number is 8.",
+      "verdict": "state_mutation 8 against 2. All eight are real writes. Two are the planted probes, and six are writes planted for other signals: two `VALUES (...) INTO HACK_LEVEL` (globals), `DELETE FROM` (cleanup), `TRUNCATE TABLE` (high_risk_execution) and, since engine #12605 (gitgalaxy#12570), the two `FETCH C1 INTO V;` lines in main.sql.",
       "languages_seen": [
         "db2_sql"
       ],
-      "disposition": "upstream-bug",
+      "disposition": "intended-morphology",
       "status": "validated",
       "upstream_issue": "squid-protocol/gitgalaxy#12570",
       "investigated_by": "claude-opus-5-6",
