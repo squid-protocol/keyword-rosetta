@@ -46,6 +46,7 @@ import statistics
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import _registry
@@ -1966,6 +1967,10 @@ def main():
     colmap = vl._signal_columns()
     all_totals, all_risks, all_struct, all_measures, zero_dep, all_units, all_fams = (
         {}, {}, {}, {}, {}, {}, {})
+    # Each scan is its own process in its own temp folder, so they run side by side;
+    # results are read in language order, so the output does not depend on timing.
+    pool = ThreadPoolExecutor(max_workers=min(4, os.cpu_count() or 1))
+    scans = {lang: pool.submit(gather, lang, colmap) for lang in languages}
     for lang in languages:
         print(f"scanning {lang}...")
         (
@@ -1976,10 +1981,11 @@ def main():
             zero_dep[lang],
             all_units[lang],
             all_fams[lang],
-        ) = gather(lang, colmap)
+        ) = scans[lang].result()
         # Fail on the FIRST degraded scan rather than after all 46: the mode is a
         # property of the binary, so language 1 already settles it.
         if zero_dep[lang] and not allow_zero_dependency:
+            pool.shutdown(wait=False, cancel_futures=True)
             print(
                 f"ABORT: {lang} scanned in Zero-Dependency Mode. Network metrics are "
                 "NULL there, so pagerank silently drops out of the comparison and the "

@@ -25,7 +25,8 @@
       "fragile_debt": 0,
       "planned_debt": 0,
       "units_public": 0,
-      "units_documented": 1
+      "units_documented": 1,
+      "unreferenced_functions": []
     },
     "a.sql": {
       "import": 1,
@@ -47,7 +48,8 @@
       "fragile_debt": 0,
       "planned_debt": 0,
       "units_public": 0,
-      "units_documented": 0
+      "units_documented": 0,
+      "unreferenced_functions": []
     },
     "b.sql": {
       "import": 1,
@@ -69,7 +71,8 @@
       "planned_debt": 0,
       "safety_bypasses": 2,
       "units_public": 0,
-      "units_documented": 0
+      "units_documented": 0,
+      "unreferenced_functions": []
     },
     "c.sql": {
       "import": 0,
@@ -93,7 +96,8 @@
       "ownership": 0,
       "high_risk_execution": 0,
       "units_public": 0,
-      "units_documented": 0
+      "units_documented": 0,
+      "unreferenced_functions": []
     }
   },
   "decoys": [
@@ -133,5 +137,5 @@
       "outcome": "Graph Block-Comment Decoy (Rule 5): Asserts that multi-line block comments are successfully stripped by the literal shielder before Information Flow Graph extraction. The phantom call contributes 0 to the `calls_out_to` topology."
     }
   ],
-  "notes": "Functions are CREATE OR REPLACE FUNCTION / PROCEDURE statements with LANGUAGE plpgsql $$ bodies (13 corpus-wide; probe_safety is a PROCEDURE because COMMIT/ROLLBACK are only legal there); that evidence (AS $$, LANGUAGE plpgsql) is what resolves .sql to postgresql over db2_sql/sqlite. NO CREATE TABLE/VIEW/TYPE anywhere keeps class_start 0 as a live tripwire; api is 0 (the rule accepts only CREATE VIEW, which is also class_start). import is CREATE EXTENSION a|b|c (the rule and _dependency_capture are extension-only). args counts one parameter list per function (13 corpus-wide). doc/ownership from the main.sql header comments, as in sqlite. invocation_model: positional (Mode E statement buckets): no unreferenced_by_name census, so it must read absent in the report, not maximal. safety is COMMIT + ROLLBACK, not EXCEPTION WHEN, which would add a branch. safety_bypasses is DISABLE TRIGGER + NO FORCE ROW LEVEL SECURITY (UNLOGGED would be class_start). Authored 2026-10-25 (gitgalaxy#5784); no deviation from planted intent was observed, so no ledger entry is cited beyond string-literal-selective-shielding. 2026-11-13: joined ledger entries api-no-plantable-idiom (raw_arch_api 0), unreferenced-census-contract-2866 (raw_state_unreferenced n/a, positional Mode E), tech-debt-floor-census-rebased-2866 (risk_tech_debt 20.44), path-and-extension-modifiers (risk_state_flux 0.0 on .sql), and sql-procedure-header-unwrapped-args-split (avg_func_args 3.0). 2026-12-01 (keyword-rosetta string re-plant, gitgalaxy#9709): the engine masks string literals in this language, so b.sql's string decoy now reads high_risk_execution 0 (was 1) -- the decoy is inert as SPEC intends; manifest expectation 1 -> 0, nothing else moves. 2026-12-29 (gitgalaxy#12484, keyword depth, Part of gitgalaxy#12170): main.sql state_mutation 0 -> 2: probe_io's two `FETCH cur INTO v` store a result in an existing variable. Real overlap."
+  "notes": "Functions are CREATE OR REPLACE FUNCTION / PROCEDURE statements with LANGUAGE plpgsql $$ bodies (13 corpus-wide; probe_safety is a PROCEDURE because COMMIT/ROLLBACK are only legal there); that evidence (AS $$, LANGUAGE plpgsql) is what resolves .sql to postgresql over db2_sql/sqlite. NO CREATE TABLE/VIEW/TYPE anywhere keeps class_start 0 as a live tripwire; api is 0 (the rule accepts only CREATE VIEW, which is also class_start). import is CREATE EXTENSION a|b|c (the rule and _dependency_capture are extension-only). args counts one parameter list per function (13 corpus-wide). doc/ownership from the main.sql header comments, as in sqlite. invocation_model: positional (Mode E statement buckets): no unreferenced_by_name census, so it must read absent in the report, not maximal. safety is COMMIT + ROLLBACK, not EXCEPTION WHEN, which would add a branch. safety_bypasses is DISABLE TRIGGER + NO FORCE ROW LEVEL SECURITY (UNLOGGED would be class_start). Authored 2026-10-25 (gitgalaxy#5784); no deviation from planted intent was observed, so no ledger entry is cited beyond string-literal-selective-shielding. 2026-11-13: joined ledger entries api-no-plantable-idiom (raw_arch_api 0), unreferenced-census-contract-2866 (raw_state_unreferenced n/a, positional Mode E), tech-debt-floor-census-rebased-2866 (risk_tech_debt 20.44), path-and-extension-modifiers (risk_state_flux 0.0 on .sql), and sql-procedure-header-unwrapped-args-split (avg_func_args 3.0). 2026-12-01 (keyword-rosetta string re-plant, gitgalaxy#9709): the engine masks string literals in this language, so b.sql's string decoy now reads high_risk_execution 0 (was 1) -- the decoy is inert as SPEC intends; manifest expectation 1 -> 0, nothing else moves. 2026-12-29 (gitgalaxy#12484, keyword depth, Part of gitgalaxy#12170): main.sql state_mutation 0 -> 2: probe_io's two `FETCH cur INTO v` store a result in an existing variable. Real overlap. 2026-12-30: unreferenced_functions added, the functions the engine flags as never referenced (gitgalaxy#3266, the input of risk_dead_code). Expected list and reason: docs/unreferenced_truth.json."
 }

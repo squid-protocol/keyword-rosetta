@@ -2,6 +2,8 @@
 -- decoy: config reads are safe and could Open a file in prose only
 with b;
 
+package body a is
+
 procedure Probe_Globals (Env : Integer) is
 begin
    pragma Volatile (Region);
@@ -19,3 +21,5 @@ procedure Probe_Safety (Value : Integer) is
 begin
    Ada.Assertions.Assert (Value);
 end Probe_Safety;
+
+end a;

@@ -393,6 +393,17 @@ engine main, so engine drift re-baselines itself and a PR's `--ci` only ever see
 introduced. A token kept on purpose belongs in the baseline **and** in its entry's verdict, so
 the next reader does not re-litigate it.
 
+`tools/check_unreferenced_truth.py` holds the engine's list of unused functions to
+`docs/unreferenced_truth.json`, by name. `risk_dead_code` is the one metric a median cannot judge:
+the right answer is 0 or 1 function in most languages, so any median leaves one of those groups out
+of band. The truth file says which functions are unused in each program and why, and lists wrong
+engine flags under `engine_gap` with their issue. A re-bless that moves `unreferenced_functions`
+changes the truth file in the same PR, from the source and not from the engine's output.
+
+`tools/unexplained_check.py` fails a PR that adds an `unexplained` cell. `verify.yml` regenerates the
+report for the PR's own tree and compares it with main's committed cache. Cells that turned
+unexplained because the engine moved are warnings: main owes them, not the PR.
+
 `tools/ledger_issue_check.py` is the third audit on the same pattern, and it watches the one
 axis the other two cannot see: **the state of the issue the entry blames**. `na_check` guards
 rule-absence review and `ledger_orphan_check` guards whether a token still excuses a real cell,

@@ -945,7 +945,7 @@
     },
     {
       "id": "path-and-extension-modifiers",
-      "signal": "risk_cognitive_load|risk_concurrency|risk_dead_code|risk_safety_score|risk_state_flux",
+      "signal": "risk_cognitive_load|risk_concurrency|risk_safety_score|risk_state_flux",
       "languages_seen": [
         "c",
         "cobol",
@@ -968,7 +968,7 @@
       ],
       "disposition": "engine-semantic",
       "status": "validated",
-      "verdict": "signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cross-language differences into the risk_* columns that no signal count explains. Micro-repro: SignalProcessor()._get_locational_multipliers('data/jcl/main.jcl') -> {'cog': 0.7, 'safety': 0.85}; 'data/c/a.c' -> {'safety': 0.85}. Survey over all 184 shell files (2026-09-02, engine 3ac91822): (1) 'data/' matches the data-directory rule -> safety x0.85 on EVERY file, uniform, no bias; (2) the 'config' rule (?:^|/)(?:configs?|settings|environments?|setup|makefile|\\.env|cntl|jcl)\\b matches the folder names data/jcl/ and data/makefile/ -> cognitive_load x0.70 on all 8 files of those two languages -- the only case where the corpus's folder NAME, not its content, moves a score; (3) the header/declaration extension rule (.h/.hpp/.hxx/.cpy) -> cog x0.85 on cobol a/b/c.cpy; (4) entry-point file-name rule on main.{c,cpp,go,java,js,py,rs,ts} -> dead_code x1.25 (main files of the other 38 languages are not matched); (5) markup/data extension rules zero a metric outright: css/html async x0.0 (concurrency), markdown doc x0.0, sqlite state_mutation x0.0. (2) is the actionable one for cross-language reading: jcl and makefile cognitive_load sits 30% low by construction. Deliberate engine behaviour for real repositories (config directories are declarative); recorded here so bias_report readers do not chase it as a rule or formula deviation. Found during the gitgalaxy#2655 design pass, whose identical-input grouping had to key on these multipliers before the evidence-mass floor's invariance showed as exactly 0.00. SIGNAL SCOPE (gitgalaxy#2669 A.4): the multiplier keys in the survey map to risk columns via signal_processor.py's assembly \u2014 cog -> risk_cognitive_load, safety/memory -> risk_safety_score, async -> risk_concurrency, state_mutation -> risk_state_flux, dead -> risk_dead_code, doc -> risk_documentation \u2014 and the signal field now names those six. The unexercised keys (debt, test, spec, secrets) are left out: no corpus path matched them in the 184-file survey. 2026-09-11 (gitgalaxy#2908 Phase 4): risk_documentation dropped from the signal list -- D4 removed the path modifier `mp` from the documentation equation (gitgalaxy#2938), so this entry can no longer explain a documentation cell anywhere. The html/markdown/sqlite documentation cells that had been coasting on it are the D6 n/a class now (population-based n/a, inherited from functions_found's own accounting). db2_sql added 2026-09-16 (gitgalaxy#2511 landing): its shell files are .sql, so survey case (5)'s data-extension rule (sqlite state_mutation x0.0) applies verbatim -- risk_state_flux 0.0 against a 7.75 median with state_mutation raw counts planted and recorded (b.sql = 2), the exact sqlite cell one language over. postgresql JOINS 2026-11-13 (gitgalaxy#5784 shell): `.sql` extension multiplier zeroes `state_flux` (risk_state_flux 0.0 vs 5.10 median), identical to db2_sql and sqlite.",
+      "verdict": "signal_processor.py's _get_locational_multipliers applies PATH_MODIFIERS (analysis_lens.py) by matching the file PATH, so the corpus's own layout and file names feed cross-language differences into the risk_* columns that no signal count explains. Micro-repro: SignalProcessor()._get_locational_multipliers('data/jcl/main.jcl') -> {'cog': 0.7, 'safety': 0.85}; 'data/c/a.c' -> {'safety': 0.85}. Survey over all 184 shell files (2026-09-02, engine 3ac91822): (1) 'data/' matches the data-directory rule -> safety x0.85 on EVERY file, uniform, no bias; (2) the 'config' rule (?:^|/)(?:configs?|settings|environments?|setup|makefile|\\.env|cntl|jcl)\\b matches the folder names data/jcl/ and data/makefile/ -> cognitive_load x0.70 on all 8 files of those two languages -- the only case where the corpus's folder NAME, not its content, moves a score; (3) the header/declaration extension rule (.h/.hpp/.hxx/.cpy) -> cog x0.85 on cobol a/b/c.cpy; (4) entry-point file-name rule on main.{c,cpp,go,java,js,py,rs,ts} -> dead_code x1.25 (main files of the other 38 languages are not matched); (5) markup/data extension rules zero a metric outright: css/html async x0.0 (concurrency), markdown doc x0.0, sqlite state_mutation x0.0. (2) is the actionable one for cross-language reading: jcl and makefile cognitive_load sits 30% low by construction. Deliberate engine behaviour for real repositories (config directories are declarative); recorded here so bias_report readers do not chase it as a rule or formula deviation. Found during the gitgalaxy#2655 design pass, whose identical-input grouping had to key on these multipliers before the evidence-mass floor's invariance showed as exactly 0.00. SIGNAL SCOPE (gitgalaxy#2669 A.4): the multiplier keys in the survey map to risk columns via signal_processor.py's assembly \u2014 cog -> risk_cognitive_load, safety/memory -> risk_safety_score, async -> risk_concurrency, state_mutation -> risk_state_flux, dead -> risk_dead_code, doc -> risk_documentation \u2014 and the signal field now names those six. The unexercised keys (debt, test, spec, secrets) are left out: no corpus path matched them in the 184-file survey. 2026-09-11 (gitgalaxy#2908 Phase 4): risk_documentation dropped from the signal list -- D4 removed the path modifier `mp` from the documentation equation (gitgalaxy#2938), so this entry can no longer explain a documentation cell anywhere. The html/markdown/sqlite documentation cells that had been coasting on it are the D6 n/a class now (population-based n/a, inherited from functions_found's own accounting). db2_sql added 2026-09-16 (gitgalaxy#2511 landing): its shell files are .sql, so survey case (5)'s data-extension rule (sqlite state_mutation x0.0) applies verbatim -- risk_state_flux 0.0 against a 7.75 median with state_mutation raw counts planted and recorded (b.sql = 2), the exact sqlite cell one language over. postgresql JOINS 2026-11-13 (gitgalaxy#5784 shell): `.sql` extension multiplier zeroes `state_flux` (risk_state_flux 0.0 vs 5.10 median), identical to db2_sql and sqlite. SCOPED 2026-12-30: risk_dead_code removed. Since gitgalaxy#12286 that score is decided by which functions nothing calls; the path multiplier only scales it. Keeping the token here showed cobol, css and cpp as explained while the engine was flagging reachable functions there (gitgalaxy#12569). The dead-code-* entries carry it now.",
       "upstream_issue": "squid-protocol/gitgalaxy#2655",
       "investigated_by": "claude-fable-5.1 (gitgalaxy#2655 design pass)",
       "validated_at": "2026-09-02",
@@ -2898,6 +2898,349 @@
       "investigated_by": "claude-opus-5-6",
       "validated_at": "2026-12-29",
       "still_reproduces": true
+    },
+    {
+      "id": "dead-code-private-entry-is-unused",
+      "signal": "risk_dead_code",
+      "verdict": "The program has a function that is private in its language and that nothing calls: the entry function (go and java also have the bounds plant), so the flag is correct. The score differs between these languages because it divides by file length and applies the path multiplier (path-and-extension-modifiers). risk_dead_code scores functions nothing in the program calls (gitgalaxy#3266, engine #12286, 2026-12-27); before that it scored commented-out code. The right answer is 0 or a few functions, so the corpus median falls between two groups and most languages sit outside its band whichever group they are in. The reason per language is in docs/unreferenced_truth.json, and tools/check_unreferenced_truth.py holds each manifest's unreferenced_functions to it by name.",
+      "languages_seen": [
+        "agc_assembly",
+        "apex",
+        "assembly",
+        "csharp",
+        "go",
+        "haskell",
+        "java",
+        "javascript",
+        "m4",
+        "makefile",
+        "powershell",
+        "ruby",
+        "rust",
+        "scheme",
+        "shell",
+        "solidity",
+        "swift",
+        "tcl",
+        "typescript",
+        "zig"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "dead-code-nothing-to-flag",
+      "signal": "risk_dead_code",
+      "verdict": "The engine flags no function, so the score is 0. Either every function is visible outside its file, or the language does not call its units by name, or it has no functions. risk_dead_code scores functions nothing in the program calls (gitgalaxy#3266, engine #12286, 2026-12-27); before that it scored commented-out code. The right answer is 0 or a few functions, so the corpus median falls between two groups and most languages sit outside its band whichever group they are in. The reason per language is in docs/unreferenced_truth.json, and tools/check_unreferenced_truth.py holds each manifest's unreferenced_functions to it by name.",
+      "languages_seen": [
+        "abap",
+        "acs",
+        "ada",
+        "bms",
+        "c",
+        "csd",
+        "dart",
+        "db2_sql",
+        "dockerfile",
+        "embedded_python",
+        "fortran",
+        "hlasm",
+        "hlo",
+        "html",
+        "jcl",
+        "livecode",
+        "lua",
+        "markdown",
+        "matlab",
+        "mlir",
+        "objective-c",
+        "perl",
+        "pli",
+        "postgresql",
+        "python",
+        "scala",
+        "sqlite",
+        "yaml",
+        "zscript"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "dead-code-flags-reachable-functions",
+      "signal": "risk_dead_code",
+      "verdict": "The engine flags functions the program does reach. batch: calls made from top-level code are not seen. cobol, rexx, clist: the first paragraph, label or PROC, where the program starts, is not treated as an entry point (cobol also falls through to PROBE-BRANCH, which ALTER targets). yacc: rule names on a right-hand side are not read as uses, and the start symbol is not an entry point. css: at-rule blocks are counted as functions, and `animation:` is not read as a use. kotlin, groovy, php, crystal, cpp, fsharp: a function with no modifier is public, but only a written-out marker is read as public. The names are in docs/unreferenced_truth.json under engine_gap. In clist nine of the ten flags are right. risk_dead_code scores functions nothing in the program calls (gitgalaxy#3266, engine #12286, 2026-12-27); before that it scored commented-out code. The right answer is 0 or a few functions, so the corpus median falls between two groups and most languages sit outside its band whichever group they are in. The reason per language is in docs/unreferenced_truth.json, and tools/check_unreferenced_truth.py holds each manifest's unreferenced_functions to it by name.",
+      "languages_seen": [
+        "batch",
+        "clist",
+        "cobol",
+        "cpp",
+        "crystal",
+        "css",
+        "fsharp",
+        "groovy",
+        "kotlin",
+        "php",
+        "rexx",
+        "yacc"
+      ],
+      "disposition": "upstream-bug",
+      "status": "validated",
+      "upstream_issue": "squid-protocol/gitgalaxy#12569",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "bounds-file-lowers-betweenness",
+      "signal": "betweenness_score",
+      "verdict": "betweenness_score 0.05 against 0.0833: bounds.<ext> is a fifth file that nothing imports, and centrality is divided by the number of files. Added 2026-12-27 with the scarcity_bounds plants (keyword-rosetta#206). Checked by removing the file and rescanning: every value returns to what it was before. The import edges are right; the graph has one more node.",
+      "languages_seen": [
+        "java",
+        "typescript"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "bounds-file-lowers-closeness",
+      "signal": "closeness_score",
+      "verdict": "closeness_score 0.1597 against 0.2396: bounds.<ext> and the package manifest are two files outside the import chain, and closeness is scaled by the share of files that are connected. Added 2026-12-27 with the scarcity_bounds plants (keyword-rosetta#206). Checked by removing the file and rescanning: every value returns to what it was before. The import edges are right; the graph has one more node.",
+      "languages_seen": [
+        "javascript",
+        "python"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "bounds-file-lowers-pagerank-go",
+      "signal": "normalized_blast_radius|pagerank|pagerank_score",
+      "verdict": "pagerank 0.1667 against 0.224: go's flat shell draws no import edge (module-tree-import-resolvers-flat-shell-layout), so rank is spread evenly, and bounds.go makes it one sixth instead of one fifth. Added 2026-12-27 with the scarcity_bounds plants (keyword-rosetta#206). Checked by removing the file and rescanning: every value returns to what it was before. The import edges are right; the graph has one more node.",
+      "languages_seen": [
+        "go"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "csharp-namespace-using-names-no-file",
+      "signal": "betweenness_score|closeness_score|dependency_density|popularity|producer_ratio",
+      "verdict": "`using a;` imports a namespace, and a C# namespace has no file of its own, so the engine draws no edge (import contract C7, engine core/csharp_namespaces.py, gitgalaxy#9975). Declaring `namespace a;` in a.cs was tried on 2026-12-30 and still draws none, by the same contract. The forms that do link a file (`using static N.C;`, `using X = N.C;`) name a class, which SPEC rule 2 does not allow here.",
+      "languages_seen": [
+        "csharp"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "agc-dispatch-calls-every-probe",
+      "signal": "betweenness_score|closeness_score|dependency_density|popularity",
+      "verdict": "DISPATCH in main.agc transfers (TC) to all 12 probes, not only its own three, so main.agc has call edges to b.agc and c.agc on top of the a, b, c chain: five edges where the other languages have three. The edges are real.",
+      "languages_seen": [
+        "agc_assembly"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "clist-derived-metrics-from-stated-absences",
+      "signal": "betweenness_score|closeness_score|dependency_density|popularity|producer_ratio|raw_arch_api|risk_tech_debt",
+      "verdict": "These follow from clist-stated-absences. A CLIST member has no import form, so there is no edge and the five graph metrics read 0. It has no visibility form, so raw_arch_api reads 0. With no edge, the uncalled probes in a, b and c are never converted to API surface, so they stay in risk_tech_debt.",
+      "languages_seen": [
+        "clist"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "clist-string-decoy-needs-a-set",
+      "signal": "state_mutation",
+      "verdict": "state_mutation 3 against 2: the third is `SET &NOTE = &STR(plain EXIT decoy text)` in main.clist. An assignment is the only place CLIST can hold the string decoy, and an assignment is a state mutation.",
+      "languages_seen": [
+        "clist"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "go-package-comment-is-doc",
+      "signal": "doc",
+      "verdict": "doc 5 against 1: in Go, a comment block directly above `package main` is the package's doc comment, and each file opens with one. The fifth is the planted comment on `entry`.",
+      "languages_seen": [
+        "go"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "ensure-and-errdefer-are-also-cleanup",
+      "signal": "cleanup",
+      "verdict": "cleanup 3 against 2: the third is in the safety probe, crystal `ensure` and zig `errdefer`. Each is error handling and also code that runs on the way out. Both readings are correct, so one line counts under two signals.",
+      "languages_seen": [
+        "crystal",
+        "zig"
+      ],
+      "disposition": "keyword-overlap",
+      "status": "validated",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "apex-dml-is-io-and-state",
+      "signal": "io",
+      "verdict": "io 5 against 3: `insert items;` and `update items;`, planted for state_mutation in b.cls, are database writes. Both readings are correct, so one line counts under two signals.",
+      "languages_seen": [
+        "apex"
+      ],
+      "disposition": "keyword-overlap",
+      "status": "validated",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "jcl-if-and-cond-are-safety-and-branch",
+      "signal": "safety",
+      "verdict": "safety 4 against 2: the two planted COND= operands, plus the two `IF (RC ...)` statements planted for branch in main.jcl. Testing a return code is JCL's error handling and also its branch. Both readings are correct, so one line counts under two signals.",
+      "languages_seen": [
+        "jcl"
+      ],
+      "disposition": "keyword-overlap",
+      "status": "validated",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "perl-string-eval-is-reflection",
+      "signal": "reflection_metaprogramming",
+      "verdict": "reflection_metaprogramming 2 against 0: `eval \"1\"` and `eval \"2\"`, planted for safety_bypasses in b.pl, compile a string as code. Both readings are correct, so one line counts under two signals.",
+      "languages_seen": [
+        "perl"
+      ],
+      "disposition": "keyword-overlap",
+      "status": "validated",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "postgresql-fetch-into-is-io-and-state",
+      "signal": "state_mutation",
+      "verdict": "state_mutation 4 against 2: the two `FETCH cur INTO v;` lines planted for io in main.sql also write the variable. Both readings are correct, so one line counts under two signals.",
+      "languages_seen": [
+        "postgresql"
+      ],
+      "disposition": "keyword-overlap",
+      "status": "validated",
+      "upstream_issue": "squid-protocol/gitgalaxy#12170",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "rexx-host-command-string-is-code",
+      "signal": "high_risk_execution",
+      "verdict": "high_risk_execution 3 against 2: the third is the string decoy `'plain interpret decoy text'` in main.rexx. It is a clause that begins with a string, which REXX sends to the host as a command, so the literal shield keeps it as code on purpose (engine #9709, literal_shields.py f_rexx_command).",
+      "languages_seen": [
+        "rexx"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "html-srcdoc-counted-in-page-text",
+      "signal": "high_risk_execution",
+      "verdict": "high_risk_execution 3 against 2: the third is `srcdoc=\"withheld\"` in the visible text of b.html, the string decoy. It is not an attribute there and creates no document. The rule does not check that it is inside a tag.",
+      "languages_seen": [
+        "html"
+      ],
+      "disposition": "upstream-bug",
+      "status": "validated",
+      "upstream_issue": "squid-protocol/gitgalaxy#12571",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "db2-sql-writes-counted-and-fetch-into-missed",
+      "signal": "state_mutation",
+      "verdict": "state_mutation 6 against 2. The four extra are real writes planted for other signals: two `VALUES (...) INTO HACK_LEVEL` (globals), `DELETE FROM` (cleanup) and `TRUNCATE TABLE` (high_risk_execution). The rule also misses the two `FETCH C1 INTO V;` lines in main.sql, which postgresql counts, so the right number is 8.",
+      "languages_seen": [
+        "db2_sql"
+      ],
+      "disposition": "upstream-bug",
+      "status": "validated",
+      "upstream_issue": "squid-protocol/gitgalaxy#12570",
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": true
+    },
+    {
+      "id": "ada-perl-imports-resolved-to-no-file",
+      "signal": "betweenness_score|closeness_score|dependency_density|popularity|producer_ratio",
+      "verdict": "The shells did not follow SPEC's rule that the import chain be resolvable. ada: `with b;` needs a unit named b, and b.adb declared none. perl: `use b;` loads b.pm, and the file was b.pl. Older engines matched the file stem anyway; since gitgalaxy#10068 and #10890 they do not. RE-PLANTED 2026-12-30, not explained away: the ada files now declare `package body a` / `b` / `c`, and the perl files are a.pm, b.pm, c.pm. Both draw the three edges again.",
+      "languages_seen": [
+        "ada",
+        "perl"
+      ],
+      "disposition": "intended-morphology",
+      "status": "validated",
+      "upstream_issue": null,
+      "investigated_by": "claude-opus-5-6",
+      "validated_at": "2026-12-30",
+      "still_reproduces": false,
+      "resolved_by": "keyword-rosetta explain-open-cells PR (corpus re-plant)"
     }
   ]
 }

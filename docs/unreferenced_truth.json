@@ -1,0 +1,504 @@
+{
+  "_meta": {
+    "purpose": "Which functions in each program are really unused, read from data/<lang>/ by hand, and why. The engine's own answer is each manifest's `unreferenced_functions`; tools/check_unreferenced_truth.py compares the two. A cross-language median does not work for this metric, because the right answer is usually 0 or 1 function.",
+    "semantics": {
+      "unused": "{file: [function names]} that nothing in the program reaches and that are not visible outside it. {} means none.",
+      "why": "the reason, in this language's terms",
+      "engine_gap": "functions the engine flags although they are reachable: the issue, what the engine misses, and the names. Remove it in the PR that re-blesses the fix."
+    }
+  },
+  "abap": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "acs": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "ada": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "agc_assembly": {
+    "unused": {
+      "main.agc": [
+        "DISPATCH"
+      ]
+    },
+    "why": "DISPATCH is the only label no other code transfers to. It calls all 12 probes itself."
+  },
+  "apex": {
+    "unused": {
+      "main.cls": [
+        "entry"
+      ]
+    },
+    "why": "`entry` has no public (global) modifier, which means private, and nothing calls it."
+  },
+  "assembly": {
+    "unused": {
+      "main.asm": [
+        "dispatch"
+      ]
+    },
+    "why": "dispatch has no `global` directive, so it is not visible outside the file, and nothing calls it. The probes are declared `global`."
+  },
+  "batch": {
+    "unused": {},
+    "why": "Every label is called. Each file's top-level code calls its own labels.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "calls from top-level code are not seen",
+      "wrongly_flagged": {
+        "a.bat": [
+          "probe_globals",
+          "probe_safety",
+          "probe_test"
+        ],
+        "b.bat": [
+          "probe_bypass",
+          "probe_state",
+          "probe_telemetry"
+        ],
+        "c.bat": [
+          "probe_cleanup",
+          "probe_debt",
+          "probe_todo"
+        ],
+        "main.bat": [
+          "dispatch"
+        ]
+      }
+    }
+  },
+  "bms": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "c": {
+    "unused": {},
+    "why": "No function is `static`, so all are visible to other files."
+  },
+  "clist": {
+    "unused": {
+      "a.clist": [
+        "PROBE_GLOBALS",
+        "PROBE_SAFETY",
+        "PROBE_TEST"
+      ],
+      "b.clist": [
+        "PROBE_BYPASS",
+        "PROBE_STATE",
+        "PROBE_TELEMETRY"
+      ],
+      "c.clist": [
+        "PROBE_CLEANUP",
+        "PROBE_DEBT",
+        "PROBE_TODO"
+      ]
+    },
+    "why": "CLIST has no public or exported form, so every procedure nothing calls is unused: the nine in a, b and c, because main only reaches its own three.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "the first PROC is not an entry point",
+      "wrongly_flagged": {
+        "main.clist": [
+          "DISPATCH"
+        ]
+      }
+    }
+  },
+  "cobol": {
+    "unused": {},
+    "why": "DISPATCH-PARA is the first paragraph, where the program starts. PROBE-BRANCH is reached by falling through from it, and is the ALTER target.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "the first paragraph is not an entry point, and fall-through and ALTER are not read",
+      "wrongly_flagged": {
+        "main.cbl": [
+          "DISPATCH-PARA",
+          "PROBE-BRANCH"
+        ]
+      }
+    }
+  },
+  "cpp": {
+    "unused": {},
+    "why": "A function that is not `static` has external linkage, so `entry` may be used from another file.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "no modifier is read as private",
+      "wrongly_flagged": {
+        "main.cpp": [
+          "entry"
+        ]
+      }
+    }
+  },
+  "crystal": {
+    "unused": {},
+    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "no modifier is read as private",
+      "wrongly_flagged": {
+        "main.cr": [
+          "entry"
+        ]
+      }
+    }
+  },
+  "csd": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "csharp": {
+    "unused": {
+      "main.cs": [
+        "Entry"
+      ]
+    },
+    "why": "`entry` has no public (global) modifier, which means private, and nothing calls it."
+  },
+  "css": {
+    "unused": {
+      "main.css": [
+        "probe-dispatch"
+      ]
+    },
+    "why": "Only `probe-dispatch` is unused: no animation names that @keyframes block.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "at-rule blocks are not functions, and `animation:` is not read as a use",
+      "wrongly_flagged": {
+        "main.css": [
+          "container",
+          "media",
+          "probe-io",
+          "supports"
+        ]
+      }
+    }
+  },
+  "dart": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "db2_sql": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "dockerfile": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "embedded_python": {
+    "unused": {},
+    "why": "No name starts with an underscore, so all functions may be used from outside."
+  },
+  "fortran": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "fsharp": {
+    "unused": {},
+    "why": "A module-level `let` is public unless marked private or internal, so every function can be used from outside.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "module-level `let` is read as private",
+      "wrongly_flagged": {
+        "a.fs": [
+          "probeGlobals",
+          "probeSafety"
+        ],
+        "b.fs": [
+          "probeBypass",
+          "probeState",
+          "probeTelemetry"
+        ],
+        "c.fs": [
+          "probeCleanup",
+          "probeDebt",
+          "probeTodo"
+        ],
+        "main.fs": [
+          "entry"
+        ]
+      }
+    }
+  },
+  "go": {
+    "unused": {
+      "bounds.go": [
+        "probeScarcityBounds"
+      ],
+      "main.go": [
+        "entry"
+      ]
+    },
+    "why": "Lower-case names are private in Go. `entry` and `probeScarcityBounds` (the bounds.go fact-channel plant) are private and nothing calls them."
+  },
+  "groovy": {
+    "unused": {},
+    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "no modifier is read as private",
+      "wrongly_flagged": {
+        "main.groovy": [
+          "entry"
+        ]
+      }
+    }
+  },
+  "haskell": {
+    "unused": {
+      "main.hs": [
+        "entry"
+      ]
+    },
+    "why": "The module's export list names the three probes and not `entry`, and nothing calls `entry`."
+  },
+  "hlasm": {
+    "unused": {},
+    "why": "Every unit is a CSECT, whose name is visible to the linker."
+  },
+  "hlo": {
+    "unused": {},
+    "why": "The engine extracts no functions here, so there is nothing to flag."
+  },
+  "html": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "java": {
+    "unused": {
+      "bounds.java": [
+        "probeScarcityBounds"
+      ],
+      "main.java": [
+        "entry"
+      ]
+    },
+    "why": "`entry` and `probeScarcityBounds` (the bounds.java fact-channel plant) are not public and nothing calls them."
+  },
+  "javascript": {
+    "unused": {
+      "main.js": [
+        "entry"
+      ]
+    },
+    "why": "`entry` is not exported and nothing calls it. The probes are exported."
+  },
+  "jcl": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "kotlin": {
+    "unused": {},
+    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "no modifier is read as private",
+      "wrongly_flagged": {
+        "main.kt": [
+          "entry"
+        ]
+      }
+    }
+  },
+  "livecode": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "lua": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "m4": {
+    "unused": {
+      "main.m4": [
+        "probe_dispatch"
+      ]
+    },
+    "why": "`probe_dispatch` has no m4_provide and nothing expands it."
+  },
+  "makefile": {
+    "unused": {
+      "main.mk": [
+        "probe_dispatch"
+      ]
+    },
+    "why": "`probe_dispatch` is not .PHONY and no rule needs it. It is not the default goal either: that is the first target make reads, which comes from the included a.mk."
+  },
+  "markdown": {
+    "unused": {},
+    "why": "The engine extracts no functions here, so there is nothing to flag."
+  },
+  "matlab": {
+    "unused": {},
+    "why": "The engine reads every column-0 `function` as public, so none is flagged. MATLAB itself would make functions after the first one local to the file."
+  },
+  "mlir": {
+    "unused": {},
+    "why": "The engine extracts no functions here, so there is nothing to flag."
+  },
+  "objective-c": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "perl": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "php": {
+    "unused": {},
+    "why": "A function with no modifier is public, so `entry` (php: `probe_dispatch`) may be used from outside the file.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "no modifier is read as private",
+      "wrongly_flagged": {
+        "main.php": [
+          "probe_dispatch"
+        ]
+      }
+    }
+  },
+  "pli": {
+    "unused": {},
+    "why": "Every procedure is OPTIONS(FETCHABLE) or MAIN, so it is an external entry point."
+  },
+  "postgresql": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "powershell": {
+    "unused": {
+      "main.ps1": [
+        "probe_dispatch"
+      ]
+    },
+    "why": "`probe_dispatch` is not exported and nothing calls it."
+  },
+  "python": {
+    "unused": {},
+    "why": "Python has no private keyword and no name starts with an underscore, so all functions, including the bounds.py plant, may be used from outside."
+  },
+  "rexx": {
+    "unused": {},
+    "why": "`dispatch` is the first label, and the program falls into it from the top of the file.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "the first label is not an entry point",
+      "wrongly_flagged": {
+        "main.rexx": [
+          "dispatch"
+        ]
+      }
+    }
+  },
+  "ruby": {
+    "unused": {
+      "main.rb": [
+        "entry"
+      ]
+    },
+    "why": "A top-level `def` is a private method, and nothing calls `entry`."
+  },
+  "rust": {
+    "unused": {
+      "main.rs": [
+        "entry"
+      ]
+    },
+    "why": "`entry` has no `pub` and nothing calls it."
+  },
+  "scala": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  },
+  "scheme": {
+    "unused": {
+      "main.scm": [
+        "entry"
+      ]
+    },
+    "why": "`entry` is not on the (export ...) list and nothing calls it."
+  },
+  "shell": {
+    "unused": {
+      "main.sh": [
+        "dispatch"
+      ]
+    },
+    "why": "`dispatch` is not passed to `export -f` and nothing calls it."
+  },
+  "solidity": {
+    "unused": {
+      "main.sol": [
+        "entry"
+      ]
+    },
+    "why": "`entry` has no visibility modifier, while every probe has one, and nothing calls it."
+  },
+  "sqlite": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "swift": {
+    "unused": {
+      "main.swift": [
+        "entry"
+      ]
+    },
+    "why": "`entry` has no `public`, so it is visible only inside this module, and nothing there calls it. The probes are public."
+  },
+  "tcl": {
+    "unused": {
+      "main.tcl": [
+        "probe_dispatch"
+      ]
+    },
+    "why": "`probe_dispatch` is not on `namespace export` and nothing calls it."
+  },
+  "typescript": {
+    "unused": {
+      "main.ts": [
+        "entry"
+      ]
+    },
+    "why": "`entry` is not exported and nothing calls it. The probes are exported."
+  },
+  "yacc": {
+    "unused": {},
+    "why": "The start rule `dispatch` uses the other three rules in main.y.",
+    "engine_gap": {
+      "issue": "squid-protocol/gitgalaxy#12569",
+      "what": "rule names on a right-hand side are not read as uses, and the start symbol is not an entry point",
+      "wrongly_flagged": {
+        "main.y": [
+          "dispatch",
+          "probe_branch",
+          "probe_io",
+          "probe_risk"
+        ]
+      }
+    }
+  },
+  "yaml": {
+    "unused": {},
+    "why": "Nothing here is called by name (`invocation_model: positional` in the engine), so \"never called\" has no meaning and nothing is flagged."
+  },
+  "zig": {
+    "unused": {
+      "main.zig": [
+        "entry"
+      ]
+    },
+    "why": "`entry` has no `pub` and nothing calls it."
+  },
+  "zscript": {
+    "unused": {},
+    "why": "Functions are public by default here and nothing marks them private, so an uncalled one may still be used from outside."
+  }
+}

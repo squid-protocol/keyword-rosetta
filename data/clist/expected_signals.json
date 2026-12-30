@@ -46,7 +46,10 @@
         "PROBE_RISK": {
           "calls_out_to": []
         }
-      }
+      },
+      "unreferenced_functions": [
+        "DISPATCH"
+      ]
     },
     "a.clist": {
       "branch": 0,
@@ -83,7 +86,12 @@
         "PROBE_TEST": {
           "calls_out_to": []
         }
-      }
+      },
+      "unreferenced_functions": [
+        "PROBE_GLOBALS",
+        "PROBE_SAFETY",
+        "PROBE_TEST"
+      ]
     },
     "b.clist": {
       "branch": 0,
@@ -120,7 +128,12 @@
         "PROBE_STATE": {
           "calls_out_to": []
         }
-      }
+      },
+      "unreferenced_functions": [
+        "PROBE_BYPASS",
+        "PROBE_STATE",
+        "PROBE_TELEMETRY"
+      ]
     },
     "c.clist": {
       "branch": 0,
@@ -157,7 +170,12 @@
         "PROBE_TODO": {
           "calls_out_to": []
         }
-      }
+      },
+      "unreferenced_functions": [
+        "PROBE_CLEANUP",
+        "PROBE_DEBT",
+        "PROBE_TODO"
+      ]
     }
   },
   "decoys": [
@@ -198,5 +216,5 @@
       "outcome": "Graph Block-Comment Decoy (Rule 5): the multi-line block comment is stripped before Information Flow Graph extraction, so the phantom call contributes 0 to calls_out_to."
     }
   ],
-  "notes": "CLIST morphology (gitgalaxy#8625): functions are labels (13 = 12 probes + dispatch), each unit running from its label to the next; each label is followed by `PROC 1 name`, CLIST's parameter-declaring statement, so args == func_start per file. Units are reached by `SYSCALL label` (dispatch's calls_out_to) and by GOTO, so clist keeps the by_name census and every probe in a/b/c reads unreferenced_by_name. The shell is an extensionless-member-style `.clist` repository spelling. Rules that are None in the registry and so plant expected 0 (n/a, ledger entry clist-stated-absences): import (a CLIST member has no import form, so the main->a->b->c chain cannot be planted and api_orphan_credit / units_public read 0), api, class_start, test, and the unplanted concurrency, encapsulation, immutability_locks, reflection_metaprogramming, sync_locks. Plants: branch is IF, ELSE and the SELECT group's WHEN (the iterative and WHILE/UNTIL DO forms are unused so the count stays 3; a plain DO is a group, not a branch); io is OPENFILE, GETFILE and READ (3; CLOSFILE is also an io verb, so cleanup uses FREE twice to avoid a keyword overlap); high_risk_execution and panics_and_aborts are the same EXIT rule (2 planted + the 1 string decoy); globals is GLOBAL twice; safety is `ERROR DO` and `ATTN DO`; safety_bypasses is `ERROR OFF` and `ATTN OFF` (GOTO is deliberately unplanted); telemetry is CONTROL LIST and CONTROL SYMLIST; state_mutation is SET &x twice in b.clist plus the string decoy's SET in main.clist; cleanup is `FREE FI(...)` and `FREE DA(...)`. doc is the PURPOSE: comment and ownership the Author: comment, both on main.clist. c.clist carries the engine-lens secret plant as a comment (sec_hardcoded_secrets 1, read by the mainframe_secrets lens, not a registry rule). 2026-12-29 (gitgalaxy#12484, keyword depth, Part of gitgalaxy#12170): high_risk_execution 3 -> 2: the decoy comment's `exit` no longer counts, leaving the two planted EXITs; panics_and_aborts 3 -> 0: the profile now states that rule absent, EXIT being a normal end of the procedure."
+  "notes": "CLIST morphology (gitgalaxy#8625): functions are labels (13 = 12 probes + dispatch), each unit running from its label to the next; each label is followed by `PROC 1 name`, CLIST's parameter-declaring statement, so args == func_start per file. Units are reached by `SYSCALL label` (dispatch's calls_out_to) and by GOTO, so clist keeps the by_name census and every probe in a/b/c reads unreferenced_by_name. The shell is an extensionless-member-style `.clist` repository spelling. Rules that are None in the registry and so plant expected 0 (n/a, ledger entry clist-stated-absences): import (a CLIST member has no import form, so the main->a->b->c chain cannot be planted and api_orphan_credit / units_public read 0), api, class_start, test, and the unplanted concurrency, encapsulation, immutability_locks, reflection_metaprogramming, sync_locks. Plants: branch is IF, ELSE and the SELECT group's WHEN (the iterative and WHILE/UNTIL DO forms are unused so the count stays 3; a plain DO is a group, not a branch); io is OPENFILE, GETFILE and READ (3; CLOSFILE is also an io verb, so cleanup uses FREE twice to avoid a keyword overlap); high_risk_execution and panics_and_aborts are the same EXIT rule (2 planted + the 1 string decoy); globals is GLOBAL twice; safety is `ERROR DO` and `ATTN DO`; safety_bypasses is `ERROR OFF` and `ATTN OFF` (GOTO is deliberately unplanted); telemetry is CONTROL LIST and CONTROL SYMLIST; state_mutation is SET &x twice in b.clist plus the string decoy's SET in main.clist; cleanup is `FREE FI(...)` and `FREE DA(...)`. doc is the PURPOSE: comment and ownership the Author: comment, both on main.clist. c.clist carries the engine-lens secret plant as a comment (sec_hardcoded_secrets 1, read by the mainframe_secrets lens, not a registry rule). 2026-12-29 (gitgalaxy#12484, keyword depth, Part of gitgalaxy#12170): high_risk_execution 3 -> 2: the decoy comment's `exit` no longer counts, leaving the two planted EXITs; panics_and_aborts 3 -> 0: the profile now states that rule absent, EXIT being a normal end of the procedure. 2026-12-30: unreferenced_functions added, the functions the engine flags as never referenced (gitgalaxy#3266, the input of risk_dead_code). Expected list and reason: docs/unreferenced_truth.json."
 }

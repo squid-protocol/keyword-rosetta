@@ -30,6 +30,7 @@ on:
       # must re-run ledger_orphan_check (keyword-rosetta#75).
       - "docs/orphan_token_baseline.json"
       - "docs/bias_data.json"
+      - "docs/unreferenced_truth.json"
   workflow_dispatch:
     inputs:
       engine_ref:
@@ -172,3 +173,18 @@ jobs:
             echo "  GALAXYSCOPE_BIN=<gitgalaxy>/.crucible_venvs/full_precision/bin/galaxyscope python tools/bias_report.py"
             exit 1
           fi
+
+      # Every function the engine calls unused must be explained by name
+      # (docs/unreferenced_truth.json). Reads committed files: no scans.
+      - name: unused-function truth
+        run: python tools/check_unreferenced_truth.py
+
+      # Last, because it rewrites docs/ in this checkout (nothing is committed) and
+      # the audits above read the committed copies. Rescans every language, so a PR
+      # sees the chart it would produce, and fails if it adds an unexplained cell.
+      - name: no new unexplained cells
+        env:
+          GITGALAXY_PATH: ${{ github.workspace }}/gitgalaxy
+        run: |
+          python tools/bias_report.py
+          python tools/unexplained_check.py --base "origin/${{ github.base_ref || 'main' }}"

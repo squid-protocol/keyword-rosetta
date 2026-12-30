@@ -84,6 +84,12 @@ DERIVED_KEYS = {"api_orphan_credit": ("arch_api", "raw_arch_api")}
 # present in the manifest's file entry.
 UNIT_AGGREGATE_KEYS = {"units_public": "is_public", "units_documented": "is_documented"}
 
+# Per-file manifest key listing, by name, the functions the engine flags as never
+# referenced (gitgalaxy#3266, the input of risk_dead_code). Names rather than a count,
+# so one wrong flag cannot hide behind another that went away. What each list SHOULD
+# be, and why, is docs/unreferenced_truth.json (tools/check_unreferenced_truth.py).
+UNREFERENCED_KEY = "unreferenced_functions"
+
 
 def _signal_columns():
     """{db_column: signal_key} for every SIGNAL_SCHEMA entry (RAW_COLUMNS applied)."""
@@ -179,6 +185,16 @@ def observed_signals(db_path, colmap):
                 else:
                     node_metrics[signal_key] = val or 0
             nodes_dict[row["func_name"]] = node_metrics
+
+    if "is_unreferenced" in func_have:
+        for signals in out.values():
+            signals[UNREFERENCED_KEY] = []
+        for row in conn.execute(
+            "SELECT file_data.file_name AS file_name, function_data.func_name AS func_name "
+            "FROM function_data JOIN file_data ON function_data.file_id = file_data.id "
+            "WHERE function_data.is_unreferenced = 1 ORDER BY function_data.func_name"
+        ):
+            out[row["file_name"]][UNREFERENCED_KEY].append(row["func_name"])
 
     has_scarcity = conn.execute(
         "SELECT 1 FROM sqlite_master WHERE type='table' AND name='scarcity_bound_data'"
