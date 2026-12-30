@@ -371,7 +371,8 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "@lock"
+      "@lock",
+      "@atomic"
     ],
     "pattern_defined": true
   },

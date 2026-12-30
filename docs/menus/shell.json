@@ -230,9 +230,12 @@
   "listeners": {
     "core": false,
     "keywords": [
-      "read",
+      "add-zsh-hook",
       "inotifywait",
-      "while read"
+      "fswatch",
+      "mosquitto_sub",
+      "dbus-monitor",
+      "kafka-console-consumer"
     ],
     "pattern_defined": true
   },

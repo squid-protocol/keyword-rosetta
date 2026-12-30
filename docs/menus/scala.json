@@ -232,7 +232,10 @@
       "ActorSystem",
       "ActorRef",
       "sys.process._",
-      "Future.apply"
+      "Future.apply",
+      "@native",
+      "@extern",
+      "SocketChannel.open"
     ],
     "pattern_defined": true
   },

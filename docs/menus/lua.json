@@ -227,11 +227,7 @@
   },
   "listeners": {
     "core": false,
-    "keywords": [
-      "subscribe",
-      "Connect",
-      "addEventListener"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "memory_alloc": {

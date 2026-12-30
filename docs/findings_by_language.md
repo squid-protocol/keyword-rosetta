@@ -1299,7 +1299,7 @@ n/a cells are incomparable, not zero — excluded from the bands below and liste
 **Out-of-band metrics** (vs the cross-language median):
 
 - 🔴 `args`: 1 vs median 13 (-92%)
-- 🔴 `avg_func_args`: 0.125 vs median 1 (-88%)
+- 🔴 `avg_func_args`: 0 vs median 1 (-100%)
 - 🔴 `cog_raw`: 0.055 vs median 0.0205 (+168%)
 - 🔴 `risk_cognitive_load`: 2.14335 vs median 1.29535 (+65%)
 

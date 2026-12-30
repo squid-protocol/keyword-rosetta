@@ -190,7 +190,9 @@
       "rm_rf",
       "rm_r",
       "rmtree",
-      "remove_entry_secure"
+      "remove_entry_secure",
+      "debugger",
+      "byebug"
     ],
     "pattern_defined": true
   },

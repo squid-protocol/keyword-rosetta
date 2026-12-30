@@ -539,9 +539,7 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "lock",
-      "threads::shared",
-      "Thread::Semaphore"
+      "lock"
     ],
     "pattern_defined": true
   },

@@ -183,10 +183,7 @@
   },
   "listeners": {
     "core": false,
-    "keywords": [
-      "bind",
-      "fileevent"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ownership": {

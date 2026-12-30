@@ -280,7 +280,7 @@
   "listeners": {
     "core": false,
     "keywords": [
-      "on_"
+      "Set-PSReadLineKeyHandler"
     ],
     "pattern_defined": true
   },
@@ -432,12 +432,7 @@
   "sync_locks": {
     "core": false,
     "keywords": [
-      "lock",
-      "Monitor",
-      "Mutex",
-      "Semaphore",
-      "atomic",
-      "WaitOne"
+      "Lock-Object"
     ],
     "pattern_defined": true
   },

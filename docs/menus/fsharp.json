@@ -530,12 +530,7 @@
   },
   "sync_locks": {
     "core": false,
-    "keywords": [
-      "Mutex",
-      "SemaphoreSlim",
-      "ReaderWriterLockSlim",
-      "SpinLock"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "system_config_mutation": {

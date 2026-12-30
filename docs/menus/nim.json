@@ -568,16 +568,14 @@
     "core": false,
     "keywords": [
       "withLock",
-      "initLock",
-      "deinitLock",
+      "withRLock",
+      "withReadLock",
+      "withWriteLock",
       "tryAcquire",
-      "initCond",
-      "deinitCond",
-      "AtomicFlag",
-      "Lock",
-      "Cond",
-      "MultiLock",
-      "RwLock"
+      "compareExchange",
+      "testAndSet",
+      "atomicInc",
+      "atomicDec"
     ],
     "pattern_defined": true
   },
