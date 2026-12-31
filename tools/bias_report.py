@@ -1505,15 +1505,15 @@ CHART_VOCAB = ["token_mass", "keyword_hits", "structural_mass", "control_flow_ra
 # every language: same number, two columns.
 CHART_HIDDEN = {"pagerank": "identical to pagerank_score"}
 CHART_BLURBS = {
-    "structural extraction": "the slicer: functions, parameters, classes and dependency edges — the spread of one program's counts across languages, not recall",
+    "structural extraction": "functions, parameters, classes and dependency edges: how one program's counts spread, not recall",
     "keyword extraction": "one rule per signal; every count here was planted on purpose, in every language",
-    "non-planted keyword extraction": "rules the risk formulas read that the corpus never plants — nothing here was written, so every language should read 0",
-    "dependency graph creation": "graph measures over the same three planted imports (pagerank_score = pagerank; shown once)",
+    "non-planted keyword extraction": "rules the corpus never plants, so every language should read 0",
+    "dependency graph creation": "graph measures over the same three planted imports",
     "internal function metrics": "per-function and census measures derived from the signals",
-    "structural surface profile — per file": "what the product reports, per file — the gitgalaxy#2991 vector vocabulary (connectivity, mutation_surface, ...) over the frozen risk_* columns; banded within the strictness stratum where a constant is read",
-    "surface families": "gitgalaxy#2994 fam_* raw sums — each signal grouped into its surface family; context, since the families fold in signals the SPEC never plants",
-    "program size & vocabulary": "how long the same program came out, and how the language spells it: token and keyword tallies, and the ratios that divide by them",
-    "per-unit attributes": "unit totals the per-unit risk ratios read (gitgalaxy#2908); gated per file by the manifests, reported here as attribution edges",
+    "structural surface profile — per file": "the per-file vectors GitGalaxy reports, from the risk_* columns",
+    "surface families": "each signal summed into its fam_* family; context only, as some signals are never planted",
+    "program size & vocabulary": "how long the same program came out, and how the language spells it",
+    "per-unit attributes": "unit totals the per-unit risk ratios read; gated per file by the manifests",
     "commit age": "temporal, not content",
 }
 
@@ -1599,10 +1599,10 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
     """Strip-plot SVG. groups = [(title, {metric: [values-per-language]}, gated)].
 
     Colour encodes CAUSE, not magnitude (gitgalaxy docs/contract_roadmap.md D4):
-    a dot inside the band is green; outside it, red when `categories` says the
+    a dot inside the band is blue; outside it, red when `categories` says the
     cell is an open engine defect (OPEN_DEFECT_CATEGORIES) and grey when it is a
     documented variation (a scoring choice, language inherency, an echo). Each
-    gated row carries a three-share bar -- in band / documented / open defect --
+    gated row carries a three-share bar, worst to best -- open defect / documented / in band --
     with the ACCOUNTED share printed inside (in band + documented: every
     comparable cell whose verdict is not an open defect; a documented variation
     is measured and explained, so it does not subtract from the badge) and the
@@ -1639,12 +1639,14 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
     # shown through <img> on the README, where prefers-color-scheme follows the
     # viewer's OS, so this dark palette is the only one. Series colours keep
     # their light-theme values except where they went muddy on #0f1117: red
-    # (#c0392b at .6 opacity read brown) and the green / red / grey label shades
+    # (#c0392b at .6 opacity read brown, so dots are drawn at .85) and the good / red / grey label shades
     # (the old #9e2b21 / #6b7680 labels fall under 3:1 on the dark background).
     bg, ink, muted, faint = "#0f1117", "#f0efec", "#c3c2b7", "#8f8e86"
     strip, track, rule = "#171a22", "#22252e", "#3c3d46"
-    green, band, green_lab = "#2f855a", "#1c3527", "#48bb78"
-    grey_dot, grey_lab, red, red_lab = "#a3acb3", "#9aa4ad", "#e05545", "#e8735f"
+    # The bar and dot colours are gitgalaxy's shared chart scale (tests/tools/chart_scale.py, owner 2026-12-31): red worst,
+    # gray no verdict of right or wrong, blue best, drawn in that order from left to right.
+    good, band, good_lab = "#3568c0", "#17284a", "#8fb4f0"
+    grey_dot, grey_lab, red, red_lab = "#6b6f7b", "#9aa4ad", "#c93636", "#e8735f"
 
     prepared, shares, n_rows, skipped, inert, agreement = [], {}, 0, [], [], []
     for title, metrics, gated in groups:
@@ -1698,9 +1700,8 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
         f'<tspan font-weight="600" fill="{red_lab}">Red</tspan> is an open engine defect — a rule matching the wrong construct,</text>',
         f'<text x="{pad}" y="84" fill="{muted}">or a scoring weight sitting inside a count — the work left. '
         f'<tspan font-weight="600" fill="{grey_lab}">Grey</tspan> is a documented variation: the language cannot express the construct,</text>',
-        f'<text x="{pad}" y="100" fill="{muted}">a deliberate scoring choice, or an echo of another row. Each row\'s bar: in band '
-        f"(±{GREEN_DEV:.0%} of the median) · documented · open defect; the badge prints the accounted share — "
-        f"everything that is not an open defect.</text>",
+        f'<text x="{pad}" y="100" fill="{muted}">a deliberate scoring choice, or an echo of another row. Bars run open defect, documented, in band '
+        f"(±{GREEN_DEV:.0%} of the median); the number is the share with no open defect.</text>",
     ]
     tiles = [
         (f"{open_share:.1%}", f"open-defect share · {n_open_cells} of {n_comparable} cells", red_lab),
@@ -1714,12 +1715,12 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
         s.append(f'<text x="{tx:.0f}" y="134" font-size="22" font-weight="700" fill="{col}">{big}</text>')
         s.append(f'<text x="{tx:.0f}" y="150" font-size="10.5" fill="{muted}">{cap}</text>')
     ly, lx = 174, pad
-    legend = [(green, "in band"), (grey_dot, "documented variation"), (red, "open defect"),
+    legend = [(red, "open defect"), (grey_dot, "documented variation"), (good, "in band"),
               ("cluster", "count = languages on that dot"),
               ("ring", "no verdict yet"), ("na", "n/a — no rule for this language")]
     for col, lab in legend:
         if col == "cluster":
-            s.append(f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5.5" fill="{green}" fill-opacity=".85"/>')
+            s.append(f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5.5" fill="{good}" fill-opacity=".85"/>')
             s.append(f'<text x="{lx + 5}" y="{ly - 1.5}" font-size="7" font-weight="700" fill="#ffffff" '
                      f'text-anchor="middle">3</text>')
         elif col == "ring":
@@ -1728,7 +1729,7 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
             s.append(f'<text x="{lx}" y="{ly}" font-size="9.5" fill="{faint}" font-family="ui-monospace, Menlo, monospace">n/a</text>')
             lx += 14
         else:
-            s.append(f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{col}" fill-opacity=".7"/>')
+            s.append(f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{col}" fill-opacity=".9"/>')
         s.append(f'<text x="{lx + 15}" y="{ly}" font-size="10.5" fill="{muted}">{lab}</text>')
         lx += 15 + len(lab) * 6.2 + 22
     s.append(f'<text x="{pad}" y="{ly + 15}" font-size="10.5" fill="{faint}">'
@@ -1741,7 +1742,7 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
         s.append(f'<line x1="{pad}" y1="{y - 14}" x2="{width - pad}" y2="{y - 14}" stroke="{rule}"/>')
         s.append(f'<text x="{pad}" y="{y + 4}" font-size="13" font-weight="700" fill="{ink}" '
                  f'letter-spacing=".6">{_esc(title.upper())}</text>')
-        tx = pad + 8.2 * len(title) + 20
+        tx = pad + 9 * len(title) + 20
         if not gated:
             s.append(f'<text x="{tx:.0f}" y="{y + 4}" font-size="10" font-weight="700" fill="{faint}" '
                      f'letter-spacing=".5">NOT GATED*</text>')
@@ -1796,11 +1797,11 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
                 bh = 14
                 g_w, d_w, o_w = bar_w * green_share, bar_w * n_doc / n, bar_w * n_open / n
                 s.append(f'<rect x="{bx}" y="{cy - bh / 2}" width="{bar_w}" height="{bh}" fill="{track}" rx="2"/>')
-                s.append(f'<rect x="{bx}" y="{cy - bh / 2}" width="{g_w:.1f}" height="{bh}" fill="{green}" rx="2"/>')
-                if d_w:
-                    s.append(f'<rect x="{bx + g_w:.1f}" y="{cy - bh / 2}" width="{d_w:.1f}" height="{bh}" fill="{grey_dot}"/>')
-                if o_w:
-                    s.append(f'<rect x="{bx + g_w + d_w:.1f}" y="{cy - bh / 2}" width="{o_w:.1f}" height="{bh}" fill="{red}"/>')
+                seg_x = bx
+                for seg_w, fill in ((o_w, red), (d_w, grey_dot), (g_w, good)):  # worst to best
+                    if seg_w:
+                        s.append(f'<rect x="{seg_x:.1f}" y="{cy - bh / 2}" width="{seg_w:.1f}" height="{bh}" fill="{fill}"/>')
+                    seg_x += seg_w
                 # The badge prints the ACCOUNTED share (everything that is not an
                 # open defect), not the in-band share: a documented variation is a
                 # measured, explained difference -- next to a group called
@@ -1808,9 +1809,8 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
                 # recall ("it only finds 95% of functions") when the misses are 0.
                 # The in-band count keeps its n/n label in the band's corner.
                 acct = (n - n_open) / n
-                inside = acct >= 0.3
-                s.append(f'<text x="{(bx + 5) if inside else (bx + g_w + d_w + o_w + 5):.1f}" y="{cy + 4}" font-size="10.5" '
-                         f'font-weight="700" fill="{"#ffffff" if inside else ink}">{acct:.0%}</text>')
+                s.append(f'<text x="{bx + bar_w - 5}" y="{cy + 4}" font-size="10.5" font-weight="700" fill="#ffffff" '
+                         f'text-anchor="end" paint-order="stroke" stroke="{bg}" stroke-width="2">{acct:.0%}</text>')
                 if n_open:
                     s.append(f'<text x="{bx + bar_w + 4}" y="{cy + 4}" font-size="9" font-weight="700" fill="{red_lab}">{n_open}</text>')
             else:
@@ -1833,7 +1833,7 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
             for i, d in enumerate(devs):
                 lang = kept[i] if i < len(kept) else None
                 if abs(d) <= GREEN_DEV:
-                    col = green
+                    col = good
                 elif not gated:
                     col = grey_dot
                     if abs(d) > 0.5 and lang:
@@ -1849,7 +1849,7 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
             for (cx, col), count in clusters.items():
                 r = min(4.2 + 1.1 * math.sqrt(count - 1), 7.0)
                 s.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="{col}" '
-                         f'fill-opacity="{".85" if count > 1 else ".6"}"/>')
+                         f'fill-opacity="{"1" if count > 1 else ".85"}"/>')
                 if count >= 3:
                     s.append(f'<text x="{cx:.1f}" y="{cy + 2.5:.1f}" font-size="7" font-weight="700" fill="#ffffff" '
                              f'text-anchor="middle" font-family="ui-monospace, Menlo, monospace">{count}</text>')
@@ -1868,7 +1868,7 @@ def write_variance_chart(groups, n_langs, na_by_metric=None, medians=None,
             # are centred in it, so anything near +25% sits under this label.
             n_green = sum(1 for d in devs if abs(d) <= GREEN_DEV)
             s.append(f'<text x="{x_of(GREEN_DEV) - 2.5:.1f}" y="{cy + sh / 2 - 1.5:.1f}" font-size="7.5" '
-                     f'fill="{green_lab}" text-anchor="end" font-family="ui-monospace, Menlo, monospace" '
+                     f'fill="{good_lab}" text-anchor="end" font-family="ui-monospace, Menlo, monospace" '
                      f'paint-order="stroke" stroke="{bg}" stroke-width="2.4" stroke-linejoin="round">'
                      f'{n_green}/{n}</text>')
             lo, hi = x_of(-1.1), x_of(1.1)
@@ -2567,11 +2567,11 @@ def main():
     lines += ["## Cross-language variance chart", "",
               "![variance chart](bias_variance_chart.svg)", "",
               "Colour encodes **cause**, not magnitude: a dot inside ±"
-              f"{GREEN_DEV:.0%} of the cross-language median is green; outside it, **red** when the cell is an "
+              f"{GREEN_DEV:.0%} of the cross-language median is blue; outside it, **red** when the cell is an "
               "open engine defect (`unexplained`, `extraction`, `correlation` in the cause table above) and "
               "**grey** when it is a documented variation (a scoring choice, language inherency, or an echo of "
-              "another row). Each gated row's bar splits its languages the same way — in band · documented · "
-              "open defect — with the **accounted share** printed inside (in band + documented: everything "
+              "another row). Each gated row's bar splits its languages the same way, worst to best — open defect · "
+              "documented · in band — with the **accounted share** printed inside (in band + documented: everything "
               "that is not an open defect — a documented variation is measured and explained, so it does not "
               "subtract from the badge) and the open-defect count after it; the in-band count keeps its n/n "
               "label in the band's corner, and languages at the same position collapse into one dot carrying "
