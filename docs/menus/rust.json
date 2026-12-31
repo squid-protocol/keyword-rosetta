@@ -233,9 +233,6 @@
   "memory_alloc": {
     "core": false,
     "keywords": [
-      "Box::new",
-      "Rc::new",
-      "Arc::new",
       "GlobalAlloc"
     ],
     "pattern_defined": true

@@ -13,10 +13,13 @@
     "core": false,
     "keywords": [
       "MASK",
-      "AD",
-      "SU",
-      "MULT",
-      "DV"
+      "RAND",
+      "WAND",
+      "ROR",
+      "WOR",
+      "RXOR",
+      "COM",
+      "DCOM"
     ],
     "pattern_defined": true
   },
