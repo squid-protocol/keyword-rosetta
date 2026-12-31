@@ -72,7 +72,7 @@
       "units_documented": 0,
       "expected_function_nodes": {
         "probeTest": {
-          "calls_out_to": []
+          "calls_out_to": ["shouldBe"]
         },
         "probeSafety": {
           "calls_out_to": [
