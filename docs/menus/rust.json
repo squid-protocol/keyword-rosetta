@@ -207,11 +207,7 @@
   },
   "ipc_rpc_bridges": {
     "core": false,
-    "keywords": [
-      "std::process::Command",
-      "tokio::process",
-      "tonic::transport::Server"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "listeners": {

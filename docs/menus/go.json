@@ -217,8 +217,7 @@
       "grpc.DialContext",
       "grpc.NewClient",
       "grpc.NewServer",
-      "exec.Command",
-      "syscall"
+      "exec.Command"
     ],
     "pattern_defined": true
   },

@@ -41,6 +41,7 @@
   "calls_out": {
     "core": false,
     "keywords": [
+      "base",
       "return",
       "throw",
       "else",

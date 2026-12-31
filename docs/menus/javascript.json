@@ -246,12 +246,8 @@
   "ipc_rpc_bridges": {
     "core": false,
     "keywords": [
-      "postMessage",
-      "Worker",
-      "MessageChannel",
       "child_process",
-      "worker_threads",
-      "cluster"
+      "worker_threads"
     ],
     "pattern_defined": true
   },

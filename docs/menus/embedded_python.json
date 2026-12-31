@@ -223,7 +223,12 @@
   },
   "ipc_rpc_bridges": {
     "core": false,
-    "keywords": [],
+    "keywords": [
+      "multiprocessing",
+      "subprocess",
+      "xmlrpc",
+      "socketserver"
+    ],
     "pattern_defined": true
   },
   "listeners": {

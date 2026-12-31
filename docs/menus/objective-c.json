@@ -265,8 +265,6 @@
       "NSXPCConnection",
       "NSTask",
       "NSPipe",
-      "NSURLConnection",
-      "NSURLSession",
       "NSMachPort"
     ],
     "pattern_defined": true

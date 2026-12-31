@@ -240,6 +240,7 @@
     "keywords": [
       "NSXPCConnection",
       "NotificationCenter",
+      "DistributedNotificationCenter",
       "@_silgen_name"
     ],
     "pattern_defined": true
