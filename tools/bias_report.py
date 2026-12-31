@@ -1505,7 +1505,7 @@ CHART_VOCAB = ["token_mass", "keyword_hits", "structural_mass", "control_flow_ra
 # every language: same number, two columns.
 CHART_HIDDEN = {"pagerank": "identical to pagerank_score"}
 CHART_BLURBS = {
-    "structural extraction": "functions, parameters, classes and dependency edges: how one program's counts spread, not recall",
+    "structural extraction": "functions, parameters, classes, dependency edges: the spread of counts, not recall",
     "keyword extraction": "one rule per signal; every count here was planted on purpose, in every language",
     "non-planted keyword extraction": "rules the corpus never plants, so every language should read 0",
     "dependency graph creation": "graph measures over the same three planted imports",
