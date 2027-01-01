@@ -174,7 +174,8 @@
       "castFunPtr",
       "castForeignPtr",
       "castFunPtrToPtr",
-      "castPtrToFunPtr"
+      "castPtrToFunPtr",
+      "readMaybe"
     ],
     "pattern_defined": true
   },

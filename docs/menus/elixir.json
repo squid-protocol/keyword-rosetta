@@ -134,7 +134,10 @@
       "Integer.parse",
       "Float.parse",
       "to_string",
-      "List.to_string"
+      "List.to_string",
+      "Enum.into",
+      "Map.from_struct",
+      "Version.parse"
     ],
     "pattern_defined": true
   },
