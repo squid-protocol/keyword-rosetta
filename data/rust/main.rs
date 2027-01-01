@@ -21,7 +21,8 @@ pub fn probe_branch(flag: i32) -> i32 {
     if flag > 0 {
         1
     } else {
-        loop {}
+        while flag < 0 {}
+        0
     }
 }
 
