@@ -3255,6 +3255,21 @@
       "validated_at": "2026-12-30",
       "still_reproduces": false,
       "resolved_by": "keyword-rosetta explain-open-cells PR (corpus re-plant)"
+    },
+    {
+      "id": "kotlin-php-unmarked-declarations-are-api",
+      "signal": "units_public",
+      "languages_seen": [
+        "kotlin",
+        "php"
+      ],
+      "disposition": "engine-semantic",
+      "status": "validated",
+      "verdict": "gitgalaxy docs/api_rule_contract.md, corollary 3: where a declaration is public by default, the declaration itself is the marker. gitgalaxy#10807 makes the kotlin and php api rules count unmarked top-level declarations. Kotlin a.kt: `object Region {}` and `object Home {}` (api 3 -> 5). Kotlin main.kt: `fun entry(argv: Int)` (api 3 -> 4, units_public 3 -> 4). PHP main.php: `function probe_dispatch($argv)` (api 3 -> 4, units_public 3 -> 4). Each is visible outside its file, so the earlier counts left declarations out. No shell source changed.",
+      "upstream_issue": "gitgalaxy#10807",
+      "investigated_by": "claude-sonnet-5-6 (gitgalaxy#10807)",
+      "validated_at": "2027-01-01",
+      "still_reproduces": true
     }
   ]
 }
