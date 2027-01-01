@@ -463,7 +463,11 @@
       "findViewById",
       "View",
       "Activity",
-      "Fragment"
+      "Fragment",
+      "derivedStateOf",
+      "mutableStateListOf",
+      "mutableStateMapOf",
+      "produceState"
     ],
     "pattern_defined": true
   }

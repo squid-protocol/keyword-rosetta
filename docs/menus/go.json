@@ -293,9 +293,7 @@
   },
   "reflection_metaprogramming": {
     "core": false,
-    "keywords": [
-      "cgo"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "regex_execution": {

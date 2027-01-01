@@ -318,11 +318,9 @@
   "reflection_metaprogramming": {
     "core": false,
     "keywords": [
-      "native",
       "Class.forName",
       "Proxy.newProxyInstance",
       "VarHandle",
-      "Linker.nativeLinker",
       "@SneakyThrows"
     ],
     "pattern_defined": true

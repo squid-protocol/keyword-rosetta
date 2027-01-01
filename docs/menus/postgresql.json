@@ -336,6 +336,11 @@
     "keywords": [],
     "pattern_defined": true
   },
+  "test_skip": {
+    "core": false,
+    "keywords": [],
+    "pattern_defined": true
+  },
   "thread_sleeps": {
     "core": false,
     "keywords": [],

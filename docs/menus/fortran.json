@@ -414,6 +414,13 @@
     ],
     "pattern_defined": true
   },
+  "test_skip": {
+    "core": false,
+    "keywords": [
+      "@disable"
+    ],
+    "pattern_defined": true
+  },
   "thread_sleeps": {
     "core": false,
     "keywords": [],

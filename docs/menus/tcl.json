@@ -181,6 +181,14 @@
     ],
     "pattern_defined": true
   },
+  "ipc_rpc_bridges": {
+    "core": false,
+    "keywords": [
+      "ffidl::callout",
+      "udp_open"
+    ],
+    "pattern_defined": true
+  },
   "listeners": {
     "core": false,
     "keywords": [],
@@ -261,6 +269,13 @@
   "scientific": {
     "core": false,
     "keywords": [],
+    "pattern_defined": true
+  },
+  "serialization_parsing": {
+    "core": false,
+    "keywords": [
+      "huddle::jsondump"
+    ],
     "pattern_defined": true
   },
   "spec_exposure": {

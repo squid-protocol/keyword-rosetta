@@ -237,6 +237,14 @@
     ],
     "pattern_defined": true
   },
+  "ipc_rpc_bridges": {
+    "core": false,
+    "keywords": [
+      "CALL DATABASE PROCEDURE",
+      "CONNECT TO"
+    ],
+    "pattern_defined": true
+  },
   "listeners": {
     "core": false,
     "keywords": [],
@@ -342,6 +350,13 @@
   "scientific": {
     "core": false,
     "keywords": [],
+    "pattern_defined": true
+  },
+  "serialization_parsing": {
+    "core": false,
+    "keywords": [
+      "CALL TRANSFORMATION"
+    ],
     "pattern_defined": true
   },
   "spec_exposure": {

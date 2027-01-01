@@ -404,6 +404,13 @@
     ],
     "pattern_defined": true
   },
+  "system_config_mutation": {
+    "core": false,
+    "keywords": [
+      "update-rc.d"
+    ],
+    "pattern_defined": true
+  },
   "telemetry": {
     "core": true,
     "keywords": [

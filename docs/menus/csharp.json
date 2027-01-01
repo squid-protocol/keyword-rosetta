@@ -309,10 +309,7 @@
   },
   "reflection_metaprogramming": {
     "core": false,
-    "keywords": [
-      "DllImport",
-      "LibraryImport"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "regex_execution": {

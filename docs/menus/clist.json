@@ -121,7 +121,20 @@
       "GETFILE",
       "PUTFILE",
       "RENAME",
-      "LISTDSI"
+      "LISTDSI",
+      "LISTCAT",
+      "LISTC",
+      "LISTDS",
+      "PRINTDS",
+      "OPUTX",
+      "OGETX",
+      "OCOPY",
+      "TRANSMIT",
+      "XMIT",
+      "RECEIVE",
+      "REPRO",
+      "EXPORT",
+      "IMPORT"
     ],
     "pattern_defined": true
   },

@@ -437,6 +437,13 @@
     ],
     "pattern_defined": true
   },
+  "system_config_mutation": {
+    "core": false,
+    "keywords": [
+      "setx"
+    ],
+    "pattern_defined": true
+  },
   "telemetry": {
     "core": true,
     "keywords": [

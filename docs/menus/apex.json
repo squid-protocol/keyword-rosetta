@@ -223,6 +223,11 @@
     ],
     "pattern_defined": true
   },
+  "ipc_rpc_bridges": {
+    "core": false,
+    "keywords": [],
+    "pattern_defined": true
+  },
   "listeners": {
     "core": false,
     "keywords": [],
@@ -323,6 +328,11 @@
       "setScale",
       "setRoundingMode"
     ],
+    "pattern_defined": true
+  },
+  "serialization_parsing": {
+    "core": false,
+    "keywords": [],
     "pattern_defined": true
   },
   "short_circuit": {
