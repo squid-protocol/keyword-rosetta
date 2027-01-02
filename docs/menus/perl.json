@@ -229,7 +229,8 @@
       "oct",
       "hex",
       "vec",
-      "ref",
+      "chr",
+      "ord",
       "bless"
     ],
     "pattern_defined": true

@@ -20,6 +20,9 @@
       "bitxor",
       "bitcmp",
       "bitshift",
+      "bitsll",
+      "bitsrl",
+      "bitsra",
       "bitset",
       "bitget"
     ],

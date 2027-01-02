@@ -235,6 +235,18 @@
     ],
     "pattern_defined": true
   },
+  "memory_alloc": {
+    "core": false,
+    "keywords": [
+      "Arena.ofConfined",
+      "Arena.ofShared",
+      "Arena.ofAuto",
+      "Arena.global",
+      "allocateFrom",
+      "ByteBuffer.allocateDirect"
+    ],
+    "pattern_defined": true
+  },
   "ownership": {
     "core": true,
     "keywords": [],
@@ -293,6 +305,11 @@
     ],
     "pattern_defined": true
   },
+  "regex_execution": {
+    "core": false,
+    "keywords": [],
+    "pattern_defined": true
+  },
   "safety": {
     "core": true,
     "keywords": [
@@ -307,7 +324,6 @@
   "safety_bypasses": {
     "core": true,
     "keywords": [
-      "@SuppressWarnings",
       "@SneakyThrows",
       "@SafeVarargs"
     ],

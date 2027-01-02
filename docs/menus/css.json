@@ -116,6 +116,11 @@
     ],
     "pattern_defined": true
   },
+  "macros": {
+    "core": false,
+    "keywords": [],
+    "pattern_defined": true
+  },
   "ownership": {
     "core": true,
     "keywords": [],

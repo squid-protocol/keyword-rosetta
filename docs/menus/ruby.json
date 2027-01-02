@@ -235,13 +235,7 @@
   },
   "memory_alloc": {
     "core": false,
-    "keywords": [
-      "ObjectSpace",
-      "GC.start",
-      "GC.disable",
-      "GC.enable",
-      "FFI::MemoryPointer"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "ownership": {

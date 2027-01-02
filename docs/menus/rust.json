@@ -26,8 +26,7 @@
       "else",
       "match",
       "for",
-      "while",
-      "loop"
+      "while"
     ],
     "pattern_defined": true
   },

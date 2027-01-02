@@ -223,7 +223,6 @@
       "Arena.ofShared",
       "Arena.ofAuto",
       "Arena.global",
-      "SegmentAllocator",
       "allocateFrom",
       "ByteBuffer.allocateDirect"
     ],
@@ -318,9 +317,7 @@
   },
   "safety_bypasses": {
     "core": true,
-    "keywords": [
-      "@Suppress"
-    ],
+    "keywords": [],
     "pattern_defined": true
   },
   "scientific": {

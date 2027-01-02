@@ -367,7 +367,8 @@
       "@ts-expect-error",
       "@ts-nocheck",
       "eslint-disable",
-      "as unknown as"
+      "as unknown as",
+      "bas any"
     ],
     "pattern_defined": true
   },

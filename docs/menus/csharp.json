@@ -239,9 +239,6 @@
     "keywords": [
       "Marshal.AllocHGlobal",
       "GC.AllocateArray",
-      "MemoryPool",
-      "ref struct",
-      "scoped ref",
       "Array.Resize",
       "stackalloc",
       "Array.CreateInstance",
@@ -420,6 +417,11 @@
     "pattern_defined": true
   },
   "sync_locks": {
+    "core": false,
+    "keywords": [],
+    "pattern_defined": true
+  },
+  "system_config_mutation": {
     "core": false,
     "keywords": [],
     "pattern_defined": true

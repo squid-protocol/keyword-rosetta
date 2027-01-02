@@ -188,6 +188,14 @@
     ],
     "pattern_defined": true
   },
+  "time_date_logic": {
+    "core": false,
+    "keywords": [
+      "SYSDATE",
+      "SYSTIME"
+    ],
+    "pattern_defined": true
+  },
   "ui_framework": {
     "core": false,
     "keywords": [

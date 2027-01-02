@@ -105,16 +105,7 @@
   "explicit_casts": {
     "core": false,
     "keywords": [
-      "number->string",
-      "string->number",
-      "symbol->string",
-      "string->symbol",
-      "list->vector",
-      "vector->list",
-      "char->integer",
-      "integer->char",
-      "exact->inexact",
-      "inexact->exact"
+      "digit-value"
     ],
     "pattern_defined": true
   },
@@ -289,6 +280,11 @@
       "let-syntax",
       "letrec-syntax"
     ],
+    "pattern_defined": true
+  },
+  "regex_execution": {
+    "core": false,
+    "keywords": [],
     "pattern_defined": true
   },
   "safety": {

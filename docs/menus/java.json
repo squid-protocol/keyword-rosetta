@@ -255,7 +255,6 @@
       "Arena.ofShared",
       "Arena.ofAuto",
       "Arena.global",
-      "SegmentAllocator",
       "allocateFrom",
       "ByteBuffer.allocateDirect"
     ],
@@ -346,7 +345,6 @@
     "keywords": [
       "@SafeVarargs",
       "return null",
-      "@SuppressWarnings",
       "@SneakyThrows"
     ],
     "pattern_defined": true

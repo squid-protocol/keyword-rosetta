@@ -14,7 +14,7 @@ Planted intent is identical in every language (SPEC.md probe table), so any colu
 
 **Registry/engine mismatches** (left comparable, never absorbed): every registry input to these cells is absent, yet the engine still measured a value — so either the derived dependency map is incomplete, or the input is synthesized downstream of the registry the way orphan conversion synthesizes `api` (ledger `api-contextual-baseline-fix`): `acs/risk_verification` = 2.377, `batch/risk_verification` = 2.339, `bms/risk_verification` = 2.363, `csd/risk_verification` = 2.361, `hlo/risk_verification` = 2.298, `mlir/risk_verification` = 2.298, `zscript/risk_verification` = 2.374.
 
-**WARNING: unreviewed absences among the risk formulas' non-planted inputs** (these are not in the probe table, so the #2560 sweep never reviewed them; each is either real morphology to ledger or a missing-rule engine gap, and each keeps every derived cell built on it marked n/a†): `abap/short_circuit`, `agc_assembly/short_circuit`, `assembly/short_circuit`, `bms/short_circuit`, `clist/short_circuit`, `cobol/short_circuit`, `css/short_circuit`, `db2_sql/short_circuit`, `fsharp/short_circuit`, `hlasm/short_circuit`, `html/short_circuit`, `jcl/short_circuit`, `m4/short_circuit`, `markdown/short_circuit`, `pli/short_circuit`, `postgresql/short_circuit`, `rexx/short_circuit`, `sqlite/short_circuit`, `tcl/short_circuit`, `yacc/short_circuit`.
+**WARNING: unreviewed absences among the risk formulas' non-planted inputs** (these are not in the probe table, so the #2560 sweep never reviewed them; each is either real morphology to ledger or a missing-rule engine gap, and each keeps every derived cell built on it marked n/a†): `abap/short_circuit`, `agc_assembly/short_circuit`, `assembly/short_circuit`, `bms/short_circuit`, `clist/short_circuit`, `cobol/short_circuit`, `css/short_circuit`, `db2_sql/short_circuit`, `hlasm/short_circuit`, `html/short_circuit`, `jcl/short_circuit`, `m4/short_circuit`, `markdown/short_circuit`, `pli/short_circuit`, `postgresql/short_circuit`, `rexx/short_circuit`, `sqlite/short_circuit`, `yacc/short_circuit`.
 
 ## Out-of-band cells: explained vs. unexplained
 
@@ -31,7 +31,7 @@ An out-of-band cell is not automatically a defect. Three mechanisms account for 
 
 A verdict says a cell is accounted for; it does not say what the cell *is*, and the consistency badges above paint a validated "this language cannot express that" the same red as an open engine defect. Folding each ledgered cell's dispositions into one cause (most severe first where an entry list mixes them) gives the split that the badge cannot: how much of the red is a finding somebody still owes. The **open-defect share** counts `unexplained`, `extraction` and `correlation` cells over every comparable cell of the gated metrics; scoring choices are ledgered design, inherency and echo are not findings at all. Cause categories, the roadmap they come from and what each one's right response is: gitgalaxy `docs/contract_roadmap.md`.
 
-**Open-defect share: 18 of 3317 comparable cells (0.5%)** across 59 gated metrics; 18 of the 316 out-of-band cells are open defects.
+**Open-defect share: 18 of 3319 comparable cells (0.5%)** across 59 gated metrics; 18 of the 316 out-of-band cells are open defects.
 
 | cause | cells | what it is |
 |---|---|---|
